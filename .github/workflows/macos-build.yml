@@ -46,12 +46,6 @@ jobs:
         uses: tauri-apps/tauri-action@v0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # 留空表示跳过签名与公证，用户首次打开需在「隐私与安全性」里手动放行
-          APPLE_CERTIFICATE: ''
-          APPLE_SIGNING_IDENTITY: ''
-          APPLE_ID: ''
-          APPLE_PASSWORD: ''
-          APPLE_TEAM_ID: ''
         with:
           projectPath: akaogong-desktop
           args: --target ${{ matrix.target }}
