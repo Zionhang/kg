@@ -12,11 +12,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - target: aarch64-apple-darwin
-            label: AppleSilicon
           - target: x86_64-apple-darwin
             label: Intel
-    runs-on: macos-14
+          - target: aarch64-apple-darwin
+            label: AppleSilicon
+    # 该账号拿不到 arm64 托管 runner，统一在 Intel 机器上构建；
+    # aarch64 目标通过 rustup target 交叉编译。
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
 
