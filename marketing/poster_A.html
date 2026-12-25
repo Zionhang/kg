@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1440px; overflow: hidden; }
+  body {
+    font-family: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "SimSun", "Microsoft YaHei", serif;
+    background: #0d1a16;
+    color: #f2ede2;
+    position: relative;
+  }
+  .bg-glow {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(900px 620px at 78% 8%, rgba(216,178,106,0.18), transparent 62%),
+      radial-gradient(760px 560px at 8% 92%, rgba(216,178,106,0.10), transparent 60%),
+      linear-gradient(160deg, #10231c 0%, #0d1a16 52%, #0a1411 100%);
+  }
+  .grid {
+    position: absolute; inset: 0; opacity: .10;
+    background-image:
+      linear-gradient(rgba(242,237,226,.55) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(242,237,226,.55) 1px, transparent 1px);
+    background-size: 90px 90px;
+    mask-image: radial-gradient(circle at 50% 40%, #000 0%, transparent 78%);
+  }
+  .frame {
+    position: absolute; left: 46px; top: 46px; right: 46px; bottom: 46px;
+    border: 1px solid rgba(216,178,106,.32);
+  }
+  .corner { position: absolute; width: 46px; height: 46px; border: 2px solid #d8b26a; }
+  .c1 { left: -2px; top: -2px; border-right: none; border-bottom: none; }
+  .c2 { right: -2px; top: -2px; border-left: none; border-bottom: none; }
+  .c3 { left: -2px; bottom: -2px; border-right: none; border-top: none; }
+  .c4 { right: -2px; bottom: -2px; border-left: none; border-top: none; }
+
+  .content { position: relative; padding: 108px 96px 96px; height: 100%; display: flex; flex-direction: column; }
+
+  .brand {
+    display: flex; align-items: center; gap: 18px;
+    font-family: "Microsoft YaHei", sans-serif;
+    font-size: 24px; letter-spacing: 8px; color: #d8b26a;
+  }
+  .brand .dot { width: 9px; height: 9px; background: #d8b26a; transform: rotate(45deg); }
+  .brand .en { letter-spacing: 4px; font-size: 19px; color: rgba(216,178,106,.62); }
+
+  .rule { margin: 34px 0 0; height: 1px; background: linear-gradient(90deg, rgba(216,178,106,.75), rgba(216,178,106,.12) 70%, transparent); }
+
+  h1 {
+    margin-top: 74px;
+    font-size: 104px; line-height: 1.18; font-weight: 700; letter-spacing: 2px;
+    color: #fbf7ee;
+  }
+  h1 .gold { color: #e8c782; }
+  .sub {
+    margin-top: 40px;
+    font-family: "Microsoft YaHei", sans-serif;
+    font-size: 31px; line-height: 1.72; color: rgba(242,237,226,.80); letter-spacing: 1px;
+  }
+
+  .points { margin-top: 66px; display: flex; flex-direction: column; gap: 34px; }
+  .point { display: flex; gap: 26px; align-items: flex-start; }
+  .num {
+    font-family: "Microsoft YaHei", sans-serif;
+    flex: 0 0 62px; height: 62px; border: 1px solid rgba(216,178,106,.55);
+    color: #e8c782; font-size: 26px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(216,178,106,.07);
+  }
+  .pt-title { font-size: 35px; font-weight: 700; color: #fbf7ee; letter-spacing: 1px; }
+  .pt-desc {
+    margin-top: 10px; font-family: "Microsoft YaHei", sans-serif;
+    font-size: 25px; line-height: 1.55; color: rgba(242,237,226,.66); letter-spacing: .5px;
+  }
+
+  .spacer { flex: 1; }
+
+  .stat {
+    display: flex; align-items: baseline; gap: 14px;
+    font-family: "Microsoft YaHei", sans-serif;
+    color: rgba(242,237,226,.55); font-size: 22px; letter-spacing: 2px;
+  }
+  .stat b { font-family: "Source Han Serif SC","Microsoft YaHei",serif; font-size: 46px; color: #e8c782; letter-spacing: 1px; }
+
+  .foot {
+    margin-top: 30px; padding-top: 30px;
+    border-top: 1px solid rgba(216,178,106,.26);
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .foot .name { font-size: 34px; font-weight: 700; letter-spacing: 3px; color: #fbf7ee; }
+  .foot .cta {
+    font-family: "Microsoft YaHei", sans-serif;
+    font-size: 24px; letter-spacing: 2px; color: #0d1a16;
+    background: #e8c782; padding: 15px 26px;
+  }
+</style>
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <div class="grid"></div>
+  <div class="frame">
+    <div class="corner c1"></div><div class="corner c2"></div>
+    <div class="corner c3"></div><div class="corner c4"></div>
+  </div>
+
+  <div class="content">
+    <div class="brand">
+      <span class="dot"></span>
+      <span>有望考公工作台</span>
+      <span class="en">KAOGONG WORKBENCH</span>
+    </div>
+    <div class="rule"></div>
+
+    <h1>考公不用<br /><span class="gold">再报班了</span></h1>
+
+    <div class="sub">
+      真题 + 错题复盘 + 24h AI 名师<br />
+      一台电脑全搞定
+    </div>
+
+    <div class="points">
+      <div class="point">
+        <div class="num">01</div>
+        <div>
+          <div class="pt-title">真题库离线刷</div>
+          <div class="pt-desc">行测申论整库在手，做完立刻判分出解析</div>
+        </div>
+      </div>
+      <div class="point">
+        <div class="num">02</div>
+        <div>
+          <div class="pt-title">错题自动返场</div>
+          <div class="pt-desc">按记忆曲线提醒你回来重做，不重复踩坑</div>
+        </div>
+      </div>
+      <div class="point">
+        <div class="num">03</div>
+        <div>
+          <div class="pt-title">讲清「为什么」</div>
+          <div class="pt-desc">3443 条命题规律 + 421 项名师方法，逐题拆解</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="stat">
+      <b>3443</b><span>条命题规律</span>
+      <b style="margin-left:28px">421</b><span>项名师方法</span>
+      <b style="margin-left:28px">24h</b><span>在线答疑</span>
+    </div>
+
+    <div class="foot">
+      <div class="name">有望考公工作台</div>
+      <div class="cta">私信我拿安装包</div>
+    </div>
+  </div>
+</body>
+</html>

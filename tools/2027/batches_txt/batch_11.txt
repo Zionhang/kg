@@ -1,0 +1,223 @@
+=== G0201 ｜ 资料分析 ｜ 副省级第123题 ｜ 答案A ｜ 复用3卷
+【考点】现期倍数/统计图
+【题干】2025年四季度末，全国电动汽车私人充电设施（枪）相比三季度末增量约是公共充电设施（枪）的多少倍？
+【选项】A.7.4 ｜ B.6.3 ｜ C.5.2 ｜ D.4.1
+【卷内解析】根据题干“2025年四季度末······约是······的多少倍”，结合材料时间为2025年7月末～12月末，可判定本题为现期倍数问题。定位图1可得：2025年四季度末（12月末），全国电动汽车私人充电设施（枪）数量为1537.5万个、三季度末（9月末）为1358.7万个；2025年四季度末（12月末），全国电动汽车公共充电设施（枪）数量为471.7万个、三季度末（9月末）为447.6万个。根据公式：增长量=现期量-基期量，则2025年四季度末全国电动汽车私人充电设施（枪）相比三季度末的增量为1537.5-1358.7=178.8万个；全国电动汽车公共充电设施（枪）相比三季度末的增量为471.7-447.6=24.1万个。故题干所求为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=KVO7oP9FDg-YfwiGYILwJc2mHbnYgfIsMPaH6gdbiS8)倍，只有A项符合。
+
+故正确答案为A。
+
+=== G0202 ｜ 资料分析 ｜ 行政执法卷第123题 ｜ 答案C ｜ 复用1卷
+【考点】现期比重/综合资料
+【题干】2025年S市旅游净游客量最多的4个区，旅游净游客量占全市各区之和的比重在以下哪个范围内？
+【选项】A.不到55% ｜ B.55%—65%之间 ｜ C.65%—75%之间 ｜ D.超过75%
+【卷内解析】根据题干“2025年······占······的比重在以下哪个范围内”，结合材料时间为2025年，可判定本题为现期比重问题。定位统计图可知2025年S市各区旅游净游客量。查找可知2025年S市旅游净游客量最多的4个区分别为F区（9449万人次）、C区（9425万人次）、A区（8527万人次）、B区（7693万人次）。根据公式：比重![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=ENG1-D-nqZhIk8gs4ilun2EGN1pSWFH0nEZO5D2kE_w)，则题干所求为![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=SzPsklvnCm30pIGzluSJ9yRzr2pdduNpQKPoajWHlmqwmDwrLQe-YNp-U9Sxjf6WagmjADqAsvkqOZ2LLr6SZXU_ic1DKM1Xayq_plAd8qAlQ4mKF_SWYcWc3Zsbt9fn4GNpW9FIyIwremG0gCLpKw)![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=5QHkSifvan-Z3Fxie9mWrcpNVWE6BLciQrPG-RVk25xfbsOFBa4hrkzDJmN1t0TLj863WrqwxrpTPSRlyKsuKHby7clGz13joyVtAHZ0y8JVAU5xUQX3NPKby5CGZova)![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=5QHkSifvan-Z3Fxie9mWra7jqYOiZ5Q9sFQhXQ_Vkmc_F9IofiKiUXpEWSJQIPfz)，在C项范围内。
+
+故正确答案为C。
+
+=== G0203 ｜ 资料分析 ｜ 副省级第124题 ｜ 答案A ｜ 复用3卷
+【考点】增长量比较/统计图
+【题干】以下柱状图反映了2025年9-12月各月末全国电动汽车充电设施（枪）哪一指标环比增量的变化情况（横轴位置表示增量为0）？
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a2264e9be9bb36.png?width=700)
+【选项】A.公共充电设施（枪）数量 ｜ B.私人充电设施（枪）数量 ｜ C.公共充电设施（枪）额定总功率 ｜ D.私人充电设施（枪）报装用电容量
+【卷内解析】根据题干“······2025年9-12月各月末······环比增量······”，可判定本题为增长量比较问题。定位图1、图2可知2025年8-12月各月末全国电动汽车公共充电设施（枪）数量、私人充电设施（枪）数量、公共充电设施（枪）额定总功率、私人充电设施（枪）报装用电容量。根据公式：增长量=现期量-基期量，可得选项中各指标环比增量分别为：
+
+A项，公共充电设施（枪）数量环比增量：9月，447.6-431.6=16万个；10月，453.3-447.6=5.7万个；11月，462.5-453.3=9.2万个；12月，471.7-462.5=9.2万个，符合柱状图变化趋势，当选；
+
+B项，私人充电设施（枪）数量环比增量：9月，1358.7-1303.2=55.5万个；10月，1411.2-1358.7=52.5万个；11月，1469.7-1411.2=58.5万个，9月环比增量<11月环比增量，不符合柱状图变化趋势，排除；
+
+C项，公共充电设施（枪）额定总功率环比增量：9月，1.99-1.96=0.03亿千瓦；10月，2.03-1.99=0.04亿千瓦，9月环比增量<10月环比增量，不符合柱状图变化趋势，排除；
+
+D项，私人充电设施（枪）报装用电容量环比增量：9月，1.20-1.15=0.05亿千伏安；10月，1.24-1.20=0.04亿千伏安；11月，1.29-1.24=0.05亿千伏安，9月环比增量＝11月环比增量，不符合柱状图变化趋势，排除。
+
+故正确答案为A。
+
+=== G0204 ｜ 资料分析 ｜ 行政执法卷第124题 ｜ 答案A ｜ 复用1卷
+【考点】现期倍数/综合资料
+【题干】2025年，S市C区平均每人次净游客旅游花费约是P区的多少倍？
+【选项】A.2.7 ｜ B.1.6 ｜ C.0.7 ｜ D.0.4
+【卷内解析】根据题干“2025年······约是······的多少倍”，结合材料时间为2025年，可判定本题为现期倍数问题。定位统计表可知2025年S市C区、P区各项旅游花费，定位统计图可知2025年S市C区、P区旅游净游客量。则2025年S市C区旅游总花费为254.6+264.3+217.3+199.9+558.7+167.7![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=C-9PzXl-5PXy_4sLgavQ9Q)250+260+220+200+560+170=1660亿元，P区旅游总花费为10.0+26.4+37.2+35.3+17.5+23.1![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=C-9PzXl-5PXy_4sLgavQ9Q)10+26+37+35+18+23=149亿元。根据公式：平均每人次净游客旅游花费![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=x3fz04P88m0nK5ifyD73MxP2ysoX2-sudLW1ikbyTQNKCq3qHyOSCHe02iy0QcWM5w05hVa7ThgO0wA3ORLc7Q)，则题干所求为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=1dxrLiH_sOaGrMP5L2fJn4TSuLZjZmUe_dUb_zvXqLFmnUxiwSrGajlGIc6bhSeEfzHjvtkuOHIVoQ24HM14CVwgNwIPe6xZIYQ27RRsaiT1KDHeOxQHaNA5H3O0fy5X)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=THmx0m2w14Zf6QiUcd4hCawx2uQJsuETwJWt0427IqfSkfQB__G2c1-BvNubZKRkGxF_9KZba_pMnbHxs_sUGw)，只有A项满足。
+
+故正确答案为A。
+
+=== G0205 ｜ 资料分析 ｜ 副省级第125题 ｜ 答案D ｜ 复用3卷
+【考点】现期平均数/统计图
+【题干】2025年10~12月各月末，全国平均每个电动汽车公共充电设施（枪）额定功率（ ）。
+【选项】A.先降后升 ｜ B.先升后降 ｜ C.持续下降 ｜ D.持续上升
+【卷内解析】根据题干“2025年10~12月各月末······平均每个······”，结合材料给出2025年10~12月各月末的相关数据，可判定本题为现期平均数问题。定位图1可得2025年10~12月各月末全国电动汽车公共充电设施（枪）数量分别为453.3万个、462.5万个、471.7万个，定位图2可得2025年10~12月各月末全国电动汽车公共充电设施（枪）额定总功率分别为2.03亿千瓦、2.10亿千瓦、2.20亿千瓦。根据公式：全国平均每个电动汽车公共充电设施（枪）额定功率=![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=jNbV23ynz8ftLjZxNEwCOvNlBjTRyBQKT9mCRCV4t_lujWCoJ6gTN_jsxgR1qR3RHvUoQDt85yNYmachW2nFUHuzeqcNBWDfOaMxXGKOGPUWIWfLcX90r3uPtZgif74wgJGdggPtKLBnJkikPQ-jjYmQn57NTGwmVrM4o-p3t1nXwySS9cezKw7r43xRjfvNR1cPwiDF4kF8MP2UzUP8T_DhLQyu15XQPSjSW6XzgSQ)，则2025年10~12月各月末，全国平均每个电动汽车公共充电设施（枪）额定功率分别为：
+
+10月末，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=wKhQYf5L7Huy6REGmhsS3cO-QSKI_kAXuj6Zxrx588iENeLYT-q5zH6r1Dfpy--v3Ywhz_7P_CsdYLC1KbE9H-zlEyX_Qz2YOWY5MbcM0qutazOi6y6NyUEPAVEvgSPvzhLgjADy_YAg02DEp-B4soc5XIvr4jbWc5TCIAgZCjg)千瓦/个；
+
+11月末，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=4a9LCCNwu4yhbeG9yOr3sqpaRR8fs4tpyHF0jThZPwpljfZIxbI5g186dUBHNqXhDnLYHVrV9HgD8vrz7CEwZ4K09w1Wwz1cYTA7suuqays9q5Hbnzs2zz8B5EuvU0TwczqsfA1FOsVtH_pCCAg-PoZGb9M576O_na3hy8SSmIM)千瓦/个；
+
+12月末，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=ssg7b8c3PAAmOzRhls8HgLy0hXPo-ZfDoLP6JZXJObyu-2MFoxLcb5hbXIijZQYmEvE0KJ8pAIzNBaCwaa7xXYnZQqw1EkXgJjs4DUPd3UwcMAx0uTnQxgVWuz4rYdwL4TNxpeqTo0SXMhLKqmMHXAA68yRGT-sFvzvLs4fQIIY)千瓦/个。
+
+比较可知，2025年10~12月各月末，全国平均每个电动汽车公共充电设施（枪）额定功率持续上升。
+
+故正确答案为D。
+
+=== G0206 ｜ 资料分析 ｜ 行政执法卷第125题 ｜ 答案A ｜ 复用1卷
+【考点】综合分析/综合资料
+【题干】关于S市各区旅游状况，能够从上述资料中推出的是（ ）。
+【选项】A.2025年净游客量同比增速最快的区，交通花费占旅游花费的20%以上 ｜ B.2025年餐饮和住宿花费最高和最低的区，两区该花费的比值小于60 ｜ C.2025年，购物花费最高的5个区也是文化娱乐及其他花费最高的5个区 ｜ D.2024年，B区净游客量多于A区
+【卷内解析】A项：定位图形材料可得，2025年G区净游客量同比增速最快；定位表格材料可得，2025年G区餐饮、住宿、交通、游览、购物、文化娱乐及其他花费分别为6.1亿元、3.4亿元、10.0亿元、8.0亿元、12.0亿元、7.8亿元。则G区交通花费占旅游花费的比重![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=K_5LT44BjljgC9YaXuz284qIvu-8W1tVF697qG8AaxkCinbtvcxpou2c4ksn_J8z)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=DlSIDlpKOwkurwL3J-wwFvdteVZHdhQZur69szgTjE0)，正确；
+
+B项：定位表格材料可得2025年各区餐饮和住宿花费，观察可知餐饮和住宿花费最高的为C区：254.6+264.3=518.9亿元；最低的为N区：4.0+3.0=7.0亿元。两区该花费的比值![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=7F9U8XsnbRwxqWAiIZxqAeT7chKLkLINKzF-xc58zuA)，错误；
+
+C项：定位表格材料可得2025年各区购物、文化娱乐及其他花费。购物花费最高的5个区分别为C区、A区、B区、F区、D区；文化娱乐及其他花费最高的5个区分别为C区、F区、A区、B区、I区。最高的5个区不完全一致，错误；
+
+D项：定位图形材料可得，2025年A区净游客量为8527万人次，同比增长4.9%；B区净游客量为7693万人次，同比下降0.5%。根据公式：基期量![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=-eSTkrmMB_szgxR6k2eIP-VOA15SE-QOdXcIolRb_hteWr-s17iS9SkNr91FWgN9)，可得2024年A区净游客量为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=15FiFBY9Ul1dlVEHegeGtzSqycXMHYTBw2NThHSt5GQ3PFiPDMxj_viJh3HJLi0WAN7hV_r6AdB7ZEu-4bxU1Q)万人次，B区净游客量为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=b8MWiXmF2wWQGyrbm9GIPaLigaBiZf-qMrGXbMnlA-kNAU9ZCiAv2RM1LRvpSFnWjv9kiYqfYk4Z0ied3Ar6WQ)万人次，2024年B区净游客量少于A区，错误。
+
+故正确答案为A。
+
+=== G0207 ｜ 资料分析 ｜ 副省级第126题 ｜ 答案B ｜ 复用2卷
+【考点】现期比重/综合资料
+【题干】2026年1-3月，我国电工器材类产品出口总额约为多少亿美元？
+【选项】A.570 ｜ B.612 ｜ C.653 ｜ D.695
+【卷内解析】根据题干“2026年1-3月······出口总额约为多少亿美元”，结合材料给出2026年1-3月变压器出口额及其占电工器材类产品出口总额的比重，可判断本题为现期比重问题。定位文字材料可得：2026年1-3月我国变压器出口额25.03亿美元，占电工器材类产品出口总额的4.09%。根据公式：整体![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=9WNB2qck8IYBkRAhHm02lFMGrUAJ07rtY5e-bdBp7SIkn8R_3ofnWXhHcxnfKk16)，可得题干所求![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=flw6OCo-BT4-5B_0yJHmoiHBEGnJ9xOUJNfIJd6FIhMu-nJymMsz4jSLcw-qFzPg)亿美元。
+
+故正确答案为B。
+
+=== G0208 ｜ 资料分析 ｜ 地市级第126题 ｜ 答案B ｜ 复用2卷
+【考点】现期倍数/文字资料
+【题干】2025年，全国肉禽饲料产量同比增量约是反刍动物饲料产量同比增量的多少倍？
+【选项】A.17 ｜ B.13 ｜ C.9 ｜ D.5
+【卷内解析】根据题干“2025年······是······的多少倍”，结合材料时间为2025年，可判定本题为现期倍数问题。定位文字材料第二段可知：2025年，全国肉禽饲料产量10097.7万吨，增长3.5%；反刍动物饲料产量1475.8万吨，增长1.8%。根据公式：增长量![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=-eSTkrmMB_szgxR6k2eIP69-rcXXOpPUKVwDQnRbprSwvrJRbgG5IsXVLMQkrzi3)，则2025年，全国肉禽饲料产量同比增量为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=q0c2h_5EIMAZcn1G0vLJ2FLnMz1OGXC12Bv4pEI2Wb0DlpbnDlRozLLyFzalTJ9g)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=c4-UiLRj_li-q3spMHtoi8s5UtEQRELi9gzKRR1YZTh1td5-O-sIMZ_7K30gI4tcNBUNrV-0xdug2nZuwlU7_wUCwmJWON9ltKE1c8dCtBU)，反刍动物饲料产量同比增量为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=sPrCKBGzRSZOxsdvEta6aKfwPV2lu7KyZ4qD25VCqZKGmyazcIg5UYunzW7H1Jxu)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=c4-UiLRj_li-q3spMHtoiwmX5T-4FenkXWnp2brgFwm1eKhw5XwL-1jN6gBgYYxLL0IxXQZPw56s_dxD0udjpsj9yfhg8SsSYA2znnRB_Ls)，故题干所求倍数![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=mKz4qpnAQJKlAVQayNsVxl260-oTg_nknzEDr_bkSFtIUWCY2MRs55RUWkCF56jA)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=c4-UiLRj_li-q3spMHtoi_kUoq_3WHBurhoD1VzGeITpcDBoIT6SQDrRzplIQXaW)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=3a8HpuneBHeF8RIZHLBuMFqObdV09v3VBptcrYPKLZ0H1X7w32u7h5aMVGIRAbny-H63HfarrhBAjfHy9b0_cQ)，与B项最接近。
+
+故正确答案为B。
+
+=== G0209 ｜ 资料分析 ｜ 地市级第122题 ｜ 答案D ｜ 复用2卷
+【考点】现期平均数/综合资料
+【题干】2025年4-12月，我国出口变压器均价超过3美元/个的月份有几个？
+【选项】A.7 ｜ B.6 ｜ C.5 ｜ D.4
+【卷内解析】根据题干“2025年4-12月······均价······”，结合材料时间为2025年4月-2026年3月，可判定本题为现期平均数问题。定位表格材料可得2025年4-12月我国变压器出口量和出口额。根据公式：出口均价![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=Mz6xoxjZ1IV4Xcj8rkaoWPQMT4Yv8wwaUhxI_6YoWOSI4FCWObhGRleEOGbBpm-2)，则2025年4-12月我国出口变压器均价分别为：
+
+4月，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=Ej6Kf-DQkm1G-ULmJXjmpUyJhjBGgkXQ8KI2Im5HpGU)<3美元/个，不满足；
+
+5月，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=2VY7fUAVUnKR34_BMhHkzSis4a3flwGBLswI4gkFRMU)<3美元/个，不满足；
+
+6月，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=LStgMTtBVL3qe-5Q87E1LgUS7Nvvr5GaLhKMj8OFHVI)<3美元/个，不满足；
+
+7月，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=kRt0ac3Bt9vnOw0F6ysQCTho70bf-Y6U8TG6e5J8zCU)<3美元/个，不满足；
+
+8月，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=ke8vsOWlliuzzmlXOG82k0bRDhUEsrsrYfi9_n4gdGw)>3美元/个，满足；
+
+9月，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=nIi2vF5lXEtQoEhr81ZzDJG4GlHgNH3SqN0Kbh4zwLY)>3美元/个，满足；
+
+10月，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=x_vrPlFGdgQwt2_B-rB06NjijvIvDK7_uAsieoUQ-Pk)>3美元/个，满足；
+
+11月，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=kRt0ac3Bt9vnOw0F6ysQCTqFFvfHNY23d4Cpvfle0FA)<3美元/个，不满足；
+
+12月，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=U_jowTOpu9NJp0UKqrdTQn99IMpB2OSb8lrtP_cKvCs)>3美元/个，满足。
+
+综上，2025年4-12月，我国出口变压器均价超过3美元/个的月份有8月、9月、10月、12月，共4个。
+
+故正确答案为D。
+
+=== G0210 ｜ 资料分析 ｜ 地市级第127题 ｜ 答案A ｜ 复用2卷
+【考点】文字资料/简单加减计算
+【题干】2025年，全国饲料工业除饲料产品和饲料添加剂产品之外的营业收入约为多少亿元？
+【选项】A.66 ｜ B.99 ｜ C.132 ｜ D.165
+【卷内解析】定位文字材料第一段可得：2025年，全国饲料工业总营业收入12350.4亿元。其中，饲料产品营业收入10964.3亿元，饲料添加剂产品营业收入1320.1亿元。则2025年全国饲料工业除饲料产品和饲料添加剂产品之外的营业收入=12350.4-（10964.3+1320.1）=12350.4-12284.4=66亿元。
+
+故正确答案为A。
+
+=== G0211 ｜ 资料分析 ｜ 副省级第128题 ｜ 答案A ｜ 复用2卷
+【考点】综合资料/简单加减计算
+【题干】以下季度中，我国变压器出口量最高的是（ ）。
+【选项】A.2025年二季度 ｜ B.2025年三季度 ｜ C.2025年四季度 ｜ D.2026年一季度
+【卷内解析】定位文字材料可得：2026年1-3月，我国出口变压器7.72亿个；定位统计表可知2025年4月-12月各月我国变压器出口量。则2025年二季度出口量=2.75+2.69+2.95=8.39亿个，2025年三季度出口量=2.85+2.67+2.67=8.19亿个，2025年四季度出口量=2.39+2.72+2.76=7.87亿个。比较可知，出口量最高的是2025年二季度。
+
+故正确答案为A。
+
+=== G0212 ｜ 资料分析 ｜ 地市级第128题 ｜ 答案D ｜ 复用1卷
+【考点】现期比重/文字资料
+【题干】以下饼图中，最能准确反映2025年全国工业饲料总产量中，猪饲料（白色）、肉禽饲料与蛋禽饲料（黑色）和除此两类外饲料（横线）产量占比关系的是：
+【选项】A.![](https://fb.fbstatic.cn/api/tarzan/images/1a2261649a2f15f.png?width=700) ｜ B.![](https://fb.fbstatic.cn/api/tarzan/images/1a226164b43f85e.png?width=700) ｜ C.![](https://fb.fenbike.cn/api/tarzan/images/1a226164cbead3d.png?width=700) ｜ D.![](https://fb.fbstatic.cn/api/tarzan/images/1a226164e3db0cd.png?width=700)
+【卷内解析】根据题干“······最能准确反映2025年······产量占比关系的是”，结合材料时间为2025年，可判定本题为现期比重问题。定位文字材料第二段可知：2025年，全国工业饲料总产量34225.3万吨，猪饲料产量16639.4万吨，蛋禽饲料产量3282.0万吨，肉禽饲料产量10097.7万吨。肉禽饲料与蛋禽饲料（黑色）产量为10097.7+3282.0![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=C-9PzXl-5PXy_4sLgavQ9Q)10100+3300=13400万吨，除猪饲料、肉禽饲料与蛋禽饲料之外的饲料（横线）产量为34225.3-16639.4-13400![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=C-9PzXl-5PXy_4sLgavQ9Q)34200-16600-13400=4200万吨。由于![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=osz_VQrwg4OsqJTZd_ooxceIxDDQR4sZ2AM5ERETBpg)，即黑色部分占比是横线的3倍多，排除A、B、C三项。
+
+故正确答案为D。
+
+=== G0213 ｜ 资料分析 ｜ 行政执法卷第128题 ｜ 答案D ｜ 复用1卷
+【考点】现期比重/文字资料
+【题干】以下饼图中，最能准确反映2025年全国工业饲料总产量中，猪饲料（白色）、肉禽饲料与蛋禽饲料（黑色）和除此两类外饲料（横线）产量占比关系的是：
+【选项】A.![](https://fb.fenbike.cn/api/tarzan/images/1a2261649a2f15f.png?width=700) ｜ B.![](https://fb.fbstatic.cn/api/tarzan/images/1a226164b43f85e.png?width=700) ｜ C.![](https://fb.fbstatic.cn/api/tarzan/images/1a226164cbead3d.png?width=700) ｜ D.![](https://fb.fenbike.cn/api/tarzan/images/1a226164e3db0cd.png?width=700)
+【卷内解析】根据题干“······最能准确反映2025年······产量占比关系的是”，结合材料时间为2025年，可判定本题为现期比重问题。定位文字材料第二段可知：2025年，全国工业饲料总产量34225.3万吨，猪饲料产量16639.4万吨，蛋禽饲料产量3282.0万吨，肉禽饲料产量10097.7万吨。肉禽饲料与蛋禽饲料（黑色）产量为10097.7+3282.0![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=C-9PzXl-5PXy_4sLgavQ9Q)10100+3300=13400万吨，除猪饲料、肉禽饲料与蛋禽饲料之外的饲料（横线）产量为34225.3-16639.4-13400![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=C-9PzXl-5PXy_4sLgavQ9Q)34200-16600-13400=4200万吨。由于![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=osz_VQrwg4OsqJTZd_ooxceIxDDQR4sZ2AM5ERETBpg)，即黑色部分占比是横线的3倍多，排除A、B、C三项。
+
+故正确答案为D。
+
+=== G0214 ｜ 资料分析 ｜ 副省级第129题 ｜ 答案A ｜ 复用2卷
+【考点】一般增长率/综合资料
+【题干】2025年下半年，我国变压器出口量环比增速在以下哪个范围内？
+【选项】A.不到25% ｜ B.25%-35%之间 ｜ C.35%-50%之间 ｜ D.超过50%
+【卷内解析】根据题干“2025年下半年，······环比增速在以下哪个范围内”，可判定本题为一般增长率问题。定位统计图可得：2025年全年我国变压器出口量为31.48亿个；定位统计表可得：2025年7-12月我国变压器出口量分别为2.85亿个、2.67亿个、2.67亿个、2.39亿个、2.72亿个、2.76亿个。则2025年下半年我国变压器出口量=2.85+2.67+2.67+2.39+2.72+2.76=16.06亿个，2025年上半年我国变压器出口量=31.48-16.06=15.42亿个。根据公式：增长率![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=EJne-omLhZ0FR1-iNdylh-fU73O8_CUBrJlYmyFWqBEzPp7dq_Ckm4TwL4gCiOZx)，则2025年下半年我国变压器出口量环比增速![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=ykZ2rr7z0N3723PFimTOdl84mhQFytHtkLRGvhGXz8s)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=0IDbs3HXy09d7ThaMj7c9TW0IWrEijiVBa0MUGqK8Kg)，在A项范围内。
+
+故正确答案为A。
+
+=== G0215 ｜ 资料分析 ｜ 地市级第129题 ｜ 答案D ｜ 复用2卷
+【考点】文字资料/平均数的增长率
+【题干】2025年，全国饲料添加剂平均每生产1吨产品创造的产值比上年：
+【选项】A.上升了不到5% ｜ B.上升了5%以上 ｜ C.下降了不到5% ｜ D.下降了5%以上
+【卷内解析】根据题干“2025年······平均每······比上年”，结合选项为上升/下降+百分数，可判定本题为平均数的增长率问题。定位文字材料第一段可得：2025年全国饲料添加剂产品产值1344.1亿元，同比增长2.2%（a）。定位文字材料第三段可得：2025年全国饲料添加剂总产量1762.8万吨，同比增长9.4%（b）。根据公式：平均数的增长率![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=uRbJel5OBXKPh1PqvuQrnB-4N37WAhBSnmmVO1KSdUE)，则题干所求为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=w3qp08XJCfyVcyxrVa4WAd8ZfyyWdVTav8gjeYcUV_9IF1yEfsetbsoFh9DS_0-GuuJQyxFcEqIDBsDUao73YQ)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=E0D3S5dW87FBwSvA-D43FMvXxKSOkOWNI2Kn6z7itl0)，即下降了5%以上。
+
+故正确答案为D。
+
+=== G0216 ｜ 资料分析 ｜ 副省级第130题 ｜ 答案C ｜ 复用2卷
+【考点】现期平均数/综合资料
+【题干】以下柱状图反映了哪一时段内，我国变压器出口均价的变化情况（横轴位置表示均价为0）？
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a22795da099b83.png?width=700)
+【选项】A.2020—2022年 ｜ B.2021—2023年 ｜ C.2022—2024年 ｜ D.2023—2025年
+【卷内解析】根据题干“以下柱状图反映了哪一时段内······均价的变化情况”，可判定本题为现期平均数问题。定位统计图可得2020-2025年我国变压器出口额、出口量各年数据。根据公式：出口均价![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=Mz6xoxjZ1IV4Xcj8rkaoWPQMT4Yv8wwaUhxI_6YoWOSI4FCWObhGRleEOGbBpm-2)，则2020-2025年我国变压器出口均价分别为：
+
+2020年，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=gclxY__lAAWoIaHjaZRTji64eUC9pzc-OHyVgDsyC-MbpHUhUuc9esSTfK5xv9Xjy9ufhAFt9gxgNq2ZgG8b0w)美元/个；
+
+2021年，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=bglPunnu14D4nlI4dcpp0VE9Jr3HsckgvJ-6wnfIVIu-ovG75xkb2L-4iuZWZPluSXKjHgYGqBu_45K3HTQndEdkkhiTrK3vo9uALnMxqWE)美元/个，较上年下降；
+
+2022年，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=M1LhDsJDhncl4p7lo8xpgjiDGjQItAcLD394gy2XKjfeJe6xh63qoVs5pA8Jg2t9f3pyCG_Nm_1TFd_15ifY-w)美元/个，较上年增长1.38-1.09=0.29美元/个；
+
+2023年，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=3LbBLhz84rnew6BKcZDuWSgLduLGZQqVwn6UggUUfKhZP9Q1koDQNVh9kAYeYh52)美元/个，较上年增长1.93-1.38=0.55美元/个；
+
+2024年，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=qRGwgd6DFdVMpFOb5Iw8YhlrHgtNQLkCszTxmV8YmV1VzbVa1GUsktT_BOEx5amwCD9kURht5Revc46OhSoc0w)美元/个，较上年增长2.22-1.93=0.29美元/个；
+
+2025年，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=2SrxQKJz2R7z7ETfN5R3ZtQRZi3iVV8ICi0lE7BAsR-CMN9K9VjEIkSkmCOjRZ01165btpgn3VOUuzG5BlSoaw)美元/个，较上年增长2.87-2.22=0.65美元/个。
+
+观察发现题干柱状图呈现逐渐上升的变化趋势，即均价逐年上升，排除A项；前两年的均价差值大于后两年的均价差值，即第二年均价的同比增量大于第三年均价的同比增量，对应C项。
+
+故正确答案为C。
+
+=== G0217 ｜ 资料分析 ｜ 地市级第130题 ｜ 答案C ｜ 复用2卷
+【考点】综合分析/文字资料
+【题干】资料未给出的①和②两个数据中，能够从上述资料中推出的是：
+【选项】A.①和②都能推出 ｜ B.①和②都不能推出 ｜ C.仅①能推出 ｜ D.仅②能推出
+【卷内解析】①：定位文字材料第二段可得，2025年，全国工业饲料总产量34225.3万吨（B），比上年增长8.6%（b）。定位文字材料第四段可得，2025年，全国年产10万吨以上规模饲料生产厂······合计饲料产量22314.6万吨（A），比上年增长14.6%（a）。根据公式：两期比重差![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=zxfa9A6xUawIJ66d3xjHxLyiFJCnm9T-p1NQogrtVC0qrbcueFMnhOai2TdWoZ-q)，则所求![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=82RCKQeInERqIuykmm4avJ94JXNj1KdH_DNcG4xGdMtsxseXZLyZlYmqsSNMtZOiFZdjk_-jGQBW3vuoLB3Uow)，可以推出；
+
+②：定位文字材料第二段可得，2025年，全国工业饲料总产量34225.3万吨，比上年增长8.6%。定位文字材料第四段可得，2025年，全国年产百万吨以上规模饲料企业集团······合计饲料产量占工业饲料总产量的57.0%。材料未给出2025年全国年产百万吨以上规模饲料企业集团饲料产量较上年变化的相关数据，无法计算占比较上年提高多少百分点，无法推出。
+
+综上可知，仅①能够从上述资料中推出。
+
+故正确答案为C。
+
+=== G0218 ｜ 资料分析 ｜ 副省级第131题 ｜ 答案C ｜ 复用1卷
+【考点】基期倍数/文字资料
+【题干】2024年，全国政府性基金预算支出约是收入的多少倍？
+【选项】A.2.5 ｜ B.2.0 ｜ C.1.6 ｜ D.1.3
+【卷内解析】根据题干“2024年······约是······的多少倍”，结合材料时间为2025年，可判定本题为基期倍数问题。定位材料第一段可得：2025年，全国政府性基金预算收入57703.55亿元（B），同比下降7%（b）；全国政府性基金预算支出112873.54亿元（A），增长11.3%（a）。根据公式：基期倍数![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=zxfa9A6xUawIJ66d3xjHxIyfwGgV23Fj-_SJlS_kLduPNGvwB4ZcuPWzoAsYDbfS)，则所求![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=cKswCyagw3yqMejNDxKcUNr7BLuuIUgatCRMg-wGYdpyvNpEgNbl6AhtMB7k0yvSTq-YusFBVGhpZ70pY9bBhg)![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=c4-UiLRj_li-q3spMHtoi79MkzgmdkAvV8NhgH68XK_ePJlu2w_uEOXtaEYuj74WrDmcjgswnksI3ELel19VWoI8SnrsBt5_IGp-EUDEpog)倍。
+
+故正确答案为C。
+
+=== G0219 ｜ 资料分析 ｜ 副省级第132题 ｜ 答案D ｜ 复用1卷
+【考点】文字资料/两期比重
+【题干】2025年，地方政府性基金预算本级收入占全国政府性基金预算收入的比重比上年：
+【选项】A.上升了1.5个百分点以上 ｜ B.上升了不到1.5个百分点 ｜ C.下降了1.5个百分点以上 ｜ D.下降了不到1.5个百分点
+【卷内解析】根据题干“2025年······占······的比重比上年”，结合选项为上升/下降+百分点，可判定本题为两期比重问题。定位材料第一段可得：2025年，全国政府性基金预算收入57703.55亿元（B），同比下降7%（b）；定位材料第二段可得：2025年，地方政府性基金预算本级收入52647.67亿元（A），下降8.2%（a）。根据公式：两期比重差![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=zxfa9A6xUawIJ66d3xjHxLyiFJCnm9T-p1NQogrtVC0qrbcueFMnhOai2TdWoZ-q)，则题干所求![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=VRESSD4LnpvwcLo1cxU8huUacLZTt6spzVJHZ17G-n0a7sM6SkZmLDv0DSXfPn5pDR2HUiRZOYu0F6upBZ6bm3ssGUvTuKXV05uMk6lT9TN1HnNcZbGbD4qmCFyc0g9p)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=GpKaUMjMwqrWf_ZbkAh9iArpWsp8RGXcOhmqsE-z9ngxwbriILVVucYCXESc96rV)，即下降了不到1.5个百分点。
+
+故正确答案为D。
+
+=== G0220 ｜ 资料分析 ｜ 副省级第133题 ｜ 答案A ｜ 复用1卷
+【考点】基期和差/文字资料
+【题干】2024-2025年，中央国有资本经营预算累计收入在以下哪个范围内？
+【选项】A.不到6500亿元 ｜ B.6500亿～7000亿元之间 ｜ C.7000亿～7500亿元之间 ｜ D.超过7500亿元
+【卷内解析】根据题干“2024-2025年，中央国有资本经营预算累计收入······”，结合材料给出2025年全国国有资本经营预算收入及地方国有资本经营预算本级收入相关信息，可判定本题为基期和差问题。定位材料第三段可得：2025年，全国国有资本经营预算收入8546.95亿元，增长25.8%；定位材料第四段可得：2025年，中央国有资本经营预算收入3902.74亿元；定位材料第五段可得：2025年，地方国有资本经营预算本级收入4644.21亿元，增长2.3%。根据公式：基期量![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=EJne-omLhZ0FR1-iNdylh0LmKGv8wpOQUAnm9CrbNr7VhNnzqTPoNQtYF-7ybl37)，则2024年中央国有资本经营预算收入为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=PM1_FxMIQJK9gfSvjyIPrn6RVuAKxVp1gkHfZHv8dVmXAP-GSMtvLJgtYNyOzAbt6HiJioeuGq6oy5Y0XCPTLw)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=Qqd1W8XCA1KyuVJpBs6bix4mOGe_tmatx9J_uluf8PbykpuuLoDyHbtzdLKXkiEz)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=JPtzEATSSLPZWbmAwK1Q9LiYu6ksisibcbypFpn-dGe-eYwhb0zzN6jsLu25u_iA)亿元，题干所求为2263+3902.74=6165.74亿元，在A项范围内。
+
+故正确答案为A。

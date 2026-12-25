@@ -1,0 +1,54 @@
+# ── Python ───────────────────────────────────────────────
+__pycache__/
+
+
+# 构建产物（体积大，不入库；CI 单独编译）
+akaogong-desktop/src-tauri/target/
+akaogong-desktop/node_modules/
+akaogong-desktop/src-tauri/openclaw-runtime/
+akaogong-desktop/src-tauri/openclaw-npm-cache/
+akaogong-desktop/src-tauri/openclaw-plugin-seed/
+akaogong-desktop/dist_backup_*/
+vaulttool/target/
+vaulttool/node_modules/
+.tmp/
+sdk_probe/
+dist_extracted/
+latest_dist/
+
+# ── 根目录逆向分析 / 调试临时产物（不入库）─────────────
+/*.js
+/*.bin
+/*.ps1
+/*.txt
+/REPLICATION_PLAN.md
+/build_error*.txt
+/build_log*.txt
+
+# 安装包与压缩包
+*.exe
+*.msi
+*.apk
+*.dmg
+*.zip
+*.akvault
+*.7z
+
+# 题库内容导出包（含知识卡与方法库，属受控内容）
+名师答疑skill包-*/
+vaulttool/
+
+# 题库明文（体积巨大，且属受控内容）
+02-地区/
+03-知识点/
+09-附件/
+
+# 本地环境
+.idea/
+.vscode/
+.DS_Store
+*.log
+*.pdb
+
+# 注意：akaogong-desktop/dist/ 必须入库
+# Tauri 的 frontendDist 指向它，CI 无法在没有前端源码时重建。

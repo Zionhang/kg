@@ -1,0 +1,1 @@
+function i(n){return n.contentCategoryCode==="SL"||n.uiSubject==="申论知识"?"shenlun":"xingce"}function o(n,t=""){const e=t?t.startsWith("?")?t:`?${t}`:"";return`/thinking/${n}${e}`}export{i as a,o as g};

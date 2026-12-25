@@ -1,0 +1,337 @@
+=== G0181 ｜ 判断推理 ｜ 副省级第111题 ｜ 答案A ｜ 复用2卷
+【考点】削弱论点
+【题干】生态学研究分为实验研究和非实验研究。随着遥感监测、大数据建模等技术的迅猛发展，生态学的研究范式正明显向非实验研究倾斜。研究人员梳理了1990年以来8606篇植物物候研究论文，结果显示，近30多年来树木物候领域发文量呈指数级增长，增量主要来自非实验研究，这一趋势在高影响因子期刊中尤为显著。研究人员认为，非实验研究比实验研究更有助于生态学研究的发展。
+
+以下哪项如果为真，最能削弱上述结论？
+【选项】A.生态系统对环境变化的响应具有高度复杂性，单靠大数据建模难以完整反映 ｜ B.目前的生态学研究有向“重观测，重统计和建模，轻实验”方向倾斜的趋势 ｜ C.实验研究减少是受制于实验周期长、设施维护难及长期资助匮乏等现实困境 ｜ D.非实验研究具有处理大尺度和长周期问题的优点，但也伴随着诸多局限性
+【卷内解析】第一步：找出论点和论据。
+
+论点：非实验研究比实验研究更有助于生态学研究的发展。
+
+论据：近30多年来树木物候领域发文量呈指数级增长，增量主要来自非实验研究，这一趋势在高影响因子期刊中尤为显著。
+
+本题论点说的是“非实验研究”更有助于“生态学研究的发展”，论据说的是“树木物候领域发文量的增量”主要来自“非实验研究”，论据可以合理的得出论点，削弱优先考虑削弱论点。
+
+第二步：逐一分析选项。
+
+A项：指出生态系统对环境变化的响应，单靠大数据建模难以完整反映，说明非实验研究存在根本性短板，不能单独支撑生态学研究，而是要实验与非实验相结合，因此也就不能说它比实验研究更有助于学科发展，否定了论点中的比较关系，削弱论点，可以削弱，当选；
+
+B项：指出目前的生态学研究有向“重观测，重统计和建模，轻实验”倾斜的趋势，重复题干的背景现象，无法削弱，排除；
+
+C项：指出实验研究减少是受制于现实困境，解释了实验研究少的原因，但未涉及与非实验研究的比较，无法削弱，排除；
+
+D项：非实验研究既有优势，也存在诸多局限性，仅客观介绍非实验研究的利弊，但未涉及与实验研究的比较，无法削弱，排除。
+
+故正确答案为A。
+
+同学们，这道题对于A、C两项存在争议，争议根源在于我们对题干论证链条的理解角度不一样：
+
+角度一：把题干理解为“由果归因”的论证过程——由“非实验研究发文增量多”这个现象（果），推出 “是因为非实验研究本身更有助于学科发展，所以大家更多去做它”（因）。
+
+按照这个理解，C项指出实验研究变少是因为周期、经费、设施等现实条件限制，所以非实验研究发文增多可能是因为它好操作，而不是因为它对科研更有贡献，给出了非实验发文增量多的另一个原因，削弱题干的因果链条，在这个角度下，C项更有削弱力度。
+
+角度二：把论点理解为“由因推果”的论证过程——由“非实验研究发文增量多”这个现象（因），推出“非实验研究对比实验研究，对生态学发展的帮助更大”这个评价性结论（果）。
+
+按照这个理解，A项指出仅靠非实验的大数据建模存在根本缺陷，既然这个研究方法有根本性缺陷，那么就不能说非实验研究对科研更有帮助，直接否定论点中的这个价值比较，削弱论点，在这个角度下，A项更有削弱力度；
+
+简言之，两种选项的取舍，取决于我们怎么定位整个文段的论证目的：论点是在解释「为什么非实验发文越来越多」，还是在评判「两类研究谁对学科发展更有利」。两种解读逻辑自洽，因此产生争议。大家备考不用死磕这一道题，重点体会两种论证视角的差别即可。
+
+=== G0182 ｜ 判断推理 ｜ 副省级第112题 ｜ 答案D ｜ 复用1卷
+【考点】补充论据
+【题干】考古人员在亚洲W国遗址发现了8万年前的微型石制尖状器，这些石器极为细小、轻薄且呈三角形，尺寸仅几厘米长，且其几何形态非常匹配轻质箭杆的装配需求。由于箭需要高速飞行，在重量和空气动力学方面有更高要求，考古人员推测，这种微型石制尖状器极有可能是一种古老的箭头。
+
+以下哪项如果为真，最能支持考古人员的推测？
+【选项】A.弓箭能降低猎人接近危险猎物的风险，在旧石器时代，使用弓箭具有显著生存优势 ｜ B.该遗址至今未发现同期的弓或箭杆等，也未发现在动物骨骼中嵌入此类石器的实例 ｜ C.此前最古老的弓箭证据来自非洲，这一发现可能暗示弓箭技术在非洲之外独立发展或更早传播 ｜ D.石器表面显示出微小裂缝和断裂痕迹，这些损伤与高速冲击造成的应力分布一致
+【卷内解析】第一步：找出论点和论据。
+
+论点：这种微型石制尖状器极有可能是一种古老的箭头。
+
+论据：考古人员在亚洲W国遗址发现了8万年前的微型石制尖状器，这些石器极为细小、轻薄且呈三角形，尺寸仅几厘米长，且其几何形态非常匹配轻质箭杆的装配需求。箭需要高速飞行，在重量和空气动力学方面有更高要求。
+
+本题论点说的是“这种微型石制尖状器可能是古老的箭头”，论据说的是“这些石器的几何形态非常匹配轻质箭杆的装配需求”，根据论据可以合理推出论点，二者话题一致，加强优先考虑补充论据。
+
+第二步：逐一分析选项。
+
+A项：该项说的是在旧石器时代使用弓箭具有生存优势，而论点说的是这种微型石制尖状器是否为箭头，话题不一致，无法加强，排除；
+
+B项：该项说的是该遗址未发现同期的弓或箭杆等，也未发现在动物骨骼中嵌入此类石器的实例，即该遗址没有发现支持这种微型石制尖状器是箭头的证据，无法加强，排除；
+
+C项：该项说的是如果这种微型石制尖状器是一种古老箭头可能造成的影响，但无助于论点的成立，话题不一致，无法加强，排除；
+
+D项：该项说的是石器表面显示的损伤与高速冲击造成的应力分布一致，论据中指出箭需要高速飞行，证明该石器和箭存在关联性，补充论据，当选。
+
+故正确答案为D。
+
+=== G0183 ｜ 判断推理 ｜ 副省级第113题 ｜ 答案C ｜ 复用1卷
+【考点】加强选非题
+【题干】深根植物是指主根发达、能深入土壤深层生长的植物，具有极强的抗旱和固土能力。与浅根植物不同，深根植物无论降水多寡，都能持续进行光合作用，并将大量的碳储存在深层根系中。由于深层土壤不易受干扰，微生物活性低，这些碳可以被封存几十年甚至上百年。因此，深根植物是极具潜力的天然碳汇。
+
+以下各项如果为真，除哪项外均能支持上述观点？
+【选项】A.相比浅根植物，深根植物对干旱、火灾等环境压力更具抵抗力，碳汇功能不易中断 ｜ B.深根植物根系与菌根真菌共生，促进土壤微团聚体的形成，将有机碳包裹在矿物颗粒中，形成物理保护性碳库 ｜ C.许多深根植物可在贫瘠、退化或盐碱土地上生长，适合在非耕地上大规模推广，避免与农作物竞争土地资源 ｜ D.陆地生态系统约70%的有机碳储存于土壤，而这部分有机碳的主要来源是深根植物
+【卷内解析】第一步：找出论点和论据。
+
+论点：深根植物是极具潜力的天然碳汇。
+
+论据：深根植物无论降水多寡，都能持续进行光合作用，并将大量的碳储存在深层根系中。由于深层土壤不易受干扰，微生物活性低，这些碳可以被封存几十年甚至上百年。
+
+本题为选非题，将可以加强的选项排除即可。
+
+第二步：逐一分析选项。
+
+A项：指出深根植物的碳汇功能不易中断，说明其固碳过程稳定持续，证明了深根植物是极具潜力的天然碳汇，补充论据，排除；
+
+B项：指出深根植物根系可以将有机碳包裹在矿物颗粒中，形成物理保护性碳库，有利于深根植物稳固持久地进行碳封存，证明了深根植物是极具潜力的天然碳汇，补充论据，排除；
+
+C项：指出深根植物适合在非耕地上大规模推广，但推广与固碳能力无关，话题不一致，无法加强，当选；
+
+D项：指出深根植物是陆地生态系统中土壤有机碳的主要来源，说明深根植物具有很强的固碳能力，证明了深根植物是极具潜力的天然碳汇，补充论据，排除。
+
+本题为选非题，故正确答案为C。
+
+=== G0184 ｜ 判断推理 ｜ 副省级第114题 ｜ 答案B ｜ 复用2卷
+【考点】削弱选非题
+【题干】近年来，H地区曾经较为稳定的小家电市场开始萎缩，尤其是厨房类小家电的订单明显变少。一些人认为，尽管H地区的消费者群体数量没有明显变化，但消费者购买小家电更关注实用性与复购价值，许多小家电买后易闲置，导致消费者在购买时更加谨慎。因此，消费者购物理念的变化是H地区小家电市场萎缩的主要原因。
+
+以下各项如果为真，除哪项外均能质疑上述结论？
+【选项】A.H地区市场上扎堆出现大量同类小家电产品，外观高度雷同，缺乏创新 ｜ B.一些功能单一的小家电，可替代性强，使用频率低，逐渐被消费者视为“伪需求” ｜ C.部分小家电比如传统烤箱，使用门槛高、清洁麻烦，影响用户体验，导致销量不佳 ｜ D.近年来，H地区房地产市场低迷，装修项目减少，直接影响小家电等配套产品的销售
+【卷内解析】第一步：找出论点和论据。
+
+论点：消费者购物理念的变化是H地区小家电市场萎缩的主要原因。
+
+论据：尽管H地区的消费者群体数量没有明显变化，但消费者购买小家电更关注实用性与复购价值，许多小家电买后易闲置，导致消费者在购买时更加谨慎。
+
+本题论点和论据讨论的都是消费者购物理念变化与小家电市场萎缩的关系，二者话题一致，本题为削弱选非题，排除能够削弱的选项即可。
+
+第二步：逐一分析选项。
+
+A项：该项指出H地区市场上出现大量同类小家电产品，缺乏创新，说明H地区小家电市场萎缩可能是由缺乏创新导致的，他因削弱，可以削弱，排除；
+
+B项：该项说明功能单一、可替代性强、使用频率低的小家电逐渐被消费者视为“伪需求”，说明消费者的购物理念正在改变，可能是消费者购物理念的变化导致H地区小家电市场萎缩，补充论据，可以加强，不能削弱，当选；
+
+C项：该项通过举例指出传统烤箱等部分小家电使用门槛高、清洁麻烦，影响用户体验并导致销量不佳，说明H地区小家电市场萎缩可能是由产品自身缺陷导致的，他因削弱，可以削弱，排除；
+
+D项：该项指出近年来H地区房地产市场低迷、装修项目减少直接影响小家电等配套产品的销售，说明H地区小家电市场萎缩可能是由房地产市场低迷导致的，他因削弱，可以削弱，排除。
+
+本题为选非题，故正确答案为B。
+
+=== G0185 ｜ 判断推理 ｜ 副省级第115题 ｜ 答案C ｜ 复用1卷
+【考点】从最大信息开始推
+【题干】某单位招聘了张、王、李、陈4名新职员，拟安排4人在甲、乙、丙、丁4个岗位分别锻炼一个季度。每个季度每个岗位各安排1人。已知：（1）王第二季度在乙岗位锻炼；（2）第四季度在丙岗位锻炼的是陈；（3）张第一季度在甲岗位锻炼，第三季度在丁岗位锻炼。
+
+若第四季度在丁岗位锻炼的是李，则可以推出：
+【选项】A.李第一季度在丁岗位锻炼 ｜ B.陈第二季度在甲岗位锻炼 ｜ C.李第三季度在乙岗位锻炼 ｜ D.陈第一季度在丁岗位锻炼
+【卷内解析】第一步：分析题干条件。
+
+（1）王第二季度在乙岗位锻炼；
+
+（2）第四季度在丙岗位锻炼的是陈；
+
+（3）张第一季度在甲岗位锻炼，第三季度在丁岗位锻炼；
+
+（4）第四季度在丁岗位锻炼的是李；
+
+（5）拟安排4人在甲、乙、丙、丁4个岗位分别锻炼一个季度，每个季度每个岗位各安排1人。
+
+第二步：根据题干条件进行推理。
+
+本题信息较多，故采用列表法辅助推理。将已知信息填入表格：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a296ce17078b87.png?width=700)
+
+题干条件中关于“丁岗位”的信息最多，为最大信息，优先从“丁岗位”入手推理。
+
+由条件（3）和条件（4）可知，丁岗位第三季度为张、第四季度为李，剩余第一、二季度只能由王、陈担任；结合条件（1）王第二季度在乙岗位，可得第二季度丁岗位为陈，第一季度丁岗位为王。
+
+已知陈第二季度在丁岗位，再结合条件（2）和条件（3）中“张第一季度在甲岗位”可知，陈第三季度在甲岗位，那么陈第一季度在乙岗位。再结合条件（1）和条件（4）可知，李第三季度在乙岗位，那么张第四季度乙岗位，张第二季度丙岗位。
+
+根据上述推理可知张第二季度在丙岗位，李第三季度在乙岗位，再结合条件（2）可知，李第一季度在丙岗位，那么王第三季度在丙岗位，进而可以推出王第四季度在甲岗位，李第二季度在甲岗位（如下表所示），C项正确，当选。
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a296ce584fd3b8.png?width=700)
+
+故正确答案为C。
+
+=== G0186 ｜ 资料分析 ｜ 行政执法卷第111题 ｜ 答案B ｜ 复用1卷
+【考点】增长量计算/统计表
+【题干】2025年2-12月，我国外汇储备环比增长100亿美元以上的月份有几个？
+【选项】A.8 ｜ B.7 ｜ C.6 ｜ D.5
+【卷内解析】根据题干“2025年2-12月······环比增长100亿美元以上的月份有几个”，可判定本题为增长量计算问题。定位统计表可得2025年1-12月我国外汇储备数据。根据公式：增长量=现期量-基期量，可知2025年2-12月我国外汇储备环比增长量分别为：
+
+2月，![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=VaNqUjyyI7NMt4tOcwbJPSrb7bvEZ9udpTRqa1tM4JU)亿美元>100亿美元，满足；
+
+3月，![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=O9coi-_-xJolExXSAPkorMBM4twV6HlBPcqIoIY2GtM)亿美元>100亿美元，满足；
+
+4月，![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=nCTPuf2NRrSqeZnprcturE6OVbHMV13Z1j9-2aSkdlM)亿美元>100亿美元，满足；
+
+5月，![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=JY-0ZV8n7_Lbp2DLopN1oXM9vMTOek34kGsGBRYOMTI)亿美元<100亿美元，不满足；
+
+6月，![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=-uJbOJOrhth7-PwtGhteznmaFxvbCB6O_fiz2mVKuSo)亿美元>100亿美元，满足；
+
+7月，32922.35−33174.22<0，不满足；
+
+8月，![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=NGdV1vQuCC_KKxwonlO-kXmvBiP1BQqYXSa2-RwDsEI)亿美元>100亿美元，满足；
+
+9月，![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=qgQxcQmjkXTJad0Dn9DwfabJYPjJIat0lXOoMqQPABQ)亿美元>100亿美元，满足；
+
+10月，![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=Sfj1TfZE1oUXLo7TdO4UeB58gD-_Mc7iD0FiaKBmFJU)亿美元<100亿美元，不满足；
+
+11月，![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=hCYQytTJ98kPYIdmnRb7S0zVWi60C-Dzhd84eovXwqo)亿美元<100亿美元，不满足；
+
+12月，![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=NmpyHUepZp3WkiF4o2U8WVEejeVkJUG1nrY8tDtkS9Q)亿美元>100亿美元，满足。
+
+综上，2025年2-12月我国外汇储备环比增长100亿美元以上的月份有2、3、4、6、8、9、12月，共7个。
+
+故正确答案为B。
+
+=== G0187 ｜ 资料分析 ｜ 行政执法卷第112题 ｜ 答案D ｜ 复用1卷
+【考点】增长量计算/现期倍数/统计表
+【题干】2025年12月我国官方储备资产中，特别提款权相比1月增量约是基金组织储备头寸同期增量的多少倍？
+【选项】A.23.7 ｜ B.11.3 ｜ C.5.4 ｜ D.2.8
+【卷内解析】根据题干“2025年12月······约是······的多少倍”，结合材料时间有2025年12月，可判断本题为现期倍数问题。定位表格材料可得：2025年1月、12月特别提款权分别为527.12亿美元、558.24亿美元；2025年1月、12月基金组织储备头寸分别为100.48亿美元、111.79亿美元。根据公式：增长量=现期量-基期量，可得，特别提款权增量=558.24-527.12=31.12亿美元；基金组织储备头寸增量=111.79-100.48=11.31亿美元。故所求倍数![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=DXM-xTx2AqsKuwdq6s-KJwpylQ2IfOW0Ml0TDeSb6_Wc62DyBMRxahamyr5hWoaVbN69tP8xg3Nw83PotNXZVQ)倍。
+
+故正确答案为D。
+
+=== G0188 ｜ 资料分析 ｜ 行政执法卷第113题 ｜ 答案C ｜ 复用1卷
+【考点】统计表/平均数的增长率
+【题干】如2025年1月和12月，我国黄金储备量分别为7345万盎司和7415万盎司，则2025年12月黄金单价相较1月上升了（ ）。
+【选项】A.80%以上 ｜ B.60%—80%之间 ｜ C.40%—60%之间 ｜ D.不到40%
+【卷内解析】根据题干“······2025年12月······单价相较1月上升了”，结合选项为百分数，可判定本题为平均数的增长率问题。定位表格材料可得：2025年1月和12月，我国黄金储备金额分别为2065.34亿美元和3194.50亿美元。根据题干可得：2025年1月和12月，我国黄金储备量分别为7345万盎司和7415万盎司。根据公式：单价![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=9WNB2qck8IYBkRAhHm02lJa3XBSZcyjFl3-t-lJkL30aK9FSFO2o1Y6NJxPgC2vl)，则2025年12月黄金单价![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=QEpy8jRuBEV3pYNbnBmwQcfGb4fBVs0qq0SrpdmHlOo)万美元/盎司，2025年1月黄金单价![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=8PjF8C6z4u66xDRY7bpXSPK_AeE0jup3GJd8Eftt-H4)万美元/盎司。根据公式：增长率![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=-eSTkrmMB_szgxR6k2eIP6gnTIOhGe-PlYjC3FIikUlD0kHeGzZpShbW9xKAT5JvS5Ur9tBEIbxUFyPOAhY-6g)，则2025年12月黄金单价相较1月上升了![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=cEpiDQW_W1hcnYdR5z5IE54xs176Oaw6j--AuLfBDXJLewbg0tHcr0xsOFt38ZfCo1XN7SqnO999_9WzZjvvkyNCHawV-CPCtk-9qPjRy3tKWI6D31alebS8cLy73Wo7s2J-uw6-MPxgod5bC311LaQEZDOZgCZ_VUjXiF8vwmxa9qVTNTXwl2qnLgxvwG9SbdKHNUumzvKwvr-h9E5GLg)，在C项范围内。
+
+故正确答案为C。
+
+=== G0189 ｜ 资料分析 ｜ 行政执法卷第114题 ｜ 答案D ｜ 复用1卷
+【考点】增长量比较/统计表
+【题干】以下柱状图反映了2025年6-9月间哪一类官方储备资产环比增量的变化情况（横轴位置表示增量为0）？
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a2263f2149bd87.png?width=700)
+【选项】A.基金组织储备头寸 ｜ B.特别提款权 ｜ C.黄金 ｜ D.其他储备资产
+【卷内解析】根据题干“······环比增量的变化情况······”，可判定本题为增长量比较问题。定位统计表可知2025年5-9月我国五类官方储备资产情况。根据公式：增长量=现期量-基期量，结合图形可知4个环比增量数值为负正正负，验证如下：
+
+A项，基金组织储备头寸2025年7月环比增量=109.28-112.86<0，不符合柱状图变化趋势，排除；
+
+B项，特别提款权2025年6月环比增量=559.30-552.18>0，不符合柱状图变化趋势，排除；
+
+C项，黄金2025年6月环比增量=2429.31-2419.88>0，不符合柱状图变化趋势，排除。
+
+故正确答案为D。
+
+=== G0190 ｜ 资料分析 ｜ 行政执法卷第115题 ｜ 答案C ｜ 复用1卷
+【考点】现期计算/统计表
+【题干】如我国各项官方储备资产环比增量均保持2025年12月水平不变，则我国官方储备资产中基金组织储备头寸达到130亿美元的月份，当月外汇储备将在以下哪个范围内？
+【选项】A.超过3.7万亿美元 ｜ B.3.6万亿~3.7万亿美元之间 ｜ C.3.5万亿~3.6万亿美元之间 ｜ D.不到3.5万亿美元
+【卷内解析】根据题干“······环比增量均保持2025年12月水平不变······达到130亿美元的月份······”，可判定本题为现期计算问题。定位统计表可得2025年11月和12月我国基金组织储备头寸、外汇储备。2025年12月我国基金组织储备头寸环比增量=111.79-110.59=1.20亿美元，根据公式：现期量=基期量+增长量×n，可列式：![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=ksYn0iPot_y9ec931_RFXd5_vOSSl_DxcBr_Ah0hRpQ)，解得![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=AAqNnMeP8VVEQcsUEQX3KQ)，则至少需要16个月才能达到130亿美元；2025年12月我国外汇储备环比增量=33578.69-33463.72![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=C-9PzXl-5PXy_4sLgavQ9Q)115亿美元，16个月后外汇储备=33578.69+115×16![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=C-9PzXl-5PXy_4sLgavQ9Q)33600+1800=35400亿美元=3.54万亿美元，在C项范围内。
+
+故正确答案为C。
+
+=== G0191 ｜ 资料分析 ｜ 副省级第116题 ｜ 答案B ｜ 复用2卷
+【考点】一般增长率/综合资料
+【题干】2024年，我国非田协认证全程马拉松赛事参赛规模同比（ ）。
+【选项】A.增加了不到5% ｜ B.增加了5%以上 ｜ C.减少了不到5% ｜ D.减少了5%以上
+【卷内解析】根据题干“2024年······同比”，结合选项为增加/减少+百分数，可判定本题为一般增长率问题。定位统计表可得：2023年、2024年我国全程马拉松赛事参赛规模分别为106.78万人次、116.64万人次，其中田协认证参赛规模分别为91.53万人次、100.30万人次。则2023年、2024年我国非田协认证全程马拉松赛事参赛规模分别为106.78-91.53=15.25万人次、116.64-100.30=16.34万人次。根据公式：增长率![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=EJne-omLhZ0FR1-iNdylh-fU73O8_CUBrJlYmyFWqBEzPp7dq_Ckm4TwL4gCiOZx)，可得所求增长率![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=hOjzpOYh86k_ylx-OCq97r5UwtkDC9ss7J6S7-LyyDOivmtjD4hBuSx0Z5xFqsQCquJPRuCCwVNmE9maprhkrmLyS41OiQkhh-CKKl0Wx14)，即增加了约7%，在B项范围内。
+
+故正确答案为B。
+
+=== G0192 ｜ 资料分析 ｜ 副省级第117题 ｜ 答案C ｜ 复用2卷
+【考点】增长量计算/综合资料
+【题干】2025年，我国A类认证路跑赛事拉动效应同比增量在以下哪个范围内？
+【选项】A.不到30亿元 ｜ B.30亿—50亿元之间 ｜ C.50亿—70亿元之间 ｜ D.超过70亿元
+【卷内解析】根据题干“2025年······同比增量在以下哪个范围内”，可判定本题为增长量计算问题。定位文字材料可得：2025年，我国A类认证路跑赛事共实现454亿元拉动效应，同比提升15.7%。根据公式：增长量![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=EJne-omLhZ0FR1-iNdylh0LmKGv8wpOQUAnm9CrbNr7GYflxxHB-By4iswU1BlQgC0NQaXUUmUFBT3IefeIpwA)，则题干所求为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=kxX1_XCP982GO1xULLW1GJUAlWB8KkMf75WY7ZslPwNny6GEvlsqRF4njoxoSXLR)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=5QHkSifvan-Z3Fxie9mWrarziLIUweRdGZe88Mue7Hzw6Ql2V_ImkD1s5UV4xNMCnfIbOB-6jRue5lTQvzTjvg)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=UxMh0vTFIlREf36xNBOfpOFCmwql1q0nG_nqvnCrdCQ)亿元，在C项范围内。
+
+故正确答案为C。
+
+=== G0193 ｜ 资料分析 ｜ 副省级第118题 ｜ 答案B ｜ 复用2卷
+【考点】现期倍数/综合资料
+【题干】2025年，我国半程马拉松赛事场均参赛规模约是全程马拉松的多少倍？
+【选项】A.1.3 ｜ B.1.7 ｜ C.2.0 ｜ D.2.3
+【卷内解析】根据题干“2025年······约是······的多少倍”，结合材料给出2025年的相关数据，可判定本题为现期倍数问题。定位统计表可得：2025年半程马拉松举办场次为359场，参赛规模为329.69万人次；全程马拉松举办场次为235场，参赛规模为124.40万人次。根据公式：场均参赛规模![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=eed_8slj_cIOVkJ0gyxJ3_36eIhJRS5DWHkUk7ocPznYqtXiWrfuQw9xs3mHnJe-8-WNljlxwn-qgC3l8-9a4A)，则题干所求为![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=HyJz5npuWz9QmYOeJld6Gvv_u82Zw2m7L-ZgR9AptfDbT5WUCB8TUrmildu43XaH)![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=VlB8xQzADl6g-kPcUpIAt9ioz3v9RDnSUR-EnymKF4jkjhfGfkB8ViYspehDwCGCAPODArBPSg_YhXP4HyBvfV_GtNvnaSeZTrsBqG1_FQE)，与B项最接近。
+
+故正确答案为B。
+
+=== G0194 ｜ 资料分析 ｜ 地市级第119题 ｜ 答案D ｜ 复用2卷
+【考点】现期平均数/综合资料
+【题干】2023~2025年，我国举办的半程马拉松比赛中，非田协认证赛事场均参赛规模不到5000人/场的年份有几个？
+【选项】A.0 ｜ B.1 ｜ C.2 ｜ D.3
+【卷内解析】根据题干“2023~2025年······场均参赛规模······”，结合材料时间为2023~2025年，可判定本题为现期平均数问题。定位统计表可得2023~2025年我国半程马拉松赛事举办情况。根据公式：场均参赛规模![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=O3FI9JHAPRNFBTpmJYwRQ7jspj8k3gQmmJyiii7SJxaoDZ-wZP3N5khi0brg2HOP)，则2023~2025年，我国举办的半程马拉松比赛中，非田协认证赛事场均参赛规模分别为：
+
+2023年，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=SHIXDkqKBAKvT88tz3ARY9w9_OgJH8gEL6mHOuu0v3cdfJxkhpxix77LbKEZ-CbuSY_U8scxnLxRFsKsfPWIXg)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=z9kRYnOu2jx4p4PO4w1efUVqIOcvWpRGAZL62Fs3CLg)人/场<5000人/场，满足；
+
+2024年，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=4_OvXWeycXsYkqbflvRb-tGSlxKojJbL_C_3kyV8ShvZOALFzDPqny54iwC6HB2EHVixUJmW3luSM0jmbng0xQCJgr--jGslqtsn8YuM7Yk)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=z9kRYnOu2jx4p4PO4w1efUVqIOcvWpRGAZL62Fs3CLg)人/场<5000人/场，满足；
+
+2025年，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=ZD5FJ0c8-Dy9ASZS-mtgFuN18lMcWtV-yCGiTqBoa8_Gt9LVmRfc5qDFHN5_7QfN9moE2FbpYAOJQGaecOjqpb-PpUeyIAx71Z2GszzCQ8s)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=z9kRYnOu2jx4p4PO4w1efUVqIOcvWpRGAZL62Fs3CLg)人/场<5000人/场，满足。
+
+综上，2023~2025年满足条件的年份有3个。
+
+故正确答案为D。
+
+=== G0195 ｜ 资料分析 ｜ 副省级第120题 ｜ 答案A ｜ 复用1卷
+【考点】现期比重/综合资料
+【题干】以下折线图中，最能准确反映2023~2025年间，田协认证半程马拉松参赛规模占当年半程马拉松总参赛规模比重变化情况的是（ ）。
+【选项】A.![](https://fb.fbstatic.cn/api/tarzan/images/1a2277aed383a62.png?width=700) ｜ B.![](https://fb.fbstatic.cn/api/tarzan/images/1a2277afd4ab773.png?width=700) ｜ C.![](https://fb.fbstatic.cn/api/tarzan/images/1a2277b0bcf5f58.png?width=700) ｜ D.![](https://fb.fbstatic.cn/api/tarzan/images/1a2277b1b2cb0f0.png?width=700)
+【卷内解析】根据题干“以下折线图中，最能准确反映2023~2025年间······占······比重变化情况的是”，结合材料时间为2023~2025年，可判定本题为现期比重问题。定位统计表可得：2023~2025年，我国田协认证半程马拉松参赛规模分别为159.47万人次、192.87万人次、246.78万人次；半程马拉松总参赛规模分别为237.72万人次、299.68万人次、329.69万人次。根据公式：比重![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=ENG1-D-nqZhIk8gs4ilun2EGN1pSWFH0nEZO5D2kE_w)，可得2023~2025年间，田协认证半程马拉松参赛规模占当年半程马拉松总参赛规模的比重分别为：
+
+2023年，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=FRZk2qwrGezRNB7dcFb07C7mofxiCutoSqlOt-5fOhp1l7HP0t4VJS2ANkRMBB-njhiu8iAE69DXd-lmfnPWcQ)；
+
+2024年，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=F1pXIq1tvEZt6jqqfzhJgp44HllJS17UNSScQO8zjqaZf2M9KDF8eIsOzJkaWycewr0wlkhs9Hqq5zxOgQIBAg)；
+
+2025年，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=nF-fY89b78uXo2QJZAfSEGolrnd5DJMJskrK7-tksEkPzdxIbcRUTUqiX4GPmj1zsY5Nu4jOt5LStm_USFabdA)。
+
+比较可知，2023~2025年田协认证半程马拉松参赛规模占当年半程马拉松总参赛规模的比重先降后升，只有A项满足。
+
+故正确答案为A。
+
+=== G0196 ｜ 资料分析 ｜ 地市级第120题 ｜ 答案A ｜ 复用1卷
+【考点】现期比重/综合资料
+【题干】以下折线图中，最能准确反映2023~2025年间，田协认证半程马拉松参赛规模占当年半程马拉松总参赛规模比重变化情况的是（ ）。
+【选项】A.![](https://fb.fenbike.cn/api/tarzan/images/1a2277aed383a62.png?width=700) ｜ B.![](https://fb.fbstatic.cn/api/tarzan/images/1a2277afd4ab773.png?width=700) ｜ C.![](https://fb.fbstatic.cn/api/tarzan/images/1a2277b0bcf5f58.png?width=700) ｜ D.![](https://fb.fbstatic.cn/api/tarzan/images/1a2277b1b2cb0f0.png?width=700)
+【卷内解析】根据题干“以下折线图中，最能准确反映2023~2025年间······占······比重变化情况的是”，结合材料时间为2023~2025年，可判定本题为现期比重问题。定位统计表可得：2023~2025年，我国田协认证半程马拉松参赛规模分别为159.47万人次、192.87万人次、246.78万人次；半程马拉松总参赛规模分别为237.72万人次、299.68万人次、329.69万人次。根据公式：比重![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=ENG1-D-nqZhIk8gs4ilun2EGN1pSWFH0nEZO5D2kE_w)，可得2023~2025年间，田协认证半程马拉松参赛规模占当年半程马拉松总参赛规模的比重分别为：
+
+2023年，![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=FRZk2qwrGezRNB7dcFb07C7mofxiCutoSqlOt-5fOhp1l7HP0t4VJS2ANkRMBB-njhiu8iAE69DXd-lmfnPWcQ)；
+
+2024年，![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=F1pXIq1tvEZt6jqqfzhJgp44HllJS17UNSScQO8zjqaZf2M9KDF8eIsOzJkaWycewr0wlkhs9Hqq5zxOgQIBAg)；
+
+2025年，![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=nF-fY89b78uXo2QJZAfSEGolrnd5DJMJskrK7-tksEkPzdxIbcRUTUqiX4GPmj1zsY5Nu4jOt5LStm_USFabdA)。
+
+比较可知，2023~2025年田协认证半程马拉松参赛规模占当年半程马拉松总参赛规模的比重先降后升，只有A项满足。
+
+故正确答案为A。
+
+=== G0197 ｜ 资料分析 ｜ 行政执法卷第116题 ｜ 答案C ｜ 复用3卷
+【考点】增长量计算/统计图
+【题干】2025年12月末，全国电动汽车公共充电设施（枪）比1月末增加了（ ）。
+【选项】A.120万个以上 ｜ B.110万—120万个之间 ｜ C.100万—110万个之间 ｜ D.不到100万个
+【卷内解析】根据题干“2025年12月末······比1月末增加了”，结合选项带单位，可判定本题为增长量计算问题。定位图1可得：2025年12月末，全国电动汽车公共充电设施（枪）数量为471.7万个；2026年1月末数量为480.1万个，同比增长31.2%。根据公式：基期量![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=-eSTkrmMB_szgxR6k2eIP_JlKTwRacka5nYg3t32iDAoxwg6s-g2W4YwWyy7vjq34qdIaDSDFTpgBjVa4D0GHg)，则2025年1月末全国电动汽车公共充电设施（枪）数量为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=dFQFxcG23hMk0nesioqTx9HTVUwumrOHk0TsvdZtknGKlUQSHXBmprr6gIk-tIHq-Ys5DLIJwFJD4kXkkiPslw)万个。根据公式：增长量=现期量-基期量，则2025年12月末，全国电动汽车公共充电设施（枪）比1月末增加了471.7-366=105.7万个，在C项范围内。
+
+故正确答案为C。
+
+=== G0198 ｜ 资料分析 ｜ 行政执法卷第121题 ｜ 答案B ｜ 复用1卷
+【考点】现期比重/综合资料
+【题干】2025年S市旅游净游客量同比正增长的区约占全市所有区总数的（ ）。
+【选项】A.81% ｜ B.75% ｜ C.69% ｜ D.63%
+【卷内解析】根据题干“2025年······约占······”，结合材料时间为2025年，可判定本题为现期比重问题。定位统计图可知2025年S市各区旅游净游客量的同比增速。观察可知，S市共16个区，旅游净游客量同比正增长的区为A区、C区、D区、E区、F区、G区、H区、I区、J区、K区、L区、M区，共12个。根据公式：比重![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=9WNB2qck8IYBkRAhHm02lOY1JSwa8E6xbwkWHSD6uerSJhmU7adTgDcNJEPzf7O1)，则所求![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=hPaMtV7Irc03pX8qah-5iU_-dO7DDVIXA5BjCpAiF06dcAt65et-up1Bb2fMePVX)。
+
+故正确答案为B。
+
+=== G0199 ｜ 资料分析 ｜ 副省级第122题 ｜ 答案B ｜ 复用3卷
+【考点】统计图/简单加减计算
+【题干】2025年下半年，全国电动汽车私人充电设施（枪）月末数量同比增速与公共充电设施（枪）月末数量同比增速差值最小的月份是（ ）。
+【选项】A.11月 ｜ B.10月 ｜ C.9月 ｜ D.8月
+【卷内解析】定位图1可知2025年7~12月全国电动汽车私人充电设施（枪）月末数量的同比增速和全国公共充电设施（枪）月末数量的同比增速。各选项所求月末同比增速差值分别为：
+
+11月，57.8%-36.0%=21.8%；
+
+10月，59.4%-39.5%=19.9%；
+
+9月，60.0%-40.0%=20%；
+
+8月，59.6%-37.8%=21.8%。
+
+比较可知，10月末同比增速差值最小。
+
+故正确答案为B。
+
+=== G0200 ｜ 资料分析 ｜ 行政执法卷第122题 ｜ 答案D ｜ 复用1卷
+【考点】现期比重/综合资料
+【题干】以下4个区中，2025年购物花费占当年旅游花费比重最高的区是（ ）。
+【选项】A.E区 ｜ B.H区 ｜ C.J区 ｜ D.L区
+【卷内解析】根据题干“······2025年······占······比重最高的区是”，结合材料时间为2025年，可判定本题为现期比重问题。定位统计表可得2025年E区、H区、J区、L区旅游花费。根据公式：比重![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=9WNB2qck8IYBkRAhHm02lOY1JSwa8E6xbwkWHSD6uerSJhmU7adTgDcNJEPzf7O1)，可得E区购物花费占当年旅游花费比重为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=rjx_LxpEhNwsXR0oHGMAn6gATUkxkcznMtoISRHtXIR56uUkQjF7cK1CFv5pl-jU)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=GR6HzZU_eYGHPVomp1MMay4171FZEU9fUGuPziFZdVyPAElR3X33Zmf-R1EIdWbobXdkmjgTmJ6A_Sjn1p1Hpg)，H区购物花费占当年旅游花费比重为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=RU56kNgXEhcLOkkloKSGhY23QLCvgYXxcYKFl8vCDQDYtHKcHxA0gyzfqD5k73CN)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=LhEhXlx8Iga_-4ROFLzbDo5eT3WQouveb_cdaWlvEFt5rQGnnD2LDGfkjbKX5W8wgNRFT-Usymzb4gImY5utPQ)，J区购物花费占当年旅游花费比重为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=fwLOQRptEZ16MQL31a_CHBbsSB3eKCsuoCS5XMZ71WKcHxb5581hq7k50RUH33S4)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=sCAfbuAYvKehY-1QDyeVXf86W23ptw7qIxxiHkpMQRQC_0RkuGa06YlbOK-JCLsg6656n_bqZNudnkY9XHNxrQ)，L区购物花费占当年旅游花费比重为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=JeS8eS40xDdyxBCDYHZC8Qb8oGgHWknoO87usSK-vNgNz70fVcWUwX0SVhcn-47R)![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=KeJIwjOe7fZYA7kcNBh6QG5R8IngG4BF_UmHPdas53SoJv_yt_w-5ESbPdltHl__jOemzfLI2J9PsBX0RWaIlg)，比较可知，比重最高的为L区。
+
+故正确答案为D。

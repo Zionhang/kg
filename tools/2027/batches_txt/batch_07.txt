@@ -1,0 +1,287 @@
+=== G0121 ｜ 数量关系 ｜ 副省级第80题 ｜ 答案B ｜ 复用1卷
+【考点】几何结论类-相似图形
+【题干】将1张长方形纸ABCD如图沿对角线折叠后，BD长度是AC的4倍。问AB长度是BC的多少倍？
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a2275eae088d67.png?width=700)
+【选项】A.![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=uDw3dUF4BoEwDoPf6WZEtg) ｜ B.![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=9VPpzWxbSTK037Fzf9BtKuU9VzbOl8hJr4oYxFydudo) ｜ C.![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=wNj5EdjVdJ_C6iFYV5fOaQgQ5zzeCBuXJMSbDdOUGMA) ｜ D.![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=ynLyHpSC3qHQUyUbOBrnagNEEitBMrZV7qQ-lv69LEM)
+【卷内解析】如图所示，长方形纸ABCD如图沿对角线折叠后，将DB看作底边可得到梯形ACBD。赋值AC=1，DB=4。
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a2275eaf8f8fc4.png?width=700)![](https://fb.fbstatic.cn/api/tarzan/images/1a2275eb139e490.png?width=700)
+
+在矩形ABCD中，AB=CD，BC=AD，且![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=_M0pjet03uwx2F_YHuxEmj05mzx4KY80zS-a3gqXk8PhCn7jdYYnh2-eWasgE17k)，所以![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=RLE3lV2umSWAvBI-sJ78iQ)与![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=e49_ECYKuHcubJwToP7w9g)是全等三角形。如下图所示，过A点作![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=dYVZGWc_L8igWa1EMogccQ)，过C点作![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=CLOD3fkt2jl_rV49ZbWFPw)，则AE与CF平行，又因为它们分别为![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=RLE3lV2umSWAvBI-sJ78iQ)与![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=e49_ECYKuHcubJwToP7w9g)的高，所以AE=CF，可得四边形AEFC为矩形，则EF=AC=1，DE=BF=![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=N2smfhGtsnPLtO0aBHLq9PowPoKbjrT22JuJzyg4gEk)=![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=NhbMZEMiQ8SlMI5qAoVrcw)。因为![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=_M0pjet03uwx2F_YHuxEmsN_ueIHMnRC4gucpFVyr227b-cYySOVuNQGobfmS5Sx)，则![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=wvBrR4LmvvZi4KROSKR-cbl-cMSlZSo7NJihfV-vBiNkOzYGka6wawCFHlIIQJFp)，可得![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=r1IbFknJdXLJ5VYpYmE7GjsB3V4VCPvP3v0W2TeedPk)，所以![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=CTo5iFQxQdGyLfmbY-ubYmHeL_sKlgNEIjlATqHb0Lk)。根据相似三角形对应边成相似比，可得![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=1axRX3xfDuQSY3urE5gmcpTovDVYANf5PP-EAUfZMSn6sA0hffPFZC2sW6FlZ8PT)，则![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=O2RaJ0b5Y416gGjfLkPU0y7YFOjExLQAqnegZuI4TfMINCdqhssTANVrL9-ogHjfIA8f0DSai9BMHPE61SEMew)，解得AE=![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=9VPpzWxbSTK037Fzf9BtKsWX7-PIzwEZWUBwMS0Ke-M)。因为BC=AD，则![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=Iq52oGemXxyjmBVTxIq1BAImPN8ZfPG3TBgA_LlLeKBV9wd84pYC5LAId2_npmfhlep7QAz3I7MzUMa6ec6UzjMAFDbX8GUzOtioIdM-h7xY3iSuvhvRkTkfa7POygUb)。
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a2275eb2b6ed27.png?width=700)
+
+故正确答案为B。
+
+=== G0122 ｜ 判断推理 ｜ 地市级第76题 ｜ 答案B ｜ 复用1卷
+【考点】样式规律-加减同异
+【题干】以下四组图形，除哪项外均呈现相同的规律性？
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a22626ccb4e1e1.png?width=700)
+【选项】A.A ｜ B.B ｜ C.C ｜ D.D
+【卷内解析】元素组成相似，优先考虑样式规律。A、C、D三项中，图一和图二求异之后顺时针旋转![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=misDuHztb0QSL2QPyHVgxQ)得到图三，均排除；B项中，图一和图二求异之后逆时针旋转![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=misDuHztb0QSL2QPyHVgxQ)得到图三，当选。
+
+本题为选非题，故正确答案为B。
+
+=== G0123 ｜ 判断推理 ｜ 地市级第77题 ｜ 答案C ｜ 复用1卷
+【考点】位置规律-平移
+【题干】从所给的四个选项中，选择最合适的一个填入问号处，使之呈现一定的规律性：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a2266c4ff62314.png?width=700)
+【选项】A.A ｜ B.B ｜ C.C ｜ D.D
+【卷内解析】元素组成相同，优先考虑位置规律。观察发现，题干每行黑色方块依次向右平移一格，遇到画“×”的方块跳过去，平移到最右边后从下一行重新开始移动，如下图所示，只有C项符合。
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a2266cfd4ac83f.png?width=700)
+
+故正确答案为C。
+
+=== G0124 ｜ 判断推理 ｜ 行政执法卷第77题 ｜ 答案C ｜ 复用1卷
+【考点】位置规律-平移
+【题干】从所给的四个选项中，选择最合适的一个填入问号处，使之呈现一定的规律性：
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a2266c4ff62314.png?width=700)
+【选项】A.A ｜ B.B ｜ C.C ｜ D.D
+【卷内解析】元素组成相同，优先考虑位置规律。观察发现，题干每行黑色方块依次向右平移一格，遇到画“×”的方块跳过去，平移到最右边后从下一行重新开始移动，如下图所示，只有C项符合。
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a2266cfd4ac83f.png?width=700)
+
+故正确答案为C。
+
+=== G0125 ｜ 判断推理 ｜ 行政执法卷第78题 ｜ 答案A ｜ 复用1卷
+【考点】数量规律-线/黑白块类
+【题干】从所给的四个选项中，选择最合适的一个填入问号处，使之呈现一定的规律性：
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a22684c70c3873.png?width=700)
+【选项】A.A ｜ B.B ｜ C.C ｜ D.D
+【卷内解析】观察发现，题干中的小方块被黑粗线条隔开，但隔开后的灰白块彼此相连，考虑将题干每幅图中的小方块连在一起，发现连成的线条均为一笔画图形，且构成一笔画的小方块首尾不相连，如下图所示，只有A项符合。
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a22685e112b9e8.png?width=700)
+
+故正确答案为A。
+
+=== G0126 ｜ 判断推理 ｜ 地市级第80题 ｜ 答案D ｜ 复用2卷
+【考点】位置规律-平移
+【题干】对左边4×4的灰白色方格组合按规则进行操作：每次将任意1行向右或任意1列向下移动1～3格，且每移1格就将超出的格子放回最左或最上，问进行2次操作之后，不可能得到的图形是：
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a2261f8b3d9b45.png?width=700)
+【选项】A.A ｜ B.B ｜ C.C ｜ D.D
+【卷内解析】A项：第1次操作为“第2列向下移动2格”，第2次操作为“第3行向右移动1格”，如下图所示：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a22620863abec5.png?width=700)
+
+B项：第1次操作为“第1列向下移动2格”，第2次操作为“第4行向右移动1格”，如下图所示：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a22620a2d2128f.png?width=700)
+
+C项：第1次操作为“第3列向下移动3格”，第2次操作为“第2行向右移动2格”，如下图所示：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a22620bc16b73a.png?width=700)
+
+D项：无法通过2次操作得到。
+
+本题为选非题，故正确答案为D。
+
+=== G0127 ｜ 判断推理 ｜ 副省级第81题 ｜ 答案B ｜ 复用2卷
+【考点】样式规律-加减同异
+【题干】以下四组图形，除哪项外均呈现相同的规律性？
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a22626ccb4e1e1.png?width=700)
+【选项】A.A ｜ B.B ｜ C.C ｜ D.D
+【卷内解析】元素组成相似，优先考虑样式规律。A、C、D三项中，图一和图二求异之后顺时针旋转![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=misDuHztb0QSL2QPyHVgxQ)得到图三，均排除；B项中，图一和图二求异之后逆时针旋转![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=misDuHztb0QSL2QPyHVgxQ)得到图三，当选。
+
+本题为选非题，故正确答案为B。
+
+=== G0128 ｜ 判断推理 ｜ 地市级第81题 ｜ 答案B ｜ 复用1卷
+【考点】
+【题干】以下除哪项外，均为同一立体图形的表面展开图？
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a2265df43a390e.png?width=700)
+【选项】A.A ｜ B.B ｜ C.C ｜ D.D
+【卷内解析】将选项展开图标上序号，如下图所示（各选项面都相同，故相同的面用相同字母表示），逐一进行分析。
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a2265eec4739d7.png?width=700)
+
+A项：面e中的平行四边形挨着面g中的梯形；
+
+B项：面e中的三角形挨着面g中的梯形；
+
+C项：面e中的平行四边形挨着面g中的梯形；
+
+D项：面e中的平行四边形挨着面g中的梯形。
+
+综上，B项与其他三项不同，当选。
+
+本题为选非题，故正确答案为B。
+
+=== G0129 ｜ 判断推理 ｜ 行政执法卷第81题 ｜ 答案B ｜ 复用1卷
+【考点】空间类-空间重构-六面体
+【题干】左边两图为同一正方体纸盒外表面展开图，应填入问号位置的图为（不能旋转）：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a2271a4b9dee55.png?width=700)
+【选项】A.A ｜ B.B ｜ C.C ｜ D.D
+【卷内解析】将题干第一个展开图标上序号，如下图所示。
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a2271a4d49cc4c.png?width=700)
+
+题干第一个展开图中两个三角形面（面f和面k）为相邻面，第二个展开图中三角形面与？处下方的面为相对面，故？处下方的面不能是三角形面，排除C、D两项。
+
+根据A、B两项可知，？处下方的面为正方形面，且与三角形面为相对面，根据题干第一个展开图可知，正方形面与三角形面为相对面的只能是面e和面k，那么？处下方的面为面e，第二个展开图出现的三角形面为面k，？处上方的面为面f（如上图所示）。第一个展开图中面e与面f的公共边与面f中的灰色三角形相交，A项两个面的公共边与面f中的灰色三角形不相交，排除A项。
+
+故正确答案为B。
+
+=== G0130 ｜ 判断推理 ｜ 副省级第82题 ｜ 答案C ｜ 复用1卷
+【考点】黑白块类/属性规律-对称性
+【题干】从所给的四个选项中，选择最合适的一个填入问号处，使之呈现一定的规律性：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a22773d187dd3a.png?width=700)
+【选项】A.A ｜ B.B ｜ C.C ｜ D.D
+【卷内解析】元素组成不同，优先考虑属性规律。题干所有图形均由黑块和白块构成，考虑黑白分开看。黑块出现了“Z字变形”“相同图形反着放”等图形特征，考虑对称性。经观察，每幅图中黑块整体为中心对称图形，白块整体为轴对称图形，只有C项符合。
+
+故正确答案为C。
+
+=== G0131 ｜ 判断推理 ｜ 副省级第83题 ｜ 答案A ｜ 复用2卷
+【考点】数量规律-线/黑白块类
+【题干】从所给的四个选项中，选择最合适的一个填入问号处，使之呈现一定的规律性：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a22684c70c3873.png?width=700)
+【选项】A.A ｜ B.B ｜ C.C ｜ D.D
+【卷内解析】观察发现，题干中的小方块被黑粗线条隔开，但隔开后的灰白块彼此相连，考虑将题干每幅图中的小方块连在一起，发现连成的线条均为一笔画图形，且构成一笔画的小方块首尾不相连，如下图所示，只有A项符合。
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a22685e112b9e8.png?width=700)
+
+故正确答案为A。
+
+=== G0132 ｜ 判断推理 ｜ 地市级第83题 ｜ 答案C ｜ 复用1卷
+【考点】空间类-三视图
+【题干】左边为由14个白色、2个灰色和2个表面为“圆”的正方体组合而成的多面体的左视图和主视图。该多面体的俯视图可能是：
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a2267a8904d6cc.png?width=700)
+【选项】A.A ｜ B.B ｜ C.C ｜ D.D
+【卷内解析】本题考查三视图。观察发现，主视图左侧一列第二行是灰色正方体，左视图最中间也是灰色正方体，故俯视图左侧一列第二行也应是灰色正方体，排除B、D两项；主视图右侧上方是表面为“圆”的正方体，左视图右侧上方也是表面为“圆”的正方体，故俯视图最右下角也应是表面为“圆”的正方体，只有C项符合。
+
+结合左视图、主视图，可以确定符合要求的多面体如下图所示：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a22664730f5fbb.png?width=700)
+
+该多面体对应的俯视图如下图所示：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a22664a5663ab5.png?width=700)
+
+故正确答案为C。
+
+=== G0133 ｜ 判断推理 ｜ 副省级第84题 ｜ 答案D ｜ 复用3卷
+【考点】特殊规律-功能元素/黑白块类
+【题干】从所给的四个选项中，选择最合适的一个填入问号处，使之呈现一定的规律性：
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a22635525faa94.png?width=700)
+【选项】A.A ｜ B.B ｜ C.C ｜ D.D
+【卷内解析】题干图形均出现3个![](https://fb.fbstatic.cn/api/tarzan/images/1a22669f06abbad.png?width=700)和3个![](https://fb.fbstatic.cn/api/tarzan/images/1a2263640f4c39d.png?width=700)，且同种小球都在同一条直线上，考虑将同种小球进行连线。将3个![](https://fb.fbstatic.cn/api/tarzan/images/1a2266a0a3fd08c.png?width=700)连线、3个![](https://fb.fbstatic.cn/api/tarzan/images/1a2263640f4c39d.png?width=700)连线后发现，第一行图形中，连线的交点依次位于![](https://fb.fbstatic.cn/api/tarzan/images/1a2263640f4c39d.png?width=700)、![](https://fb.fbstatic.cn/api/tarzan/images/1a2266a21a237be.png?width=700)和![](https://fb.fbstatic.cn/api/tarzan/images/1a22637026a3748.png?width=700)位置；第二行图形满足此规律，第三行图形应用此规律，只有D项符合。
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a226380f0941a8.png?width=700)
+
+故正确答案为D。
+
+=== G0134 ｜ 判断推理 ｜ 地市级第84题 ｜ 答案B ｜ 复用1卷
+【考点】位置规律-旋转
+【题干】把下面的六个图形分为两类，使每一类图形都有各自的共同特征或规律。分类正确的一项是：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a2261d8fb1d7a8.png?width=700)
+【选项】A.①②③，④⑤⑥ ｜ B.①③④，②⑤⑥ ｜ C.①③⑤，②④⑥ ｜ D.①⑤⑥，②③④
+【卷内解析】本题为分组分类题目。
+
+方法一：元素组成相同，优先考虑位置规律。利用时针法（如下图所示），图①③④白块-圆-黑块均为逆时针，图②⑤⑥白块-圆-黑块均为顺时针，对应B项。
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a2261ecdc5506d.png?width=700)
+
+方法二：元素组成相同，优先考虑位置规律。观察发现，图①③④可以互相旋转得到，图②⑤⑥可以互相旋转得到，对应B项。
+
+故正确答案为B。
+
+=== G0135 ｜ 判断推理 ｜ 行政执法卷第84题 ｜ 答案D ｜ 复用1卷
+【考点】数量规律-线
+【题干】把下面的六个图形分为两类，使每一类图形都有各自的共同特征或规律，分类正确的一项是：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a22710879b8fd0.png?width=700)
+【选项】A.①③⑥，②④⑤ ｜ B.①④⑥，②③⑤ ｜ C.①③④，②⑤⑥ ｜ D.①③⑤，②④⑥
+【卷内解析】本题为分组分类题目。观察发现，题干图形均由一个圆和四条线组成，且与圆相交的线均为两条，其中图①③⑤中与圆相交的两条线为垂直关系，图②④⑥中与圆相交的两条线为平行关系，即图①③⑤为一组，图②④⑥为一组。
+
+故正确答案为D。
+
+=== G0136 ｜ 判断推理 ｜ 副省级第85题 ｜ 答案B ｜ 复用1卷
+【考点】空间类-空间重构-六面体
+【题干】左边两图为同一正方体纸盒外表面展开图，应填入问号位置的图为（不能旋转）：
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a2271a4b9dee55.png?width=700)
+【选项】A.A ｜ B.B ｜ C.C ｜ D.D
+【卷内解析】将题干第一个展开图标上序号，如下图所示。
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a2271a4d49cc4c.png?width=700)
+
+题干第一个展开图中两个三角形面（面f和面k）为相邻面，第二个展开图中三角形面与？处下方的面为相对面，故？处下方的面不能是三角形面，排除C、D两项。
+
+根据A、B两项可知，？处下方的面为正方形面，且与三角形面为相对面，根据题干第一个展开图可知，正方形面与三角形面为相对面的只能是面e和面k，那么？处下方的面为面e，第二个展开图出现的三角形面为面k，？处上方的面为面f（如上图所示）。第一个展开图中面e与面f的公共边与面f中的灰色三角形相交，A项两个面的公共边与面f中的灰色三角形不相交，排除A项。
+
+故正确答案为B。
+
+=== G0137 ｜ 判断推理 ｜ 地市级第85题 ｜ 答案A ｜ 复用2卷
+【考点】属性规律-对称性
+【题干】把下面的六个图形分为两类，使每一类图形都有各自的共同特征或规律，分类正确的一项是：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a22661cae6be9a.png?width=700)
+【选项】A.①②④，③⑤⑥ ｜ B.①②⑥，③④⑤ ｜ C.①③⑥，②④⑤ ｜ D.①④⑤，②③⑥
+【卷内解析】本题为分组分类题目。元素组成不同，优先考虑属性规律。观察发现，题干图形均为轴对称图形，且均只有一条对称轴。继续观察发现，题干图形的对称轴均穿过面，考虑对称轴穿过面的数量。图①②④的对称轴均穿过1个面，图③⑤⑥的对称轴均穿过3个面。即图①②④为一组，图③⑤⑥为一组。
+
+故正确答案为A。
+
+=== G0138 ｜ 判断推理 ｜ 副省级第86题 ｜ 答案A ｜ 复用3卷
+【考点】空间类-立体拼合
+【题干】左边为由16个白色和2个灰色小正方体构成的多面体的直观图，其可以由右边2个多面体组合而成。问右边第2个多面体中应为灰色的正方体是：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a2269992603017.png?width=700)
+【选项】A.A ｜ B.B ｜ C.C ｜ D.D
+【卷内解析】本题考查立体拼合。如下图所示，右边第2个多面体中应为灰色正方体的是A项。
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a2269a5efcdee2.png?width=700)
+
+故正确答案为A。
+
+=== G0139 ｜ 判断推理 ｜ 地市级第86题 ｜ 答案D ｜ 复用1卷
+【考点】方式目的
+【题干】工业视觉检测主要利用视觉传感器采集工业对象的图像，通过图像处理和图像识别等技术，实时检测对象的质量问题，实现工业生产过程的测量、分类和选择等环节的自动化判断和指导。
+
+根据上述定义，下列不属于工业视觉检测的是（ ）。
+【选项】A.手机外壳生产线上，多台工业相机从不同角度拍摄外壳表面，运用缺陷分割算法识别异常区域，并用分类器判断是划痕还是灰尘 ｜ B.利用高分辨率相机拍摄牛奶盒封口区域，在检测到封口边缘缺失、颜色异常时，系统立即发出信号剔除该包装 ｜ C.在贴片后的电路板上，用多角度彩色相机采集图像，基于模式匹配检测元件位置，将存在缺陷的位置在显示屏上高亮标出 ｜ D.将多个传感器贴在大型化学储罐的罐壁上，通过发射声信号并采集声波的到达时间和幅度，判断罐壁是否发生腐蚀或开裂并精准定位
+【卷内解析】第一步：找出定义关键词。
+
+“利用视觉传感器采集工业对象的图像”、“通过图像处理和图像识别等技术”、“实时检测对象的质量问题”。
+
+第二步：逐一分析选项。
+
+A项：工业相机从不同角度拍摄外壳表面，符合“利用视觉传感器采集工业对象的图像”，运用缺陷分割算法识别异常区域并判断是划痕还是灰尘，符合“通过图像处理和图像识别等技术”、“实时检测对象的质量问题”，符合定义，排除；
+
+B项：利用高分辨率相机拍摄牛奶盒封口区域，符合“利用视觉传感器采集工业对象的图像”，检测到异常时系统立即发出信号剔除该包装，符合“通过图像处理和图像识别等技术”、“实时检测对象的质量问题”，符合定义，排除；
+
+C项：用多角度彩色相机采集图像，符合“利用视觉传感器采集工业对象的图像”，基于模式匹配检测元件位置，将存在缺陷的位置标出，符合“通过图像处理和图像识别等技术”、“实时检测对象的质量问题”，符合定义，排除；
+
+D项：罐壁上的传感器是通过发射“声信号”并采集“声波”的到达时间和幅度来进行判断和定位的，不符合“利用视觉传感器采集工业对象的图像”、“通过图像处理和图像识别等技术”，不符合定义，当选。
+
+本题为选非题，故正确答案为D。
+
+=== G0140 ｜ 判断推理 ｜ 副省级第87题 ｜ 答案C ｜ 复用2卷
+【考点】空间类-三视图
+【题干】左边为由14个白色、2个灰色和2个表面为“圆”的正方体组合而成的多面体的左视图和主视图。该多面体的俯视图可能是：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a2267a8904d6cc.png?width=700)
+【选项】A.A ｜ B.B ｜ C.C ｜ D.D
+【卷内解析】本题考查三视图。观察发现，主视图左侧一列第二行是灰色正方体，左视图最中间也是灰色正方体，故俯视图左侧一列第二行也应是灰色正方体，排除B、D两项；主视图右侧上方是表面为“圆”的正方体，左视图右侧上方也是表面为“圆”的正方体，故俯视图最右下角也应是表面为“圆”的正方体，只有C项符合。
+
+结合左视图、主视图，可以确定符合要求的多面体如下图所示：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a22664730f5fbb.png?width=700)
+
+该多面体对应的俯视图如下图所示：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a22664a5663ab5.png?width=700)
+
+故正确答案为C。

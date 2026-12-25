@@ -1,0 +1,43 @@
+﻿源题数: 3400  唯一题干: 1060  重复: 2319
+
+== 每卷 ==
+PAPER-AH-2026-SK-XC          题 125  主记录 104
+PAPER-CQ-2026-SK-XC          题 120  主记录    
+PAPER-FJ-2026-SK-XC          题 120  主记录 106
+PAPER-GD-2026-SK-XC          题  90  主记录  82
+PAPER-GS-2026-SK-XC          题 120  主记录  48
+PAPER-GX-2026-SK-XC          题 110  主记录  24
+PAPER-GZ-2026-SK-XC          题 110  主记录   5
+PAPER-HA-2026-SK-XC          题 120  主记录   6
+PAPER-HB-2026-SK-XC          题 125  主记录  15
+PAPER-HE-2026-SK-XC          题 130  主记录  40
+PAPER-HI-2026-SK-XC          题 110  主记录   2
+PAPER-HL-2026-SK-XC          题 120  主记录 112
+PAPER-HN-2026-SK-XC          题 120  主记录   4
+PAPER-JL-2026-SK-XC          题 100  主记录   5
+PAPER-JX-2026-SK-XC          题 130  主记录    
+PAPER-LN-2026-SK-XC          题 120  主记录  36
+PAPER-NM-2026-SK-XC          题 125  主记录  15
+PAPER-NX-2026-SK-XC          题 120  主记录   7
+PAPER-QH-2026-SK-XC          题 120  主记录    
+PAPER-SC-2026-SK-XC-XD       题 100  主记录  98
+PAPER-SH-2026-SK-XC          题 130  主记录 107
+PAPER-SN-2026-SK-XC          题 120  主记录   0
+PAPER-SX-2026-SK-XC          题 125  主记录   2
+PAPER-TJ-2026-SK-XC          题 120  主记录 116
+PAPER-XJ-2026-SK-XC          题 115  主记录    
+PAPER-YN-2026-SK-XC          题 110  主记录   4
+PAPER-ZJ-2026-SK-XC-A        题 120  主记录   9
+PAPER-ZJ-2026-SK-XC-B        题 115  主记录  16
+PAPER-ZJ-2026-SK-XC-C        题 110  主记录  93
+
+== 各科目主记录分布 ==
+判断推理              255
+言语理解与表达           223
+资料分析              169
+数量关系              134
+政治理论              116
+常识判断               97
+判断推理能力             37
+言语理解与表达能力          24
+科学推理                5

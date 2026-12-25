@@ -1,0 +1,211 @@
+=== G0101 ｜ 数量关系 ｜ 地市级第67题 ｜ 答案D ｜ 复用1卷
+【考点】年龄问题
+【题干】丙m岁时，甲的年龄是乙的1.5倍，是丙的2倍。问乙m岁时，丙的年龄是甲m岁时乙的年龄的多少倍？
+【选项】A.![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=ooQwY__8ryHhTUFSi8bMHg) ｜ B.![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=QCqjuVG4Gea1Ch1joX-LYw) ｜ C.![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=NhbMZEMiQ8SlMI5qAoVrcw) ｜ D.2
+【卷内解析】方法一：根据题意可知，当丙m岁时，则甲的年龄为2m岁，乙的年龄为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=JvMcfjarG683CB6GMz7ySXA1zkVG9jYTVtoRDRe2xKg)岁；当乙m岁时，则丙的年龄为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=-MzDknv2-vUzf_iCP9Ec9X3Um8DkDOIXJdcPpQgovyvzBBSCM7TezQ40vOrqi0CK)岁；当甲m岁时，乙的年龄为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=zHU1y6jX1d5yE2LHJzTJhZgQ1LLeL-aSrbjk9-5LBGz438TyjK23wJfL9oIIImkL)岁。故乙m岁时，丙的年龄是甲m岁时乙的年龄的![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=tygC7SQipKpD0BRRL53HXGdbjDdlHg1MKAE1PcdawETyc8r5C0jAJkDeWeHdY1_-)倍。
+
+方法二：已知比例求比例，可用赋值法。赋值m为3，根据题意可知，当丙3岁时，甲的年龄为2×3=6岁，乙的年龄为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=su9TAROApT8-gdtJbq5hwRwZskrrzONieYSkczHTzSc)岁；当乙3岁时，丙的年龄为2岁；当甲3岁时，乙的年龄为1岁。故乙3岁时，丙的年龄是甲3岁时乙的年龄的![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=77cTJ2m_VCECe8SaloYmTMo-AL9HaoCyp7KDqiNpdzM)倍。
+
+故正确答案为D。
+
+=== G0102 ｜ 数量关系 ｜ 副省级第68题 ｜ 答案D ｜ 复用2卷
+【考点】年龄问题
+【题干】2026年甲的年龄是乙的2倍，2023年丙的年龄是乙的3倍，且丙比甲大5岁。问乙哪一年30岁？
+【选项】A.2039年 ｜ B.2041年 ｜ C.2043年 ｜ D.2045年
+【卷内解析】根据题意，设2026年乙的年龄为x，则甲、乙、丙年龄见下表：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a226299e175d3b.png?width=700)
+
+根据“2023年，丙比甲大5岁”可建立方程：2x-3+5=3（x-3），解得x=11，则乙2026年11岁，到30岁还需要过30-11=19年，即2026+19=2045年。
+
+故正确答案为D。
+
+=== G0103 ｜ 数量关系 ｜ 副省级第69题 ｜ 答案A ｜ 复用1卷
+【考点】经济利润问题
+【题干】一种商品第1天按定价售出一半，第2天每件降价50元卖出2n件，第3天按定价打六折卖出最后n件，实际平均售价比定价低了40元/件。问其定价为多少元/件？
+【选项】A.350 ｜ B.450 ｜ C.300 ｜ D.400
+【卷内解析】根据第1天售出一半，可知该商品共有（2n+n）×2=6n件。设其定价为x元/件，根据“实际平均售价比定价低了40元/件”，可列式：![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=dxgWkw3qPiWF9QnjARGm_bDW-JZEO3JgGARzcNLhsjIxf-9wiWRjE2yRGACs8FXuueRK6QdtW2myiCj6txiK3pImtd_ENtXecMGJv3CxD0U)，解得x=350，即其定价为350元/件。
+
+故正确答案为A。
+
+=== G0104 ｜ 数量关系 ｜ 副省级第70题 ｜ 答案B ｜ 复用1卷
+【考点】给效率比例型
+【题干】甲的效率与乙、丙效率之和相同。已知甲单独完成一项工程所用天数比丙单独完成少80天，且甲、乙合作3天的工作量与乙、丙合作5天的工作量相同，问乙单独完成这项工程需多少天？
+【选项】A.80 ｜ B.60 ｜ C.40 ｜ D.20
+【卷内解析】根据题干可知，甲、乙、丙三者的效率关系满足：甲=乙+丙，（甲+乙）×3=（乙+丙）×5，可推得甲、乙、丙三者的效率之比=3：2：1。赋值甲、乙、丙的效率分别为3、2、1，设甲单独完成该项工程所用天数为t天，则工程总量=3×t=1×（t+80），解得t=40，工程总量=3×40=120。乙单独完成该项工程所需天数![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=qZ0CKeDSJ6ztwQM560z_-TvhVId667Og9uXDy_mMsaU)天。
+
+故正确答案为B。
+
+=== G0105 ｜ 数量关系 ｜ 地市级第70题 ｜ 答案C ｜ 复用1卷
+【考点】给具体单位型
+【题干】某项零件生产任务，甲生产线先生产1天后乙生产线加入，又过5天后乙累计产量比甲多300个。此后甲生产线提升效率25%，又过5天后，甲累计产量比乙多100个，乙每天生产多少个零件？
+【选项】A.3260 ｜ B.3340 ｜ C.3420 ｜ D.3500
+【卷内解析】设甲每天生产x个零件，乙每天生产y个零件。根据题意可列式：![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=AzvV5jWhhEf6vUsZ1Pgpw4f-vWYv9As4Si6DGdbN_So)，化简为：6x+300=5y······①；![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=AzvV5jWhhEf6vUsZ1Pgpw0AOu5-k_VnrbRiHq5jcNT9ea6fLiKpGi_z5yIAy3zdI)![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=LCHVhTl9dIzGDc6uanxSw9OoNIcDm4Pn6tw9vGfItr4)，化简为：12.25x-100=10y······②。将①×2代入②，解得x=2800，y=3420，即乙每天生产3420个零件。
+
+故正确答案为C。
+
+=== G0106 ｜ 数量关系 ｜ 行政执法卷第70题 ｜ 答案D ｜ 复用1卷
+【考点】几何公式类-平面图形
+【题干】一个半圆形人工湖面积为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=atYn8RFxY3PpGhGNwrywDg)平方千米。圆弧上P、Q两点直线距离为10千米，且PQ与直径AB平行。问梯形APQB的面积为多少平方千米？
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a2260476dab045.png?width=700)
+【选项】A.50 ｜ B.![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=hRzCKLaxAhsQIFMK5p2Ktg) ｜ C.75 ｜ D.![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=kbT7DV4ni9VPKoJDfjM1gQ)
+【卷内解析】![](https://fb.fenbike.cn/api/tarzan/images/1a22607c157ff45.png?width=700)
+
+如图所示，根据题意可列式：![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=tMgcwhvXXC8dWrG9WicJnhlYpywqL9Hkxgnnm5inVLuciv8PyqlKiOmbqDJAJfVl)，则该半圆形人工湖的半径r=10千米；已知AB为该圆直径，长度为10×2=20千米。O为该圆圆心，故OP、OQ均为半径，又因PQ=10千米，则![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=8jezvXwIvF_dVb_63cwvTjrfeLvPgHrA0fpcAnRMO1Q)为等边三角形。过点O向PQ作垂线，交于点M，OM既是![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=8jezvXwIvF_dVb_63cwvTjrfeLvPgHrA0fpcAnRMO1Q)的高，也是梯形ABQP的高，因![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=c34c7F3GrfJHz6-HazbDj26p3VK1O-onQCwMDKQskI4)、OP=10千米，根据![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=boTNS7TAuq41yen8l0UeUA)、![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=YqOnvRQdAcgJgKOAHNqXRw)、![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=misDuHztb0QSL2QPyHVgxQ)直角三角形三边比为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=h5fciDn08R_zyxgaBVvHAkA0L85iYhqu7EEbBuID9cw)，可知![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=urnjV91zMJtE0JZh-ZvKauUK8MW0tD7K_2LQS8ZmSnQ)千米，则![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=dNRwiTdDXTkFOtdLqhRXj3QyYygQqhIDkk9f_zOtW_-1MEXWNMSMFCG6skFJqALQJ2hafJwPXRSi4sGNBlYXuxsFaouch6WHbyzSfpIkQGdai5pWMEGDmCxUw1Ihvjxk)平方千米。
+
+故正确答案为D。
+
+=== G0107 ｜ 数量关系 ｜ 副省级第71题 ｜ 答案C ｜ 复用3卷
+【考点】相遇追及
+【题干】甲8：00从A地出发向正东行进，初始速度为0且全程均匀加速。乙8：20从A地出发匀速向正东行进，8：30追上甲。问乙什么时间被甲追上？
+【选项】A.8：50 ｜ B.8：55 ｜ C.9：00 ｜ D.9：05
+【卷内解析】甲为匀加速运动，乙为匀速运动，8：30乙追上甲时两者路程相同，根据路程相同，速度和时间成反比，可得：![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=QA6NaGzYhyO2Fa5RJoPMGV8fYfn6AH2badr1F2FH4byOMQgsDQhkUIVgzX3Ok7RRT_P7j9DooerXnDhPQZcdALY7lzIpZlS8Oq-7PCbyK2s)，则![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=OC4MFazJpVvBmSQLiLox032AMSIkdLZQ7thWG94G7QatbxqWgsmL3yTCIxK-Zwj5SwlqPEemqBnNBhCFCTFB4g)，赋值乙的速度为3，则甲的平均速度为1，由于![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=zCtkNJHUo4vrkFnUQ-YZ02mmNIjrVrRrLupf5VnDUXLuI_xYBBCliA1rotALjBpFkniqejy-bTBp54Y3hLFnEnFhtUiaML7nSksvTr_n-0w)，且甲的初速度为0，所以甲的末速度为2。
+
+当甲追上乙时，从第一次追及点到第二次追及点，两人路程相同，时间也相同，即![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=4eqDHuSd8VXAQGmskl-3TQv9tMgZeUbW2VSnBaUazeEsz8LhkOf0fatMFUkIhl_Y6aI5EOeQo4X6CR6X226n0Q)，故![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=4eqDHuSd8VXAQGmskl-3Tdz0STgOl_zaIn4wn71zh18Vzt5dze4ZbRywisHOdzNt)，由于![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=4eqDHuSd8VXAQGmskl-3TaEQGB2K-QQxMcEOXqU3xNuJx0CdnjiHyz0J3a31XKUJKVXmt_h_xhQkj3QFAjwCspyosCkTR4WbtV3iP8b6Qjs)，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=EyU3gBvE03oan5_9rQnvcS4_sHRB2WeglsusFZWQJm8)，则![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=IKUWpZRU_z2BPSpmVPevOQviaqyL_HS0ooDIpG945NM)。甲为匀加速运动，速度从0到2用时30分钟，因此速度从2到4也需30分钟，故8：30再过30分钟即9：00乙被甲追上。
+
+故正确答案为C。
+
+=== G0108 ｜ 数量关系 ｜ 地市级第71题 ｜ 答案D ｜ 复用1卷
+【考点】几何公式类-平面图形
+【题干】一个半圆形人工湖面积为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=atYn8RFxY3PpGhGNwrywDg)平方千米。圆弧上P、Q两点直线距离为10千米，且PQ与直径AB平行。问梯形APQB的面积为多少平方千米？
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a2260476dab045.png?width=700)
+【选项】A.50 ｜ B.![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=hRzCKLaxAhsQIFMK5p2Ktg) ｜ C.75 ｜ D.![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=kbT7DV4ni9VPKoJDfjM1gQ)
+【卷内解析】![](https://fb.fbstatic.cn/api/tarzan/images/1a22607c157ff45.png?width=700)
+
+如图所示，根据题意可列式：![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=tMgcwhvXXC8dWrG9WicJnhlYpywqL9Hkxgnnm5inVLuciv8PyqlKiOmbqDJAJfVl)，则该半圆形人工湖的半径r=10千米；已知AB为该圆直径，长度为10×2=20千米。O为该圆圆心，故OP、OQ均为半径，又因PQ=10千米，则![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=8jezvXwIvF_dVb_63cwvTjrfeLvPgHrA0fpcAnRMO1Q)为等边三角形。过点O向PQ作垂线，交于点M，OM既是![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=8jezvXwIvF_dVb_63cwvTjrfeLvPgHrA0fpcAnRMO1Q)的高，也是梯形ABQP的高，因![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=c34c7F3GrfJHz6-HazbDj26p3VK1O-onQCwMDKQskI4)、OP=10千米，根据![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=boTNS7TAuq41yen8l0UeUA)、![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=YqOnvRQdAcgJgKOAHNqXRw)、![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=misDuHztb0QSL2QPyHVgxQ)直角三角形三边比为![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=h5fciDn08R_zyxgaBVvHAkA0L85iYhqu7EEbBuID9cw)，可知![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=urnjV91zMJtE0JZh-ZvKauUK8MW0tD7K_2LQS8ZmSnQ)千米，则![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=dNRwiTdDXTkFOtdLqhRXj3QyYygQqhIDkk9f_zOtW_-1MEXWNMSMFCG6skFJqALQJ2hafJwPXRSi4sGNBlYXuxsFaouch6WHbyzSfpIkQGdai5pWMEGDmCxUw1Ihvjxk)平方千米。
+
+故正确答案为D。
+
+=== G0109 ｜ 数量关系 ｜ 行政执法卷第71题 ｜ 答案B ｜ 复用1卷
+【考点】给情况求概率
+【题干】某列车车厢有15排座位，每排过道左侧有3个相邻座位、右侧有2个相邻座位。如在该车厢随机选择2个座位，左右相邻（不可隔过道）的概率为：
+【选项】A.![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=u8hVn33MB--oEbQj6EjisxOhxFzzLtUceN11hQ11UY0) ｜ B.![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=70dMJr6oZnwcPZf1WgIcqmnXgFXhjQhnG_aaJD9RCCo) ｜ C.![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=R5d11Mt5sgyvRqt8nHGm2VWt1ki9ieOmJUeR2JR0Qzs) ｜ D.![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=a6FbgiooYAtoPCuSPAkwEUnvioksUVNGN8xOUyhnSKw)
+【卷内解析】![](https://fb.fbstatic.cn/api/tarzan/images/1a225ebeee9ff0c.png?width=700)
+
+根据题意，车厢共有15排座位，每排共有3+2=5个座位，此车厢共有15×5=75个座位。从中随机选择2个座位，共有![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=qX38KjhepO3q4b_vH4zujKzoQXbNTHwu9ssUDQITfomVYqWi2q48nvPxwCYsRzdKUu-Xx8rIlEOXiai_uRNIOA)种情况。若选择的两个座位左右相邻，需先从15排座位中选择其中1排（![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=-vMrfBc3Tl19I61prlcwEVudL1moqjQ2bDJ8T0XNkKs)），再从这一排的5个座位中选择ab、bc或de中的一种（![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=8qyX-5L6JcJH0g1oFifSKw8Yn8t5Og2SGUBkOynmt4I)），满足要求的情况数共有![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=91hWa_-mFbJEBLPFSrPO7jpsCMMxQo_e3wzXtOsVmJZcopV94m6p_JxMNV-nyXiD)种。根据公式：概率![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=x3fz04P88m0nK5ifyD73MyxnSx2vZDWmLQ6tcffsdd7Au6bRX4drkkil5a7Lhr3lbIs89k0_ZUweQXI7J8BJ7w)，可得所求概率![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=Ul3hytKsSSwFwYfQk0ud1vQoc8IZFQ1VsP5CzejAUXgH3LMHLTVhc695o4lOEfJT)。
+
+故正确答案为B。
+
+=== G0110 ｜ 数量关系 ｜ 副省级第72题 ｜ 答案A ｜ 复用3卷
+【考点】几何结论类-三角形相关
+【题干】公园的一片草坪为三角形，边长分别为90米、120米、150米。如修一条小路连接某个顶点和其相对边的中点，其长度最短可能为多少米？
+【选项】A.75 ｜ B.50 ｜ C.95 ｜ D.60
+【卷内解析】由于草坪形成的三角形三边长满足：![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=i5rPb2CFlbFC--V7trQEJ8Dub2eb8GYUloCZiglg1RIjaD8XKilT9PAcWiepTUHl)，可知该三角形为直角三角形，如下图所示：BC=90米，AB=120米，AC=150米。D、E、F分别为BC、AC、AB的中点，则BD=DC=![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=ad5phP0uizttL5Dh_Xckf6OnG5Q9CAu4l5wjrExjGfQ)米，AF=BF=![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=i4jqr9n1ozcUv7zAdpUO3TR5lNnHnWix7lh22fyBgPQ)米，AE=EC=![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=2X9Wpqu5DG2ZEJIqiIoI4XDiJC8_bRt8NQ9JrnJ7cuY)=75米。若修一条小路连接顶点和其相对边的中点，则长度分别为AD、BE、CF。
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a225fe88187592.png?width=700)
+
+根据勾股定理可得：![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=sB3dDQaHxtoT6ZPUIkVfYoIuyM6OCavfW6qDdrBHv_shlNZ_5Eyc4Bh9c5_g7TniyxWF4hbtuseX03wQd-owi-YN3gN34BZpg18B_IXjk88)米，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=IAN-VgwxcnV_9MV4OTxlVy-ilK1RbNtP8D9knzBRq9N0DVDr0TlXhqKNQxuJQMACprgiA6giC8OPGFKuuS032A1A2LFz2DBxw0BRR3TJ438)米；在![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=QAjTukerSmlkqZRypE1DkBQ65-7zuH2V2qhvsmflsaE)中，根据直角三角形斜边中点到三个顶点的距离相等，可得BE=AE=EC=75=![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=qXeSctYIkoy3sq_dkeZa0g)米。比较可知，BE<CF<AD，即BE长度最短，为75米。
+
+故正确答案为A。
+
+=== G0111 ｜ 数量关系 ｜ 副省级第73题 ｜ 答案B ｜ 复用2卷
+【考点】给情况求概率
+【题干】某列车车厢有15排座位，每排过道左侧有3个相邻座位、右侧有2个相邻座位。如在该车厢随机选择2个座位，左右相邻（不可隔过道）的概率为：
+【选项】A.![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=u8hVn33MB--oEbQj6EjisxOhxFzzLtUceN11hQ11UY0) ｜ B.![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=70dMJr6oZnwcPZf1WgIcqmnXgFXhjQhnG_aaJD9RCCo) ｜ C.![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=R5d11Mt5sgyvRqt8nHGm2VWt1ki9ieOmJUeR2JR0Qzs) ｜ D.![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=a6FbgiooYAtoPCuSPAkwEUnvioksUVNGN8xOUyhnSKw)
+【卷内解析】![](https://fb.fenbike.cn/api/tarzan/images/1a225ebeee9ff0c.png?width=700)
+
+根据题意，车厢共有15排座位，每排共有3+2=5个座位，此车厢共有15×5=75个座位。从中随机选择2个座位，共有![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=qX38KjhepO3q4b_vH4zujKzoQXbNTHwu9ssUDQITfomVYqWi2q48nvPxwCYsRzdKUu-Xx8rIlEOXiai_uRNIOA)种情况。若选择的两个座位左右相邻，需先从15排座位中选择其中1排（![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=-vMrfBc3Tl19I61prlcwEVudL1moqjQ2bDJ8T0XNkKs)），再从这一排的5个座位中选择ab、bc或de中的一种（![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=8qyX-5L6JcJH0g1oFifSKw8Yn8t5Og2SGUBkOynmt4I)），满足要求的情况数共有![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=91hWa_-mFbJEBLPFSrPO7jpsCMMxQo_e3wzXtOsVmJZcopV94m6p_JxMNV-nyXiD)种。根据公式：概率![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=x3fz04P88m0nK5ifyD73MyxnSx2vZDWmLQ6tcffsdd7Au6bRX4drkkil5a7Lhr3lbIs89k0_ZUweQXI7J8BJ7w)，可得所求概率![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=Ul3hytKsSSwFwYfQk0ud1vQoc8IZFQ1VsP5CzejAUXgH3LMHLTVhc695o4lOEfJT)。
+
+故正确答案为B。
+
+=== G0112 ｜ 数量关系 ｜ 地市级第73题 ｜ 答案A ｜ 复用2卷
+【考点】
+【题干】甲、乙、丙、丁4人进行乒乓球比赛，在3轮比赛中甲依次对阵乙、丙和丁，每轮另一场比赛由剩下2人对打。已知丁的总获胜场数比甲多，且每轮结束后甲的累计获胜场数都多于丙。问4人之间的胜负关系有多少种不同的可能性？
+【选项】A.2 ｜ B.4 ｜ C.6 ｜ D.8
+【卷内解析】根据题意可知，3轮比赛对阵如下表所示：
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a2260a42eebe14.png?width=700)
+
+由于乒乓球比赛没有平局，结合题干条件“丁的总获胜场数比甲多，且每轮结束后甲的累计获胜场数都多于丙”讨论如下：
+
+①第1轮：本轮结束后甲累计胜场>丙累计胜场，则本轮2场比赛胜负关系一定为：甲胜乙，丁胜丙；
+
+②第2轮：本轮结束后甲累计胜场>丙累计胜场，则本轮甲vs丙场次胜负关系一定为：甲胜丙；本轮结束后甲已经胜了2场，由于丁的总获胜场数比甲多，丁3轮一共要进行3场比赛，则丁的总获胜场数一定为3场，即本轮乙vs丁场次胜负关系一定为：丁胜乙；
+
+③第3轮：丁的总获胜场数一定为3场，则本轮甲vs丁场次胜负关系一定为：丁胜甲，乙vs丙场次无法判断胜负。
+
+综上，只有第3轮乙vs丙场次无法判断胜负，可以确定的是3轮结束后甲累计胜场为2场，前2轮结束后丙的累计胜场为0场。则3轮结束后丙累计胜场要么是1场要么是0场，即乙vs丙场次的胜负关系为：要么丙胜乙，要么乙胜丙，有2种可能，故4人之间的胜负关系有2种不同的可能性。
+
+故正确答案为A。
+
+=== G0113 ｜ 数量关系 ｜ 行政执法卷第73题 ｜ 答案B ｜ 复用1卷
+【考点】和差倍比问题
+【题干】某辆电能耗尽的电动汽车开始充电时的充电功率为80千瓦，往后功率均匀降低，第1个小时充电65千瓦时，且2.5小时正好充满。问这辆电动汽车共充电多少千瓦时？
+【选项】A.110~115千瓦时之间 ｜ B.不到110千瓦时 ｜ C.115~120千瓦时之间 ｜ D.超过120千瓦时
+【卷内解析】根据“功率均匀降低”，则一段时间内的充电功率![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=eed_8slj_cIOVkJ0gyxJ33RzodALZICNLwIwfHsz2biFGdTMve794awP5hAsHRJ8U11alyeabWZUZ-cSwPdw5g)。第一小时内充电功率![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=-eSTkrmMB_szgxR6k2eIP7CAYAtR3Gb1AiWjP_7dWDZXNci46Qg4EUxe9NMQ_2vhZtUGoufg9xiaJb-9ewcGCK_qrWRfnKlJXhekVhfvXAPG3vFNSljUuMxGwO-oH5VP)，即![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=w3oA4jDV4p5N4YOKRNpvdFtnx2CnlydddhP-QFbUL2pB_LPS9SHSpC24aFB0drWGUypvHurVnNBupTe08vgWHn0lkviMAHG4D_OUzMFYZuRkqlaVwqW-m0P5CDY2mdvD5RjPDJw85uqn3DuM8eXckA)，解得第一小时结束时功率为50千瓦，故这辆电动汽车充电功率每小时下降80-50=30千瓦，在第2.5小时结束时充电功率为80-30×2.5=5千瓦。故这辆电动汽车2.5小时内共充电![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=jnotVMBHbnn4725_djRgr54VT6Gm1_G9tLg4RwdFfik19cF2l5gh8WNXWcXIzmXx)千瓦时，对应B项。
+
+故正确答案为B。
+
+=== G0114 ｜ 数量关系 ｜ 副省级第74题 ｜ 答案D ｜ 复用3卷
+【考点】星期日期问题/和差倍比问题
+【题干】张每周二、三、五健身，刘每周三、四、六、日健身。已知某年8月刘健身的天数是张的1.5倍，问当年8月张和刘最后一次同日健身是哪天？
+【选项】A.29日 ｜ B.28日 ｜ C.27日 ｜ D.26日
+【卷内解析】8月一共有31天，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=UBaxXI8atUIyBqH2FopYOMw-aYSXRAn1T2wc_OVPazw)······余3天；张每周健身3天，设张8月共健身4×3+x=12+x天；刘每周健身4天，设刘8月共健身4×4+y=16+y天，x、y都是整数且![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=AkTkkKeBIqMQe24rId-DsQqAFJF4-2UzDfqydpa42ak)。根据题意可知，该年8月刘健身的天数是张的1.5倍，且两人健身天数都必须是整数，则张的健身天数即12+x必须是偶数，x可以等于2或0。当x=2时，根据公式16+y=1.5（12+x），可得y=5，y>3不符合题意；当x=0时，可得y=2，余的3天即29日、30日、31日分别是周六、日、一，则此3天张不健身满足x=0且刘健身两天满足y=2，符合题意。根据题意可知，张、刘二人每周的共同健身日仅为周三，29日为周六，可得最后一次同日健身的周三为26日。
+
+故正确答案为D。
+
+=== G0115 ｜ 数量关系 ｜ 地市级第74题 ｜ 答案B ｜ 复用1卷
+【考点】工程问题-其他
+【题干】一项工程由甲、乙、丙三个工程队施工，根据安排，合作完成这项工程各队工作的天数如下表所示：
+
+![](https://fb.fbstatic.cn/api/tarzan/images/1a22779c333eee0.png?width=700)
+
+如全程由甲单独施工，需要的时间比全程由乙、丙联合施工（ ）。
+【选项】A.少0.5n天以上 ｜ B.少不到0.5n天 ｜ C.多不到0.5n天 ｜ D.多0.5n天以上
+【卷内解析】设甲队、乙队、丙队每天施工完成的工作量分别为a、b、c，该工程总的工作量为W。根据题意，可列式：![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=MP0RM7OdXAgXM-yQoKPcuYLaZs6b2MQJQRdVBWDVkeLEt4nzWzl1kfY9YDqXTJyJGQZvYc5OsU9FUNxdKQICYAVxHbNyVAEKE9bH9x8eNixH7yPIBHYiPVaWFqew6hPAXBWO4ne-aw2P0CHbL1wRcgDXUIJnr4S9wgiy7NrvB-6E1gcxgpHyrYlq1Via1PqHA9-Y0JTuhvrqWWdj7vL3Tg)，联立①②，解得a=2b，联立②③，解得2b=3c。赋值a=6，b=3，c=2，则W=11n-6，若全程由甲单独施工，需要的时间为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=h-t-RLTpJckthqzPbjHcIksq6rm4TG71lI6rb5MA_so)，若全程由乙、丙联合施工，需要的时间为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=6Txue1g_uHMlXTYSk1oWurgnM_R0yXHtTrF-gdgj-d5rSmqQuHtas2vbfqK3VuMm)，则所求时间差为![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=h-t-RLTpJckthqzPbjHcIqS2eas_Pre924H1i8viMj1IBB4K2VYNfKbX7r1lm_G440fgJa069ZntlaKa6lyvYA)，甲单独施工的效率高于乙、丙联合施工的效率，排除C、D项；根据题意可知，n>3，则![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=6Txue1g_uHMlXTYSk1oWuu-wj2oZqEU0YLyh63U7fg2mfc70BMBQ5q38LKAsw4G0)，即全程由甲单独施工需要的时间比全程由乙、丙联合施工少不到0.5n天。
+
+故正确答案为B。
+
+=== G0116 ｜ 数量关系 ｜ 副省级第75题 ｜ 答案A ｜ 复用1卷
+【考点】普通行程/几何结论类-三角形相关
+【题干】海面上有A、B两个相距2.4千米的点。无人机从A点出发，以固定速度沿直线飞向B点正上方h米位置，用时比以相同速度沿直线飞往B点长2.5%。问h的值是多少？
+【选项】A.540 ｜ B.480 ｜ C.270 ｜ D.240
+【卷内解析】如图所示，将B点正上方h米处设为C点，AB=2400米。根据速度一定，路程与时间成正比，则有AC=AB×（1+2.5%）=2400×1.025=2460米。结合勾股定理可得![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=dgcL8P0mZcqzvPN-6Z4Lrw)![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=w-e8JKKNYlqHALE9FdEtnA)![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=Io8AIPMfG13FfJnXiBxAvg)=（2460-2400）×（2460+2400）=60×4860=291600，则h=540。
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a22726f74e3c72.png?width=700)
+
+故正确答案为A。
+
+=== G0117 ｜ 数量关系 ｜ 副省级第76题 ｜ 答案D ｜ 复用1卷
+【考点】基础排列组合
+【题干】一局乒乓球比赛打到10：10后，任何一方需要领先2分方可获胜。某局比赛中甲选手最终以18：16战胜乙选手，问双方打到10：10后，剩余14个球的输赢有多少种不同的可能性？
+【选项】A.192 ｜ B.128 ｜ C.96 ｜ D.64
+【卷内解析】由题意可知，剩余14个球中，第1-12个球，甲、乙的分差始终为0或1，第13、14个球为甲赢。将前12个球中每相邻的两球分成一组，一共6组，每组甲、乙各赢一球，每组的输赢有2种可能性（甲先赢、乙先赢）。因此，剩余14个球的输赢有![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=gCs0XGXZ0FEzqFjdZ_9-EQ)种不同的可能性。
+
+故正确答案为D。
+
+=== G0118 ｜ 数量关系 ｜ 副省级第77题 ｜ 答案C ｜ 复用1卷
+【考点】和差倍比问题
+【题干】甲公司代工某订单，若早于规定时间完成，则每提前1天多获得合同额1%的报酬；若晚于规定时间完成，则每延后1天少获得合同额2%的报酬。已知如果58天完成，获取的报酬是48天完成时的![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=GGtO5wJgW5wEYkEsfQZDFw)。问规定时间是多少天？
+【选项】A.52 ｜ B.54 ｜ C.56 ｜ D.50
+【卷内解析】方法一：根据选项可知，58天要晚于规定时间，48天要早于规定时间，设规定时间是t天，根据“每提前1天多获得合同额1%的报酬”，则提前（t-48）天，多获得合同额（t-48）×1%的报酬；根据“每延后1天少获得合同额2%的报酬”，则延后（58-t）天，少获得合同额（58-t）×2%的报酬。设合同额为A，根据题意可知58天完成所获取的报酬是48天完成时的![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=GGtO5wJgW5wEYkEsfQZDFw)，则可列式：![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=iUyoQP9vfejHStptnFWzBZx0BaPlALCGhh8hvzjVsDG6zJCU4LMFWK9fglzeKjnkvfIjTKDfaZYwv2-9wf_paW__PdkDmSeg8lUm4COJ-u8W34DRVDLnQUVrqgYV879u)，解得t=56，即规定时间是56天。
+
+方法二：令合同额为A，利用代入排除法，根据“如果58天完成，获取的报酬是48天完成时的![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=GGtO5wJgW5wEYkEsfQZDFw)”，来排除选项。
+
+代入A项：若规定时间是52天，则58天是晚于规定时间58-52=6天完成，获取的报酬为（1-6×2%）×A=0.88A；48天是早于规定时间52-48=4天完成，获取的报酬为（1+4×1%）×A=1.04A，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=UocA3StKbGX8NFn1uhcXh55LBuwT7SUSQ04J4CkrMTNE_KCAm7kFfwMkOKhHhJq9C9KWv4A3JVbDrijUd0Im2A)，排除；
+
+代入B项：若规定时间是54天，则58天是晚于规定时间58-54=4天完成，获取的报酬为（1-4×2%）×A=0.92A；48天是早于规定时间54-48=6天完成，获取的报酬为（1+6×1%）×A=1.06A，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=OFiVZDgFHOrEcx_t4u7GnPw26ngCyu3haFt3ryzqj8XnvvDUcyRDlXRsPBax4EBANsyJSJFaefvvxIRVlvAxYw)，排除；
+
+代入C项：若规定时间是56天，则58天是晚于规定时间58-56=2天完成，获取的报酬为（1-2×2%）×A=0.96A；48天是早于规定时间56-48=8天完成，获取的报酬为（1+8×1%）×A=1.08A，![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=Zdw6kRtVjjPg8lCggtUyRxHhM03v7C8wiwaPqgsWSD8McoA9SdSxsASGwOhj_nLs)，正确。
+
+故正确答案为C。
+
+=== G0119 ｜ 数量关系 ｜ 副省级第78题 ｜ 答案C ｜ 复用2卷
+【考点】基础排列组合
+【题干】甲科室比乙科室多1名职工。现要从甲科室选出3人，乙科室选出2人参加某个活动，甲科室人员的选派方案种数比乙科室多5倍。问2个科室共有多少名职工？
+【选项】A.29 ｜ B.31 ｜ C.35 ｜ D.37
+【卷内解析】设乙科室有n人，则甲科室有n+1人。根据“甲科室人员的选派方案种数比乙科室多5倍”，可得甲科室人员的选派方案种数是乙科室的6倍，即![](https://fb.fbstatic.cn/api/planet/accessories/formulas?fontSize=18&latex=hfHY8uqn-3uwR9yHkpoSc_1IMjY8YaWbRB41UYWiPzuJROGs77JQCONpzfvtSqIc)，解得n=17，则总人数=甲+乙=（n+1）+n=18+17=35人。
+
+故正确答案为C。
+
+=== G0120 ｜ 数量关系 ｜ 副省级第79题 ｜ 答案D ｜ 复用1卷
+【考点】给情况求概率
+【题干】计算机系统生成a、b两个0到1之间的随机数，其平均值为c。问a与c的差值不大于0.1的概率是多少？
+【选项】A.0.24 ｜ B.0.28 ｜ C.0.32 ｜ D.0.36
+【卷内解析】把（a，b）看作平面上的随机点，其中a、b独立且在（0，1）内等可能取值，故该点等可能地落在正方形![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=U_o0YLGJ2kEcBLJqv0lt7HVUuZgkwvEaOMPrEnoFrBM)、![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=lBDw2Ni-8taYCuG_LhVb3LTXGpnx3lGyS16BZuwqh-U)区域内。根据题意可知，![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=tiRiryeWmGH76eApNYoPq2u8pagN3-0ykbcG_KdV0nCLpXAtXz4YyuDlOLuVfW1h)，根据![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=DQpMeETAGFoBmV4xcQOAuwxN9VrriQoj4HxIk17Xb1Y)可推出![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=rmTfPAMFW0ZkIO8r4pShKYPgd8xnXCPHkURk3ji45jo)。故问题可以转化为在该正方形区域内，满足![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=U9_bY27jrnnj0UAplzohomgig73n733wlT6Ylp41pI8)的比例。根据公式：概率![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=x3fz04P88m0nK5ifyD73M2FH6isR-PkpW4Oqi8EGgzrb1CwejjyQFEbNuhK6gI3aF8GZzQT_sCNjXZ7WFXj0qg7gnug2Yf6hEdlaFTZhs_Q)，总情况数等价于正方形的面积，为1。如图所示，在正方形内画直线b=a+0.2与b=a−0.2，两线之间的阴影部分面积即为满足![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=U9_bY27jrnnj0UAplzohomgig73n733wlT6Ylp41pI8)的区域。阴影面积之外是正方形左上角、右下角的两个相等的等腰直角三角形，面积均为![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=vfhmM6dFSK_4YWo5XHY-Ub72P3kWLxA5uGZ63r3RTbs)，共0.32×2=0.64。故满足条件的阴影区域面积为1−0.64=0.36，则题干所求概率![](https://fb.fenbike.cn/api/planet/accessories/formulas?fontSize=18&latex=ChEAe7PG9oS0DKHEQ1jUr-ysh3sRpGuw6329GyvAf1g)。
+
+![](https://fb.fenbike.cn/api/tarzan/images/1a2274574e00d97.png?width=700)
+
+故正确答案为D。

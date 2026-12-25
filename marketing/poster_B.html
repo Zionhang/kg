@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1440px; overflow: hidden; }
+  body {
+    font-family: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "SimSun", "Microsoft YaHei", serif;
+    background: #0d1a16; color: #f2ede2; position: relative;
+  }
+  .bg-glow {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(820px 620px at 22% 18%, rgba(216,178,106,0.20), transparent 64%),
+      radial-gradient(700px 520px at 88% 88%, rgba(216,178,106,0.10), transparent 62%),
+      linear-gradient(150deg, #11251d 0%, #0d1a16 55%, #0a1411 100%);
+  }
+  .grid {
+    position: absolute; inset: 0; opacity: .09;
+    background-image:
+      linear-gradient(rgba(242,237,226,.5) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(242,237,226,.5) 1px, transparent 1px);
+    background-size: 90px 90px;
+    mask-image: radial-gradient(circle at 50% 45%, #000 0%, transparent 80%);
+  }
+  .frame { position: absolute; left: 46px; top: 46px; right: 46px; bottom: 46px; border: 1px solid rgba(216,178,106,.30); }
+  .corner { position: absolute; width: 46px; height: 46px; border: 2px solid #d8b26a; }
+  .c1 { left: -2px; top: -2px; border-right: none; border-bottom: none; }
+  .c2 { right: -2px; top: -2px; border-left: none; border-bottom: none; }
+  .c3 { left: -2px; bottom: -2px; border-right: none; border-top: none; }
+  .c4 { right: -2px; bottom: -2px; border-left: none; border-top: none; }
+
+  .content { position: relative; padding: 108px 96px 96px; height: 100%; display: flex; flex-direction: column; }
+
+  .brand {
+    display: flex; align-items: center; gap: 18px;
+    font-family: "Microsoft YaHei", sans-serif;
+    font-size: 24px; letter-spacing: 8px; color: #d8b26a;
+  }
+  .brand .dot { width: 9px; height: 9px; background: #d8b26a; transform: rotate(45deg); }
+  .brand .en { letter-spacing: 4px; font-size: 19px; color: rgba(216,178,106,.60); }
+
+  .rule { margin: 34px 0 0; height: 1px; background: linear-gradient(90deg, rgba(216,178,106,.75), rgba(216,178,106,.12) 70%, transparent); }
+
+  .serial {
+    margin-top: 56px;
+    font-family: "Microsoft YaHei", sans-serif;
+    font-size: 20px; letter-spacing: 6px; color: rgba(242,237,226,.38);
+  }
+
+  .quote { margin-top: 34px; }
+  .quote .line {
+    font-size: 84px; font-weight: 700; line-height: 1.34; letter-spacing: 1px; color: #fbf7ee;
+  }
+  .quote .line.dim { color: rgba(242,237,226,.52); }
+  .quote .line.gold { color: #e8c782; }
+  .quote .mark { color: rgba(216,178,106,.55); }
+
+  .note {
+    margin-top: 54px; padding-left: 22px;
+    border-left: 2px solid rgba(216,178,106,.45);
+    font-family: "Microsoft YaHei", sans-serif;
+    font-size: 25px; line-height: 1.85; color: rgba(242,237,226,.66); letter-spacing: .5px;
+  }
+  .note b { color: #e8c782; font-weight: 700; }
+
+  .spacer { flex: 1; }
+
+  .foot {
+    padding-top: 30px; border-top: 1px solid rgba(216,178,106,.26);
+    display: flex; align-items: flex-end; justify-content: space-between;
+  }
+  .foot .name { font-size: 32px; font-weight: 700; letter-spacing: 3px; color: #fbf7ee; }
+  .foot .slogan {
+    font-family: "Microsoft YaHei", sans-serif;
+    font-size: 22px; letter-spacing: 2px; color: rgba(216,178,106,.85);
+  }
+</style>
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <div class="grid"></div>
+  <div class="frame">
+    <div class="corner c1"></div><div class="corner c2"></div>
+    <div class="corner c3"></div><div class="corner c4"></div>
+  </div>
+
+  <div class="content">
+    <div class="brand">
+      <span class="dot"></span>
+      <span>有望考公工作台</span>
+      <span class="en">KAOGONG WORKBENCH</span>
+    </div>
+    <div class="rule"></div>
+
+    <div class="serial">系 列 0 2 · 判 断 路 径</div>
+
+    <div class="quote">
+      <div class="line">刷题不该留下</div>
+      <div class="line dim">「这题我见过」</div>
+      <div class="line">而该留下</div>
+      <div class="line gold">「从哪儿开始」</div>
+    </div>
+
+    <div class="note">
+      10 万多道国考、省考真题，被还原成一份份可追溯的证据：<br />
+      考点从哪来、答案依赖什么、干扰项偷换了什么。<br />
+      你留下的不是一个选项，而是<b>一条可再次调用的判断路径</b>。
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="foot">
+      <div class="name">有望考公工作台</div>
+      <div class="slogan">不只是见过，而是会做</div>
+    </div>
+  </div>
+</body>
+</html>

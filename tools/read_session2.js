@@ -1,0 +1,11 @@
+const { DatabaseSync } = require('node:sqlite');
+const db = new DatabaseSync('C:\\Users\\10784\\AppData\\Roaming\\com.akaogong.desktop\\user.sqlite', { readOnly: true });
+const r = db.prepare("SELECT session_id, mode, updated_at, state_json FROM sessions ORDER BY updated_at DESC LIMIT 1").get();
+const s = JSON.parse(r.state_json);
+console.log('keys:', Object.keys(s).join(','));
+console.log('questions:', s.questions.length);
+console.log('answers:', Object.keys(s.answers || {}).join(','));
+console.log('answerRecords:', JSON.stringify(s.answerRecords || s.records || []).slice(0, 600));
+console.log('skipped:', JSON.stringify(s.skipped || s.unavailable || s.abandoned || null).slice(0, 400));
+console.log('currentIndex:', s.currentIndex, 'completed:', s.completed);
+console.log('summary:', JSON.stringify(s.summary).slice(0, 500));

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1440px; overflow: hidden; }
+  body {
+    font-family: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "SimSun", "Microsoft YaHei", serif;
+    background: #0a120f; color: #f2ede2; position: relative;
+  }
+  .bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(760px 560px at 18% 6%, rgba(216,178,106,.17), transparent 62%),
+      radial-gradient(900px 700px at 92% 88%, rgba(216,178,106,.10), transparent 66%),
+      linear-gradient(180deg, #112019 0%, #0a120f 55%, #070d0b 100%);
+  }
+  .line-deco {
+    position: absolute; left: 50%; top: 0; bottom: 0; width: 1px;
+    background: linear-gradient(180deg, transparent, rgba(216,178,106,.16) 22%, rgba(216,178,106,.16) 78%, transparent);
+  }
+  .frame { position: absolute; left: 44px; top: 44px; right: 44px; bottom: 44px; border: 1px solid rgba(216,178,106,.26); }
+  .corner { position: absolute; width: 40px; height: 40px; border: 2px solid #d8b26a; }
+  .c1 { left: -2px; top: -2px; border-right: none; border-bottom: none; }
+  .c2 { right: -2px; top: -2px; border-left: none; border-bottom: none; }
+  .c3 { left: -2px; bottom: -2px; border-right: none; border-top: none; }
+  .c4 { right: -2px; bottom: -2px; border-left: none; border-top: none; }
+
+  .content { position: relative; padding: 96px 88px 88px; height: 100%; display: flex; flex-direction: column; }
+
+  .top { display: flex; align-items: center; justify-content: space-between; }
+  .brand { display: flex; align-items: center; gap: 15px; font-family: "Microsoft YaHei", sans-serif; font-size: 22px; letter-spacing: 6px; color: #d8b26a; }
+  .brand .dot { width: 8px; height: 8px; background: #d8b26a; transform: rotate(45deg); }
+  .tag {
+    font-family: "Microsoft YaHei", sans-serif; font-size: 19px; letter-spacing: 2px;
+    color: rgba(216,178,106,.85); border: 1px solid rgba(216,178,106,.4); padding: 9px 16px;
+  }
+
+  h1 { margin-top: 70px; font-size: 86px; line-height: 1.24; font-weight: 700; color: #fbf7ee; letter-spacing: 1px; }
+  h1 .gold { color: #e8c782; }
+
+  .sub {
+    margin-top: 32px; font-family: "Microsoft YaHei", sans-serif;
+    font-size: 28px; line-height: 1.7; color: rgba(242,237,226,.74); letter-spacing: .5px;
+  }
+
+  .flow { margin-top: 62px; position: relative; padding-left: 78px; }
+  .flow::before {
+    content: ""; position: absolute; left: 27px; top: 12px; bottom: 26px; width: 1px;
+    background: linear-gradient(180deg, rgba(216,178,106,.75), rgba(216,178,106,.18));
+  }
+  .step { position: relative; padding-bottom: 42px; }
+  .step:last-child { padding-bottom: 0; }
+  .step .dot {
+    position: absolute; left: -78px; top: 6px; width: 54px; height: 54px;
+    border: 1px solid rgba(216,178,106,.6); background: #0e1a15;
+    color: #e8c782; font-family: "Microsoft YaHei", sans-serif; font-size: 22px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .step .t { font-size: 34px; font-weight: 700; color: #fbf7ee; letter-spacing: 1px; }
+  .step .d { margin-top: 9px; font-family: "Microsoft YaHei", sans-serif; font-size: 23px; line-height: 1.55; color: rgba(242,237,226,.6); }
+
+  .spacer { flex: 1; }
+
+  .quote {
+    font-size: 30px; line-height: 1.62; color: #e8c782; letter-spacing: 1px;
+    padding: 26px 0 0; border-top: 1px solid rgba(216,178,106,.28);
+  }
+  .quote span { display: block; margin-top: 10px; font-family: "Microsoft YaHei", sans-serif; font-size: 21px; color: rgba(242,237,226,.5); letter-spacing: 1px; }
+
+  .foot { margin-top: 26px; display: flex; align-items: center; justify-content: space-between; }
+  .foot .name { font-size: 30px; font-weight: 700; letter-spacing: 3px; color: #fbf7ee; }
+  .foot .cta {
+    font-family: "Microsoft YaHei", sans-serif; font-size: 22px; letter-spacing: 1px;
+    color: #0a120f; background: #e8c782; padding: 14px 22px;
+  }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="line-deco"></div>
+  <div class="frame">
+    <div class="corner c1"></div><div class="corner c2"></div>
+    <div class="corner c3"></div><div class="corner c4"></div>
+  </div>
+
+  <div class="content">
+    <div class="top">
+      <div class="brand"><span class="dot"></span><span>有望考公工作台</span></div>
+      <div class="tag">真题 · 复盘 · 名师</div>
+    </div>
+
+    <h1>今天错的题<br /><span class="gold">明天会自己</span>找上门</h1>
+
+    <div class="sub">从「做过」到「会做」，中间只差一个闭环。</div>
+
+    <div class="flow">
+      <div class="step">
+        <div class="dot">01</div>
+        <div class="t">做题</div>
+        <div class="d">行测申论整库在手，按地区、年份、模块自由组卷</div>
+      </div>
+      <div class="step">
+        <div class="dot">02</div>
+        <div class="t">判分</div>
+        <div class="d">交卷即出分，对错、用时、正确率当场落账</div>
+      </div>
+      <div class="step">
+        <div class="dot">03</div>
+        <div class="t">归因</div>
+        <div class="d">错题自动挂到对应知识点，薄弱项一目了然</div>
+      </div>
+      <div class="step">
+        <div class="dot">04</div>
+        <div class="t">返场</div>
+        <div class="d">到期自动进复习队列，组题时优先抽你的薄弱点</div>
+      </div>
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="quote">
+      「刷题最后留下的，不该是这题我见过，<br />而是材料和问法全换掉，你仍知道从哪开始。」
+      <span>—— 有望考公工作台</span>
+    </div>
+
+    <div class="foot">
+      <div class="name">一台电脑，把考场搬回家</div>
+      <div class="cta">私信我拿安装包</div>
+    </div>
+  </div>
+</body>
+</html>

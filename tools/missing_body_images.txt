@@ -1,0 +1,24 @@
+﻿md 文件数: 80466
+图片引用总数: 77631
+缺失: 620
+涉及试卷: 1
+
+== 缺失最多的 30 份卷 ==
+(未标注)                                       620
+
+== 样例 ==
+  KC-V4KP-CS-000002.md  ->  内部分类-rId12-c237986dd9f6.jpeg
+  KC-V4KP-CS-000002.md  ->  内部分类-rId12-c237986dd9f6.jpeg
+  KC-V4KP-CS-000012.md  ->  内部分类-rId12-c237986dd9f6.jpeg
+  KC-V4KP-CS-000012.md  ->  内部分类-rId12-c237986dd9f6.jpeg
+  KC-V4KP-CS-000014.md  ->  内部分类-rId12-c237986dd9f6.jpeg
+  KC-V4KP-CS-000014.md  ->  内部分类-rId12-c237986dd9f6.jpeg
+  KC-V4KP-CS-000018.md  ->  内部分类-rId5-3284f7d5e944.jpeg
+  KC-V4KP-CS-000018.md  ->  内部分类-rId5-3284f7d5e944.jpeg
+  KC-V4KP-CS-000022.md  ->  内部分类-rId12-c237986dd9f6.jpeg
+  KC-V4KP-CS-000022.md  ->  内部分类-rId12-c237986dd9f6.jpeg
+  KC-V4KP-CS-000023.md  ->  内部分类-rId12-c237986dd9f6.jpeg
+  KC-V4KP-CS-000023.md  ->  内部分类-rId12-c237986dd9f6.jpeg
+  KC-V4KP-CS-000024.md  ->  内部分类-rId12-c237986dd9f6.jpeg
+  KC-V4KP-CS-000024.md  ->  内部分类-rId12-c237986dd9f6.jpeg
+  KC-V4KP-CS-000026.md  ->  内部分类-rId3-d7ea59457f9c.png

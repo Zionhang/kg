@@ -1,0 +1,9 @@
+{
+	"id": "akaogong-companion",
+	"name": "考公知识库伴侣",
+	"version": "0.1.0",
+	"minAppVersion": "1.8.0",
+	"description": "通过考公 AI 桌面软件的设备授权，在专用只读视图中浏览加密考公知识库。",
+	"author": "Akaogong",
+	"isDesktopOnly": true
+}

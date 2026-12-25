@@ -1,0 +1,1 @@
+const r={supports:"相互支持",refines:"细化",contains:"包含",overlaps:"交叉",contrasts:"对照",derived_from:"由此提炼"},o={CS:"常识判断",GEN:"通用方法",PD:"判断推理",YY:"言语理解",ZL:"资料分析",XQ:"数量关系",CY:"常识判断",SLCL:"申论材料",SLZW:"申论作答",SL:"数量关系"};function s(t){return new Intl.NumberFormat("zh-CN").format(t)}function a(t){return Object.values(t.relationCounts).reduce((e,n)=>e+n,0)}export{s as f,a as p,r,o as s};

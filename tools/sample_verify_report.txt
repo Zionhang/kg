@@ -1,0 +1,27 @@
+﻿=== PAPER-GD-2021-SK-XC-XJ ===
+  共 100 题 | 真空白 2 | 有图 92 | 有文字 6
+  纯图   GD-2021-XCXJ-PD-0041.md
+  纯图   GD-2021-XCXJ-PD-0042.md
+  纯图   GD-2021-XCXJ-PD-0043.md
+  纯图   GD-2021-XCXJ-PD-0044.md
+  纯图   GD-2021-XCXJ-PD-0045.md
+  纯图   GD-2021-XCXJ-PD-0046.md
+
+=== PAPER-CQ-2017-CK-XC-SK ===
+  共 119 题 | 真空白 0 | 有图 34 | 有文字 85
+  纯图   CQ-2017-XC-PD-0071.md
+  纯图   CQ-2017-XC-PD-0072.md
+  纯图   CQ-2017-XC-PD-0073.md
+  纯图   CQ-2017-XC-PD-0074.md
+  纯图   CQ-2017-XC-PD-0075.md
+  纯图   CQ-2017-XC-PD-0095.md
+
+=== PAPER-TJ-2022-CK-XC-SK ===
+  共 90 题 | 真空白 0 | 有图 27 | 有文字 63
+  纯图   TJ-2022-XC-SL-0002.md
+  纯图   TJ-2022-XC-SL-0003.md
+  纯图   TJ-2022-XC-SL-0005.md
+  纯图   TJ-2022-XC-SL-0006.md
+  纯图   TJ-2022-XC-SL-0007.md
+  纯图   TJ-2022-XC-SL-0008.md
+

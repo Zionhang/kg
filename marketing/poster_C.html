@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1440px; overflow: hidden; }
+  body {
+    font-family: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "SimSun", "Microsoft YaHei", serif;
+    background: #0b1512; color: #f2ede2; position: relative;
+  }
+  .bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(820px 640px at 82% 12%, rgba(216,178,106,.20), transparent 64%),
+      radial-gradient(720px 520px at 6% 96%, rgba(216,178,106,.09), transparent 62%),
+      linear-gradient(155deg, #122520 0%, #0b1512 58%, #081010 100%);
+  }
+  .grid {
+    position: absolute; inset: 0; opacity: .085;
+    background-image:
+      linear-gradient(rgba(242,237,226,.5) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(242,237,226,.5) 1px, transparent 1px);
+    background-size: 72px 72px;
+    mask-image: radial-gradient(circle at 40% 30%, #000 0%, transparent 76%);
+  }
+  .mark {
+    position: absolute; right: -46px; bottom: 96px;
+    font-size: 560px; line-height: .78; font-weight: 700;
+    color: rgba(216,178,106,.055); letter-spacing: -10px;
+  }
+  .frame { position: absolute; left: 44px; top: 44px; right: 44px; bottom: 44px; border: 1px solid rgba(216,178,106,.28); }
+  .content { position: relative; padding: 104px 92px 92px; height: 100%; display: flex; flex-direction: column; }
+
+  .brand { display: flex; align-items: center; gap: 16px; font-family: "Microsoft YaHei", sans-serif; font-size: 23px; letter-spacing: 7px; color: #d8b26a; }
+  .brand .dot { width: 8px; height: 8px; background: #d8b26a; transform: rotate(45deg); }
+  .brand .en { font-size: 17px; letter-spacing: 3px; color: rgba(216,178,106,.5); }
+
+  .kicker {
+    margin-top: 62px; font-family: "Microsoft YaHei", sans-serif;
+    font-size: 26px; letter-spacing: 4px; color: rgba(216,178,106,.86);
+  }
+  h1 { margin-top: 24px; font-size: 84px; line-height: 1.2; font-weight: 700; letter-spacing: 1px; color: #fbf7ee; }
+  h1 .gold { color: #e8c782; }
+  h1 .dim { color: rgba(242,237,226,.42); }
+
+  .sub {
+    margin-top: 34px; padding-left: 26px; border-left: 3px solid rgba(216,178,106,.65);
+    font-family: "Microsoft YaHei", sans-serif; font-size: 30px; line-height: 1.78;
+    color: rgba(242,237,226,.82); letter-spacing: .5px;
+  }
+
+  .points { margin-top: 54px; display: flex; flex-direction: column; gap: 26px; }
+  .point { display: flex; gap: 24px; align-items: baseline; }
+  .num { font-family: "Microsoft YaHei", sans-serif; flex: 0 0 54px; font-size: 26px; font-weight: 700; color: #e8c782; letter-spacing: 1px; }
+  .pt-title { font-size: 32px; font-weight: 700; color: #fbf7ee; }
+  .pt-desc { margin-top: 8px; font-family: "Microsoft YaHei", sans-serif; font-size: 24px; line-height: 1.55; color: rgba(242,237,226,.62); }
+
+  .spacer { flex: 1; }
+  .stat { display: flex; align-items: baseline; gap: 12px; font-family: "Microsoft YaHei", sans-serif; color: rgba(242,237,226,.52); font-size: 21px; letter-spacing: 2px; }
+  .stat b { font-family: "Source Han Serif SC","Microsoft YaHei",serif; font-size: 42px; color: #e8c782; }
+
+  .foot { margin-top: 30px; padding-top: 28px; border-top: 1px solid rgba(216,178,106,.24); display: flex; align-items: center; justify-content: space-between; }
+  .foot .name { font-size: 32px; font-weight: 700; letter-spacing: 3px; color: #fbf7ee; }
+  .foot .cta { font-family: "Microsoft YaHei", sans-serif; font-size: 23px; letter-spacing: 1px; color: #0b1512; background: #e8c782; padding: 15px 24px; }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="grid"></div>
+  <div class="mark">错</div>
+  <div class="frame"></div>
+
+  <div class="content">
+    <div class="brand"><span class="dot"></span><span>有望考公工作台</span><span class="en">KAOGONG WORKBENCH</span></div>
+
+    <div class="kicker">刷题刷到麻木的人，都卡在同一件事上</div>
+
+    <h1>刷完三万题<br /><span class="gold">分数还是</span><span class="dim">原地踏步</span></h1>
+
+    <div class="sub">
+      缺的从来不是题量，<br />
+      是那些错过的题，后来有没有回来找你。
+    </div>
+
+    <div class="points">
+      <div class="point">
+        <div class="num">01</div>
+        <div>
+          <div class="pt-title">每道错题都登记在册</div>
+          <div class="pt-desc">错在哪一步、哪个知识点、哪类设坑，全部留痕</div>
+        </div>
+      </div>
+      <div class="point">
+        <div class="num">02</div>
+        <div>
+          <div class="pt-title">按记忆曲线自动返场</div>
+          <div class="pt-desc">到期错题当天进复习队列，想忘都忘不掉</div>
+        </div>
+      </div>
+      <div class="point">
+        <div class="num">03</div>
+        <div>
+          <div class="pt-title">薄弱点反向配题</div>
+          <div class="pt-desc">组题时优先抽你错得多的知识点，不再盲目刷</div>
+        </div>
+      </div>
+      <div class="point">
+        <div class="num">04</div>
+        <div>
+          <div class="pt-title">讲清「为什么错」</div>
+          <div class="pt-desc">3443 条命题规律 + 421 项名师方法逐题拆解</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="stat">
+      <b>100,000+</b><span>道真题</span>
+      <b style="margin-left:26px">3443</b><span>条规律</span>
+      <b style="margin-left:26px">24h</b><span>答疑</span>
+    </div>
+
+    <div class="foot">
+      <div class="name">有望考公工作台</div>
+      <div class="cta">私信「考公」领安装包</div>
+    </div>
+  </div>
+</body>
+</html>

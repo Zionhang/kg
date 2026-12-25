@@ -1,0 +1,172 @@
+{
+    "notice":  "ALL_KEYS_BELOW_ARE_PUBLIC_IETF_RFC_TEST_VECTORS_ONLY_NEVER_USE_IN_PRODUCTION",
+    "ecdsaVerificationNote":  "ECDSA signatures use a random nonce k per call; clients must verify byte-for-byte equality on keyThumbprint, canonicalBodyJson, canonicalBodySha256, and signingInput, then verify signatures with IEEE-P1363 (raw 64-byte r||s Base64URL, NOT ASN.1 DER).",
+    "testDeviceKeyPair":  {
+                              "rfcReference":  "RFC 7515 Appendix A.3.1",
+                              "publicJwk":  {
+                                                "kty":  "EC",
+                                                "crv":  "P-256",
+                                                "x":  "f83OJ3D2xF1Bg8vub9tLe1gHMzV76e8Tus9uPHvRVEU",
+                                                "y":  "x_FEzRu9m36HLN_tue659LNpXW6pCyStikYjKIWI5a0",
+                                                "use":  "sig",
+                                                "alg":  "ES256"
+                                            },
+                              "privateJwkForLocalUnitTestOnly":  {
+                                                                     "kty":  "EC",
+                                                                     "crv":  "P-256",
+                                                                     "x":  "f83OJ3D2xF1Bg8vub9tLe1gHMzV76e8Tus9uPHvRVEU",
+                                                                     "y":  "x_FEzRu9m36HLN_tue659LNpXW6pCyStikYjKIWI5a0",
+                                                                     "d":  "jpsQnnGQmL-YBIffH1136cspYG6-0iY7X1fCE9-E9LI"
+                                                                 },
+                              "expectedKeyThumbprint":  "a0a232c2f194a53553cb1310ddbc0821e414b9d7ebfc290b323084d7d1020fe5"
+                          },
+    "testRootKeyPair":  {
+                            "rfcReference":  "RFC 7517 Appendix A.2",
+                            "publicJwk":  {
+                                              "kty":  "EC",
+                                              "crv":  "P-256",
+                                              "x":  "MKBCTNIcKUSDii11ySs3526iDZ8AiTo7Tu6KPAqv7D4",
+                                              "y":  "4Etl6SRW2YiLUrN5vfvVHuhp7x8PxltmWWlbbM4IFyM",
+                                              "use":  "sig",
+                                              "alg":  "ES256"
+                                          }
+                        },
+    "vectors":  {
+                    "challengeLoginProof":  {
+                                                "method":  "POST",
+                                                "path":  "/api/client/v2/auth/login",
+                                                "projectedBody":  {
+                                                                      "appId":  "app_demo_v148",
+                                                                      "cardKey":  "YOUR_CARD_KEY",
+                                                                      "challengeId":  "chl_test_vector_001",
+                                                                      "currentVersion":  "1.0.0",
+                                                                      "deviceId":  "dev_stable_001",
+                                                                      "deviceName":  null,
+                                                                      "publicKeyJwk":  {
+                                                                                           "kty":  "EC",
+                                                                                           "crv":  "P-256",
+                                                                                           "x":  "f83OJ3D2xF1Bg8vub9tLe1gHMzV76e8Tus9uPHvRVEU",
+                                                                                           "y":  "x_FEzRu9m36HLN_tue659LNpXW6pCyStikYjKIWI5a0",
+                                                                                           "use":  "sig",
+                                                                                           "alg":  "ES256"
+                                                                                       },
+                                                                      "serverNonce":  "srv_nonce_test_vector_001"
+                                                                  },
+                                                "canonicalBodyJson":  "{\"appId\":\"app_demo_v148\",\"cardKey\":\"YOUR_CARD_KEY\",\"challengeId\":\"chl_test_vector_001\",\"currentVersion\":\"1.0.0\",\"deviceId\":\"dev_stable_001\",\"deviceName\":null,\"publicKeyJwk\":{\"alg\":\"ES256\",\"crv\":\"P-256\",\"kty\":\"EC\",\"use\":\"sig\",\"x\":\"f83OJ3D2xF1Bg8vub9tLe1gHMzV76e8Tus9uPHvRVEU\",\"y\":\"x_FEzRu9m36HLN_tue659LNpXW6pCyStikYjKIWI5a0\"},\"serverNonce\":\"srv_nonce_test_vector_001\"}",
+                                                "canonicalBodySha256":  "71b74d55c6d95491ca97c579a1cec9e4fac48144c24ed83ae0d524461972f5a7",
+                                                "timestamp":  1763942400000,
+                                                "nonce":  "cli_nonce_login_001",
+                                                "keyThumbprint":  "a0a232c2f194a53553cb1310ddbc0821e414b9d7ebfc290b323084d7d1020fe5",
+                                                "signingInput":  "LC-DEVICE-PROOF-V2\nPOST\n/api/client/v2/auth/login\n71b74d55c6d95491ca97c579a1cec9e4fac48144c24ed83ae0d524461972f5a7\napp_demo_v148\nchl_test_vector_001\nsrv_nonce_test_vector_001\n1763942400000\ncli_nonce_login_001\na0a232c2f194a53553cb1310ddbc0821e414b9d7ebfc290b323084d7d1020fe5\n",
+                                                "signingInputSha256":  "d0e05467fcaee22c2aa5e23269ba0b415e554be55f6a2c87948a5ab0726ab890",
+                                                "sampleSignatureIeeeP1363Base64Url":  "Lgnu69szgKiOmUI2H9i_6yMZrwqPkbv3kB59fc5BsqaNn-yn70Valb46UUfP_gL2dhC3F_azkcepD8BxM1nESA"
+                                            },
+                    "refreshProof":  {
+                                         "method":  "POST",
+                                         "path":  "/api/client/v2/auth/refresh",
+                                         "httpRequestBodyNote":  "HTTP body sends { appId, refreshToken, proof }, while proof canonical body contains ONLY { appId }.",
+                                         "sampleRefreshToken":  "test_refresh_token_placeholder_001",
+                                         "refreshTokenSha256":  "6723dce907e006a7da3b5f8c22f503513a7d5a8962746bdc9196d22e420e3f10",
+                                         "projectedBody":  {
+                                                               "appId":  "app_demo_v148"
+                                                           },
+                                         "canonicalBodyJson":  "{\"appId\":\"app_demo_v148\"}",
+                                         "canonicalBodySha256":  "86cb08bf8e45973b1097716f954e7f976cb335eed35c59712c77fe97c0f69f17",
+                                         "timestamp":  1763942400000,
+                                         "nonce":  "cli_nonce_refresh_001",
+                                         "keyThumbprint":  "a0a232c2f194a53553cb1310ddbc0821e414b9d7ebfc290b323084d7d1020fe5",
+                                         "signingInput":  "LC-DEVICE-PROOF-V2\nPOST\n/api/client/v2/auth/refresh\n86cb08bf8e45973b1097716f954e7f976cb335eed35c59712c77fe97c0f69f17\napp_demo_v148\n\n\n1763942400000\ncli_nonce_refresh_001\na0a232c2f194a53553cb1310ddbc0821e414b9d7ebfc290b323084d7d1020fe5\n6723dce907e006a7da3b5f8c22f503513a7d5a8962746bdc9196d22e420e3f10",
+                                         "signingInputSha256":  "f9484032ea95754d1f592e5eb4033ae9a4e4e0372fac8b0ec8c67d5b3ce140a1",
+                                         "sampleSignatureIeeeP1363Base64Url":  "feAcG8leN_3STtARNsnUzw2gjqnd7jj0og86bp3P_oOUua1X5g_QozAolKCWUZbLn7IYodk4fy-FASSVgeueWg"
+                                     },
+                    "accessProtectedCloudFunctionProof":  {
+                                                              "method":  "POST",
+                                                              "path":  "/api/client/v2/cloud/functions/call",
+                                                              "sampleAccessToken":  "test_access_token_placeholder_001",
+                                                              "accessTokenSha256":  "8778d51e10a277e522ca5be6d5bea747f521fe4cc2f1059190970c9c186def01",
+                                                              "projectedBody":  {
+                                                                                    "appId":  "app_demo_v148",
+                                                                                    "functionName":  "GetConfig",
+                                                                                    "params":  null
+                                                                                },
+                                                              "canonicalBodyJson":  "{\"appId\":\"app_demo_v148\",\"functionName\":\"GetConfig\",\"params\":null}",
+                                                              "canonicalBodySha256":  "6292292ec55b922f4f15b685722d43f7ee9102ef9d190c2fad83ce4c35da85ef",
+                                                              "timestamp":  1763942400000,
+                                                              "nonce":  "cli_nonce_cloudfn_001",
+                                                              "keyThumbprint":  "a0a232c2f194a53553cb1310ddbc0821e414b9d7ebfc290b323084d7d1020fe5",
+                                                              "signingInput":  "LC-DEVICE-PROOF-V2\nPOST\n/api/client/v2/cloud/functions/call\n6292292ec55b922f4f15b685722d43f7ee9102ef9d190c2fad83ce4c35da85ef\napp_demo_v148\n\n\n1763942400000\ncli_nonce_cloudfn_001\na0a232c2f194a53553cb1310ddbc0821e414b9d7ebfc290b323084d7d1020fe5\n8778d51e10a277e522ca5be6d5bea747f521fe4cc2f1059190970c9c186def01",
+                                                              "signingInputSha256":  "263cc77d592c8ad561283cf41e259819abaf1632cb23e25bb185b84e4cbe661e",
+                                                              "sampleSignatureIeeeP1363Base64Url":  "NAQfTzyhVWF-OUyjVBESVxxY_bbLIZXshEDWgygMEp4n4rt8uDCWfvPRW946pGqjKd4yMkk68S71zrMHBfmbUg"
+                                                          },
+                    "serverSignedResponseV2_1":  {
+                                                     "signingPublicJwk":  {
+                                                                              "kty":  "EC",
+                                                                              "crv":  "P-256",
+                                                                              "x":  "f83OJ3D2xF1Bg8vub9tLe1gHMzV76e8Tus9uPHvRVEU",
+                                                                              "y":  "x_FEzRu9m36HLN_tue659LNpXW6pCyStikYjKIWI5a0",
+                                                                              "use":  "sig",
+                                                                              "alg":  "ES256",
+                                                                              "kid":  "test-fixture-server-kid-1"
+                                                                          },
+                                                     "envelope":  {
+                                                                      "success":  true,
+                                                                      "code":  "OK",
+                                                                      "message":  "心跳成功",
+                                                                      "data":  {
+                                                                                   "serverTime":  "2026-11-24T00:00:00.000Z",
+                                                                                   "remainingSeconds":  3600
+                                                                               },
+                                                                      "responseProof":  {
+                                                                                            "version":  "V2.1",
+                                                                                            "keyId":  "test-fixture-server-kid-1",
+                                                                                            "algorithm":  "ES256",
+                                                                                            "httpStatus":  200,
+                                                                                            "requestId":  "req-test-vector-001",
+                                                                                            "messageHash":  "c4a312c4578fadc94276b332222351fab6eae6aa2c30f18537dfd904ef8a7572",
+                                                                                            "timestamp":  1763942400000,
+                                                                                            "nonce":  "cli_nonce_cloudfn_001",
+                                                                                            "bodyHash":  "341b55603f92209b41333360f91bf54a922307a5eb326e0309bb6841a2a5ccf2",
+                                                                                            "canonicalData":  "eyJyZW1haW5pbmdTZWNvbmRzIjozNjAwLCJzZXJ2ZXJUaW1lIjoiMjAyNi0xMS0yNFQwMDowMDowMC4wMDBaIn0",
+                                                                                            "signature":  "9NKkyz3yknzPhpfEoGscscv_f-U5X7xZz7RBlBngyEOTbxxAnqSreWwL7xj3OGHNqqmLuWlr5wmR9ZnrY62CKg"
+                                                                                        }
+                                                                  },
+                                                     "canonicalDataJson":  "{\"remainingSeconds\":3600,\"serverTime\":\"2026-11-24T00:00:00.000Z\"}",
+                                                     "responseSigningInput":  "LC-SERVER-RESPONSE-V2.1\ntest-fixture-server-kid-1\n200\nreq-test-vector-001\ntrue\nOK\nc4a312c4578fadc94276b332222351fab6eae6aa2c30f18537dfd904ef8a7572\n1763942400000\ncli_nonce_cloudfn_001\n341b55603f92209b41333360f91bf54a922307a5eb326e0309bb6841a2a5ccf2",
+                                                     "responseSigningInputSha256":  "a77c464fa041e1aa85f1d1d517622e2bb655ebc64f9b21ab2027b56091d43ddd"
+                                                 },
+                    "jwksRootProofV1":  {
+                                            "canonicalApiBaseUrl":  "https://api.example.com/api",
+                                            "rootPublicJwk":  {
+                                                                  "kty":  "EC",
+                                                                  "crv":  "P-256",
+                                                                  "x":  "MKBCTNIcKUSDii11ySs3526iDZ8AiTo7Tu6KPAqv7D4",
+                                                                  "y":  "4Etl6SRW2YiLUrN5vfvVHuhp7x8PxltmWWlbbM4IFyM",
+                                                                  "use":  "sig",
+                                                                  "alg":  "ES256"
+                                                              },
+                                            "jwksResponse":  {
+                                                                 "keys":  [
+                                                                              {
+                                                                                  "kty":  "EC",
+                                                                                  "crv":  "P-256",
+                                                                                  "x":  "f83OJ3D2xF1Bg8vub9tLe1gHMzV76e8Tus9uPHvRVEU",
+                                                                                  "y":  "x_FEzRu9m36HLN_tue659LNpXW6pCyStikYjKIWI5a0",
+                                                                                  "use":  "sig",
+                                                                                  "alg":  "ES256",
+                                                                                  "kid":  "test-fixture-server-kid-1"
+                                                                              }
+                                                                          ],
+                                                                 "rootProof":  {
+                                                                                   "version":  "LC-JWKS-ROOT-V1",
+                                                                                   "issuedAt":  1763942400000,
+                                                                                   "expiresAt":  1763943000000,
+                                                                                   "signature":  "mDb3can_cpnzK0OUtcONdYFC7H_yzjOJqKvPXhNUyVNHKEoWCIcKQgs0voeIZi-1NehfESqKCtGaeQP4vnxyoA"
+                                                                               }
+                                                             },
+                                            "keysJson":  "[{\"kty\":\"EC\",\"crv\":\"P-256\",\"x\":\"f83OJ3D2xF1Bg8vub9tLe1gHMzV76e8Tus9uPHvRVEU\",\"y\":\"x_FEzRu9m36HLN_tue659LNpXW6pCyStikYjKIWI5a0\",\"use\":\"sig\",\"alg\":\"ES256\",\"kid\":\"test-fixture-server-kid-1\"}]",
+                                            "keysSha256":  "29071b64dd58780e6bd54b371ae2254ff059637f6193f146691e7207192a5f8d",
+                                            "rootSigningInput":  "LC-JWKS-ROOT-V1\nhttps://api.example.com/api\n1763942400000\n1763943000000\n29071b64dd58780e6bd54b371ae2254ff059637f6193f146691e7207192a5f8d",
+                                            "rootSigningInputSha256":  "d0afffb19d68dd8134be4c52a47a3c2b30c8576785a3a19746e556e66482bc30"
+                                        }
+                }
+}

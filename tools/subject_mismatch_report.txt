@@ -1,0 +1,34 @@
+﻿缓存文件: akaogong-official-2026.11.16.0137-2959232412-i4.json
+总题数: 59475
+空题干: 3482
+言语却像数字序列: 24
+言语却是图形题: 130
+数量却是纯文字: 515
+涉及试卷数: 526
+
+== 问题最多的 25 份卷 ==
+PAPER-GD-2021-SK-XC-XJ                    91   空题干91
+PAPER-CQ-2017-CK-XC-SK                    35   空题干4 数量-纯文字31
+PAPER-TJ-2022-CK-XC-SK                    33   空题干9 数量-纯文字24
+PAPER-TJ-2017-CK-XC-SK                    30   空题干7 数量-纯文字23
+PAPER-GD-2023-SK-XC-XJ                    27   言语-图形题10 数量-纯文字10 言语-数字序列2 空题干5
+PAPER-HA-2023-SK-XC-HA                    26   言语-图形题10 空题干6 数量-纯文字10
+PAPER-GD-2023-SK-XC-XZ                    26   言语-图形题8 空题干6 言语-数字序列4 数量-纯文字8
+PAPER-CQ-2022-CK-XC-SK                    26   空题干8 数量-纯文字18
+PAPER-ZJ-2017-SK-XC-B                     24   空题干5 数量-纯文字19
+PAPER-FJ-2022-SK-XC-FJ                    23   空题干6 数量-纯文字17
+PAPER-GX-2018-SK-XC-GX                    23   空题干8 数量-纯文字15
+PAPER-SX-2022-SK-XC-SX                    23   空题干7 数量-纯文字16
+PAPER-GX-2022-SK-XC-GX                    23   空题干6 数量-纯文字17
+PAPER-HB-2022-SK-XC-HB                    23   空题干8 数量-纯文字15
+PAPER-XJ-2024-BT-XC-BT                    22   空题干7 数量-纯文字15
+PAPER-FJ-2019-SK-XC-FJ                    20   空题干19 数量-纯文字1
+PAPER-SC-2025-SK-XC-SK                    18   言语-图形题7 空题干4 数量-纯文字7
+PAPER-GD-2016-SK-XC-XZ                    18   空题干18
+PAPER-GD-2016-SK-XC-XJ                    18   空题干18
+PAPER-HA-2018-XD-XC-XD                    17   空题干16 数量-纯文字1
+PAPER-FJ-2018-SK-XC-FJ                    17   空题干16 数量-纯文字1
+PAPER-HA-2019-SK-XC-XJ                    17   空题干17
+PAPER-JS-2018-SK-XC-C                     17   空题干17
+PAPER-SH-2021-CK-XC-B                     17   言语-图形题12 空题干3 数量-纯文字2
+PAPER-GZ-2022-SK-XC-GZ                    17   空题干3 数量-纯文字14

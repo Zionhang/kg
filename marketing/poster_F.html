@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1440px; overflow: hidden; }
+  body {
+    font-family: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "SimSun", "Microsoft YaHei", serif;
+    background: #0a1310; color: #f2ede2; position: relative;
+  }
+  .bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(900px 620px at 72% 4%, rgba(216,178,106,.20), transparent 62%),
+      radial-gradient(760px 560px at 2% 96%, rgba(216,178,106,.08), transparent 60%),
+      linear-gradient(160deg, #13241d 0%, #0a1310 58%, #070c0a 100%);
+  }
+  .grid {
+    position: absolute; inset: 0; opacity: .075;
+    background-image:
+      linear-gradient(rgba(242,237,226,.5) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(242,237,226,.5) 1px, transparent 1px);
+    background-size: 76px 76px;
+    mask-image: radial-gradient(circle at 50% 30%, #000 0%, transparent 78%);
+  }
+  .frame { position: absolute; left: 44px; top: 44px; right: 44px; bottom: 44px; border: 1px solid rgba(216,178,106,.27); }
+  .corner { position: absolute; width: 42px; height: 42px; border: 2px solid #d8b26a; }
+  .c1 { left: -2px; top: -2px; border-right: none; border-bottom: none; }
+  .c2 { right: -2px; top: -2px; border-left: none; border-bottom: none; }
+  .c3 { left: -2px; bottom: -2px; border-right: none; border-top: none; }
+  .c4 { right: -2px; bottom: -2px; border-left: none; border-top: none; }
+
+  .content { position: relative; padding: 92px 86px 84px; height: 100%; display: flex; flex-direction: column; }
+
+  .top { display: flex; align-items: center; justify-content: space-between; }
+  .brand { display: flex; align-items: center; gap: 15px; font-family: "Microsoft YaHei", sans-serif; font-size: 22px; letter-spacing: 6px; color: #d8b26a; }
+  .brand .dot { width: 8px; height: 8px; background: #d8b26a; transform: rotate(45deg); }
+  .tag { font-family: "Microsoft YaHei", sans-serif; font-size: 19px; letter-spacing: 2px; color: rgba(216,178,106,.88); border: 1px solid rgba(216,178,106,.4); padding: 8px 15px; }
+
+  .hero { margin-top: 54px; display: flex; align-items: flex-end; gap: 22px; }
+  .hero .big {
+    font-size: 236px; line-height: .84; font-weight: 700; letter-spacing: -6px;
+    color: #e8c782;
+  }
+  .hero .unit { padding-bottom: 22px; }
+  .hero .unit .u1 { font-size: 44px; font-weight: 700; color: #fbf7ee; letter-spacing: 2px; }
+  .hero .unit .u2 { margin-top: 8px; font-family: "Microsoft YaHei", sans-serif; font-size: 21px; letter-spacing: 2px; color: rgba(216,178,106,.8); }
+
+  h1 { margin-top: 42px; font-size: 82px; line-height: 1.24; font-weight: 700; color: #fbf7ee; letter-spacing: 1px; }
+  h1 .gold { color: #e8c782; }
+
+  .sub {
+    margin-top: 30px; padding-left: 24px; border-left: 3px solid rgba(216,178,106,.6);
+    font-family: "Microsoft YaHei", sans-serif; font-size: 27px; line-height: 1.72;
+    color: rgba(242,237,226,.8); letter-spacing: .5px;
+  }
+
+  .points { margin-top: 52px; display: flex; flex-direction: column; gap: 26px; }
+  .point { display: flex; gap: 22px; align-items: flex-start; }
+  .num { flex: 0 0 50px; padding-top: 4px; font-family: "Microsoft YaHei", sans-serif; font-size: 22px; font-weight: 700; color: #e8c782; }
+  .pt-title { font-size: 31px; font-weight: 700; color: #fbf7ee; letter-spacing: .5px; }
+  .pt-desc { margin-top: 7px; font-family: "Microsoft YaHei", sans-serif; font-size: 22px; line-height: 1.52; color: rgba(242,237,226,.6); }
+
+  .spacer { flex: 1; }
+
+  .stat { display: flex; align-items: baseline; gap: 11px; font-family: "Microsoft YaHei", sans-serif; color: rgba(242,237,226,.5); font-size: 20px; letter-spacing: 1px; }
+  .stat b { font-family: "Source Han Serif SC","Microsoft YaHei",serif; font-size: 38px; color: #e8c782; }
+
+  .foot { margin-top: 24px; padding-top: 24px; border-top: 1px solid rgba(216,178,106,.24); display: flex; align-items: center; justify-content: space-between; }
+  .foot .name { font-size: 29px; font-weight: 700; letter-spacing: 3px; color: #fbf7ee; }
+  .foot .cta { font-family: "Microsoft YaHei", sans-serif; font-size: 22px; color: #0a1310; background: #e8c782; padding: 14px 22px; }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="grid"></div>
+  <div class="frame">
+    <div class="corner c1"></div><div class="corner c2"></div>
+    <div class="corner c3"></div><div class="corner c4"></div>
+  </div>
+
+  <div class="content">
+    <div class="top">
+      <div class="brand"><span class="dot"></span><span>有望考公工作台</span></div>
+      <div class="tag">名师私教</div>
+    </div>
+
+    <div class="hero">
+      <div class="big">23</div>
+      <div class="unit">
+        <div class="u1">位名师</div>
+        <div class="u2">全文讲义 · 解题思路 · 真题讲解</div>
+      </div>
+    </div>
+
+    <h1>别人看几小时的课<br /><span class="gold">你几分钟问明白</span></h1>
+
+    <div class="sub">
+      339T 讲义与课件全部蒸馏成可对话的名师方法库，<br />
+      一对一，多轮追问，直到你真的懂。
+    </div>
+
+    <div class="points">
+      <div class="point">
+        <div class="num">01</div>
+        <div>
+          <div class="pt-title">不用在几百个视频里翻</div>
+          <div class="pt-desc">知识点、解题思路、精华结论，一句话问出来</div>
+        </div>
+      </div>
+      <div class="point">
+        <div class="num">02</div>
+        <div>
+          <div class="pt-title">每个方法都挂真题讲解</div>
+          <div class="pt-desc">讲完方法立刻对应真题，知道它在考场上怎么用</div>
+        </div>
+      </div>
+      <div class="point">
+        <div class="num">03</div>
+        <div>
+          <div class="pt-title">多轮追问，不是傻瓜式回答</div>
+          <div class="pt-desc">你答一步它追一步，把断点逼出来，而不是丢一段套话</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="stat">
+      <b>23</b><span>位名师</span>
+      <b style="margin-left:24px">339T</b><span>讲义课件</span>
+      <b style="margin-left:24px">421</b><span>项方法</span>
+    </div>
+
+    <div class="foot">
+      <div class="name">几百块，把名师请回家</div>
+      <div class="cta">私信我拿安装包</div>
+    </div>
+  </div>
+</body>
+</html>

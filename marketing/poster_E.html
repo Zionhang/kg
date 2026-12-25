@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1440px; overflow: hidden; }
+  body {
+    font-family: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "SimSun", "Microsoft YaHei", serif;
+    background: #0a1310; color: #f2ede2; position: relative;
+  }
+  .bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(880px 600px at 84% 6%, rgba(216,178,106,.19), transparent 62%),
+      radial-gradient(700px 560px at 4% 94%, rgba(216,178,106,.09), transparent 60%),
+      linear-gradient(158deg, #122019 0%, #0a1310 60%, #070c0a 100%);
+  }
+  .grid {
+    position: absolute; inset: 0; opacity: .08;
+    background-image:
+      linear-gradient(rgba(242,237,226,.5) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(242,237,226,.5) 1px, transparent 1px);
+    background-size: 80px 80px;
+    mask-image: radial-gradient(circle at 46% 34%, #000 0%, transparent 76%);
+  }
+  .frame { position: absolute; left: 44px; top: 44px; right: 44px; bottom: 44px; border: 1px solid rgba(216,178,106,.27); }
+  .corner { position: absolute; width: 42px; height: 42px; border: 2px solid #d8b26a; }
+  .c1 { left: -2px; top: -2px; border-right: none; border-bottom: none; }
+  .c2 { right: -2px; top: -2px; border-left: none; border-bottom: none; }
+  .c3 { left: -2px; bottom: -2px; border-right: none; border-top: none; }
+  .c4 { right: -2px; bottom: -2px; border-left: none; border-top: none; }
+
+  .content { position: relative; padding: 92px 86px 84px; height: 100%; display: flex; flex-direction: column; }
+
+  .top { display: flex; align-items: center; justify-content: space-between; }
+  .brand { display: flex; align-items: center; gap: 15px; font-family: "Microsoft YaHei", sans-serif; font-size: 22px; letter-spacing: 6px; color: #d8b26a; }
+  .brand .dot { width: 8px; height: 8px; background: #d8b26a; transform: rotate(45deg); }
+  .tag { font-family: "Microsoft YaHei", sans-serif; font-size: 19px; letter-spacing: 2px; color: rgba(216,178,106,.88); border: 1px solid rgba(216,178,106,.4); padding: 8px 15px; }
+
+  h1 { margin-top: 56px; font-size: 86px; line-height: 1.22; font-weight: 700; color: #fbf7ee; letter-spacing: 1px; }
+  h1 .gold { color: #e8c782; }
+
+  .sub {
+    margin-top: 26px; font-family: "Microsoft YaHei", sans-serif; font-size: 27px; line-height: 1.68;
+    color: rgba(242,237,226,.72); letter-spacing: .5px;
+  }
+
+  .tasks { margin-top: 46px; display: flex; flex-direction: column; gap: 0; }
+  .task {
+    display: flex; gap: 22px; align-items: flex-start;
+    padding: 21px 0; border-top: 1px solid rgba(216,178,106,.16);
+  }
+  .task:last-child { border-bottom: 1px solid rgba(216,178,106,.16); }
+  .task .no {
+    flex: 0 0 44px; font-family: "Microsoft YaHei", sans-serif; font-size: 21px;
+    color: #e8c782; letter-spacing: 1px; padding-top: 6px;
+  }
+  .task .t { font-size: 30px; font-weight: 700; color: #fbf7ee; letter-spacing: 1px; }
+  .task .d { margin-top: 6px; font-family: "Microsoft YaHei", sans-serif; font-size: 22px; line-height: 1.5; color: rgba(242,237,226,.6); }
+
+  .spacer { flex: 1; }
+
+  .stat { display: flex; align-items: baseline; gap: 11px; font-family: "Microsoft YaHei", sans-serif; color: rgba(242,237,226,.5); font-size: 20px; letter-spacing: 1px; padding-top: 18px; }
+  .stat b { font-family: "Source Han Serif SC","Microsoft YaHei",serif; font-size: 40px; color: #e8c782; }
+
+  .foot { margin-top: 24px; display: flex; align-items: center; justify-content: space-between; }
+  .foot .name { font-size: 30px; font-weight: 700; letter-spacing: 3px; color: #fbf7ee; }
+  .foot .cta { font-family: "Microsoft YaHei", sans-serif; font-size: 22px; letter-spacing: 1px; color: #0a1310; background: #e8c782; padding: 14px 22px; }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="grid"></div>
+  <div class="frame">
+    <div class="corner c1"></div><div class="corner c2"></div>
+    <div class="corner c3"></div><div class="corner c4"></div>
+  </div>
+
+  <div class="content">
+    <div class="top">
+      <div class="brand"><span class="dot"></span><span>有望考公工作台</span></div>
+      <div class="tag">名师答疑</div>
+    </div>
+
+    <h1>不会的题<br /><span class="gold">问到会为止</span></h1>
+
+    <div class="sub">一个入口，五类高频备考任务。不是给你答案，是逼你自己想明白。</div>
+
+    <div class="tasks">
+      <div class="task">
+        <div class="no">01</div>
+        <div>
+          <div class="t">名师深度答疑</div>
+          <div class="d">提交题目、材料与你的答案，连续追问把思路走通</div>
+        </div>
+      </div>
+      <div class="task">
+        <div class="no">02</div>
+        <div>
+          <div class="t">申论批改</div>
+          <div class="d">按证据采点批改，指出修改建议与可执行重写方向</div>
+        </div>
+      </div>
+      <div class="task">
+        <div class="no">03</div>
+        <div>
+          <div class="t">错因诊断</div>
+          <div class="d">定位是判断、计算还是边界问题，给出下一次的验证方式</div>
+        </div>
+      </div>
+      <div class="task">
+        <div class="no">04</div>
+        <div>
+          <div class="t">迁移训练</div>
+          <div class="d">用同构题与反例检验，确认方法是否真的掌握</div>
+        </div>
+      </div>
+      <div class="task">
+        <div class="no">05</div>
+        <div>
+          <div class="t">真题练习</div>
+          <div class="d">按题型、模块、地区、年份拉正版题库连续训练</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="stat">
+      <b>421</b><span>项名师方法</span>
+      <b style="margin-left:24px">3443</b><span>条命题规律</span>
+      <b style="margin-left:24px">24h</b><span>随时问</span>
+    </div>
+
+    <div class="foot">
+      <div class="name">从「这题不会」到「这类题不怕」</div>
+      <div class="cta">私信「答疑」领安装包</div>
+    </div>
+  </div>
+</body>
+</html>

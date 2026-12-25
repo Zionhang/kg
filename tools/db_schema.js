@@ -1,0 +1,10 @@
+const { DatabaseSync } = require('node:sqlite');
+const db = new DatabaseSync('C:\\Users\\10784\\AppData\\Roaming\\com.akaogong.desktop\\user.sqlite', { readOnly: true });
+const getSql = (n) => db.prepare('SELECT sql FROM sqlite_master WHERE name = ?').get(n)?.sql || '';
+console.log(getSql('attempts'));
+console.log('---wrong---');
+console.log(getSql('wrong_questions'));
+console.log('---sample---');
+console.log(JSON.stringify(db.prepare('SELECT * FROM attempts ORDER BY rowid DESC LIMIT 3').all(), null, 1));
+console.log('---distinct questions---');
+console.log(db.prepare('SELECT COUNT(DISTINCT question_id) AS n FROM attempts').get());
