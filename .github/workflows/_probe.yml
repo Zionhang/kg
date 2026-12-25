@@ -4,15 +4,16 @@ on:
   workflow_dispatch:
 
 jobs:
-  matrix:
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [macos-14, macos-15, macos-26, macos-latest]
-    runs-on: ${{ matrix.os }}
+  arm:
+    runs-on: macos-15
     steps:
-      - name: echo
-        run: |
-          echo "runner os: ${{ matrix.os }}"
-          uname -a
+      - run: |
+          uname -m
+          sw_vers
+
+  intel:
+    runs-on: macos-15-intel
+    steps:
+      - run: |
+          uname -m
           sw_vers
