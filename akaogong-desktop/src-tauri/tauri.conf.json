@@ -38,11 +38,6 @@
       "icons/icon.ico",
       "icons/icon.icns"
     ],
-    "resources": {
-      "openclaw-runtime": "openclaw-runtime",
-      "openclaw-npm-cache": "openclaw-npm-cache",
-      "openclaw-plugin-seed": "openclaw-plugin-seed"
-    },
     "externalBin": [],
     "copyright": "",
     "category": "Education",

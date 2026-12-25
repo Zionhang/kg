@@ -2,6 +2,11 @@
   "$schema": "https://schema.tauri.app/config/2",
   "bundle": {
     "targets": ["nsis"],
+    "resources": {
+      "openclaw-runtime": "openclaw-runtime",
+      "openclaw-npm-cache": "openclaw-npm-cache",
+      "openclaw-plugin-seed": "openclaw-plugin-seed"
+    },
     "windows": {
       "nsis": {
         "installMode": "currentUser",
