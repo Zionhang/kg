@@ -31,8 +31,10 @@ latest_dist/
 *.apk
 *.dmg
 *.zip
+*.tar.gz
 *.akvault
 *.7z
+release-macos/
 
 # 题库内容导出包（含知识卡与方法库，属受控内容）
 名师答疑skill包-*/
