@@ -1829,7 +1829,17 @@ pub fn vault_get_shenlun_training_module(
 // ─── 托管运行时（OpenClaw / Obsidian）状态 ───────────────────────────
 
 const OPENCLAW_VERSION: &str = "2026.8.2";
+/// 在线安装时下载的 Node 运行时版本；与 Windows 内置运行时保持一致。
+const OPENCLAW_NODE_VERSION: &str = "24.19.0";
 const OPENCLAW_NODE_NOTE: &str = "内置网关（无需本机 Node）";
+
+fn openclaw_node_note() -> &'static str {
+    if cfg!(windows) {
+        OPENCLAW_NODE_NOTE
+    } else {
+        "安装时自动下载 Node 运行时"
+    }
+}
 
 #[derive(Clone, Debug, Default)]
 struct RuntimeState {
@@ -2442,6 +2452,7 @@ fn start_gateway(state: &AppState) -> Result<i64, String> {
         .env("OPENCLAW_LOAD_SHELL_ENV", "0")
         .env("OPENCLAW_GATEWAY_TOKEN", openclaw_gateway_token(state))
         .env("NODE_PATH", openclaw_pkg_dir(state).join("node_modules"))
+        .env("PATH", openclaw_path_env(state))
         .stdout(std::process::Stdio::from(log_out))
         .stderr(std::process::Stdio::from(log_err))
         .hide_window()
@@ -2890,6 +2901,24 @@ fn openclaw_node_exe(state: &AppState) -> Option<PathBuf> {
     p.is_file().then_some(p)
 }
 
+/// 子进程 PATH 前置 OpenClaw 自带的 Node 目录，保证 openclaw 调用 npm/node 时能找到。
+fn openclaw_path_env(state: &AppState) -> String {
+    let node_dir = openclaw_runtime_dir(state).join("node");
+    let prefix = if cfg!(windows) {
+        node_dir
+    } else {
+        node_dir.join("bin")
+    };
+    let old = std::env::var("PATH").unwrap_or_default();
+    if old.is_empty() {
+        prefix.display().to_string()
+    } else if cfg!(windows) {
+        format!("{};{}", prefix.display(), old)
+    } else {
+        format!("{}:{}", prefix.display(), old)
+    }
+}
+
 fn openclaw_pkg_dir(state: &AppState) -> PathBuf {
     openclaw_runtime_dir(state).join("openclaw")
 }
@@ -2897,7 +2926,7 @@ fn openclaw_pkg_dir(state: &AppState) -> PathBuf {
 /// OpenClaw 入口脚本（node_modules/openclaw 包内，安装后按实际文件名探测）
 fn openclaw_entry_mjs(state: &AppState) -> Option<PathBuf> {
     let pkg = openclaw_pkg_dir(state).join("node_modules").join("openclaw");
-    for cand in ["openclaw.mjs", "dist\\openclaw.mjs", "bin\\openclaw.mjs"] {
+    for cand in ["openclaw.mjs", "dist/openclaw.mjs", "bin/openclaw.mjs"] {
         let p = pkg.join(cand);
         if p.is_file() {
             return Some(p);
@@ -2911,13 +2940,9 @@ fn openclaw_runtime_ready(state: &AppState) -> bool {
     openclaw_node_exe(state).is_some() && openclaw_entry_mjs(state).is_some()
 }
 
-/// 运行时缺失时的提示语：区分「Windows 上没装」与「本平台不支持」。
+/// 运行时缺失时的提示语。
 fn openclaw_missing_msg() -> &'static str {
-    if cfg!(windows) {
-        "OpenClaw 运行组件尚未安装。"
-    } else {
-        "当前平台暂不支持名师答疑（该能力依赖 Windows 版运行时）。题库、模考与申论 AI 批改可正常使用。"
-    }
+    "OpenClaw 运行组件尚未安装，请到「环境管理」点击安装。"
 }
 
 /// 当前生效绑定人的 open_id（扫码人立即可用，用于网关 allowlist）
@@ -3153,6 +3178,7 @@ fn feishu_gateway_spawn(state: &AppState) -> Result<u32, String> {
         .env("OPENCLAW_WORKSPACE_DIR", home.join("workspace"))
         .env("OPENCLAW_LOAD_SHELL_ENV", "0")
         .env("OPENCLAW_GATEWAY_TOKEN", openclaw_gateway_token(state))
+        .env("PATH", openclaw_path_env(state))
         .stdout(std::process::Stdio::from(log_out))
         .stderr(std::process::Stdio::from(log_err))
         .hide_window()
@@ -3371,6 +3397,7 @@ fn run_openclaw_cli(
         .env("OPENCLAW_WORKSPACE_DIR", home.join("workspace"))
         .env("OPENCLAW_LOAD_SHELL_ENV", "0")
         .env("OPENCLAW_GATEWAY_TOKEN", openclaw_gateway_token(state))
+        .env("PATH", openclaw_path_env(state))
         .stdout(std::process::Stdio::from(log_out))
         .stderr(std::process::Stdio::from(log_err))
         .hide_window();
@@ -4388,6 +4415,247 @@ fn ensure_openclaw_dirs(state: &AppState) -> std::io::Result<Vec<String>> {
     Ok(created)
 }
 
+/// macOS 在线安装 OpenClaw 运行时：下载 Node（国内镜像优先），
+/// 再用 Node 自带的 npm 安装 openclaw。Windows 仍使用安装包内置运行时。
+#[cfg(target_os = "macos")]
+fn install_openclaw_online(
+    state: &AppState,
+    report: &dyn Fn(i64, &str),
+) -> Result<(), String> {
+    let slug = if cfg!(target_arch = "aarch64") {
+        "darwin-arm64"
+    } else {
+        "darwin-x64"
+    };
+    let home = openclaw_home(state);
+    let runtime = home.join("runtime");
+    let node_dir = runtime.join("node");
+    let oc_dir = runtime.join("openclaw");
+    let downloads = home.join("downloads");
+    std::fs::create_dir_all(&downloads).map_err(|e| format!("无法创建下载目录：{e}"))?;
+
+    // 1) Node 运行时
+    let archive_name = format!("node-v{OPENCLAW_NODE_VERSION}-{slug}.tar.gz");
+    let archive = downloads.join(&archive_name);
+    let node_urls = [
+        format!("https://npmmirror.com/mirrors/node/v{OPENCLAW_NODE_VERSION}/{archive_name}"),
+        format!("https://cdn.npmmirror.com/binaries/node/v{OPENCLAW_NODE_VERSION}/{archive_name}"),
+        format!("https://nodejs.org/dist/v{OPENCLAW_NODE_VERSION}/{archive_name}"),
+    ];
+    report(25, "正在下载 Node 运行时…");
+    download_first(&node_urls, &archive, &|got: u64, total: u64| {
+        if total > 0 {
+            let pct = 25 + ((got * 30 / total) as i64);
+            report(pct.min(55), "正在下载 Node 运行时…");
+        }
+    })?;
+
+    report(56, "正在解压 Node 运行时…");
+    if node_dir.exists() {
+        std::fs::remove_dir_all(&node_dir)
+            .map_err(|e| format!("无法清理旧 Node 运行时：{e}"))?;
+    }
+    std::fs::create_dir_all(&node_dir).map_err(|e| format!("无法创建 Node 目录：{e}"))?;
+    let out = std::process::Command::new("tar")
+        .arg("-xzf")
+        .arg(&archive)
+        .arg("-C")
+        .arg(&node_dir)
+        .arg("--strip-components=1")
+        .output()
+        .map_err(|e| format!("解压 Node 运行时失败：{e}"))?;
+    if !out.status.success() {
+        return Err(format!(
+            "解压 Node 运行时失败：{}",
+            String::from_utf8_lossy(&out.stderr).trim()
+        ));
+    }
+    let real_node = node_dir.join("bin").join("node");
+    if !real_node.is_file() {
+        return Err("Node 运行时解压后缺少 bin/node。".to_string());
+    }
+    // openclaw_node_exe 读取 <runtime>/node/node，用相对软链指向 bin/node
+    #[cfg(unix)]
+    {
+        let link = node_dir.join("node");
+        if std::fs::symlink_metadata(&link).is_ok() {
+            let _ = std::fs::remove_file(&link);
+        }
+        std::os::unix::fs::symlink(std::path::Path::new("bin").join("node"), &link)
+            .map_err(|e| format!("创建 Node 软链失败：{e}"))?;
+    }
+
+    // 2) OpenClaw 程序包
+    report(60, "正在安装 OpenClaw 程序包…");
+    let npm_cli = node_dir
+        .join("lib")
+        .join("node_modules")
+        .join("npm")
+        .join("bin")
+        .join("npm-cli.js");
+    if !npm_cli.is_file() {
+        return Err("Node 运行时缺少 npm。".to_string());
+    }
+    std::fs::create_dir_all(&oc_dir).map_err(|e| format!("无法创建 OpenClaw 目录：{e}"))?;
+    let pkg_json = json!({
+        "name": "akaogong-openclaw-runtime",
+        "private": true,
+        "version": "1.0.0",
+        "dependencies": { "openclaw": OPENCLAW_VERSION }
+    });
+    std::fs::write(
+        oc_dir.join("package.json"),
+        serde_json::to_string_pretty(&pkg_json).unwrap_or_default(),
+    )
+    .map_err(|e| format!("写入 package.json 失败：{e}"))?;
+
+    let path_env = openclaw_path_env(state);
+    let log_path = home.join("logs").join("openclaw-install.log");
+    let registries = [
+        "https://registry.npmjs.org",
+        "https://registry.npmmirror.com",
+    ];
+    let mut last_err = String::new();
+    let mut ok = false;
+    for reg in registries {
+        let log_out = std::fs::OpenOptions::new()
+            .create(true)
+            .append(true)
+            .open(&log_path)
+            .map_err(|e| format!("无法打开安装日志：{e}"))?;
+        let log_err = log_out
+            .try_clone()
+            .map_err(|e| format!("无法复制日志句柄：{e}"))?;
+        let mut cmd = std::process::Command::new(&real_node);
+        cmd.arg(&npm_cli)
+            .args([
+                "install",
+                "--no-audit",
+                "--no-fund",
+                "--omit=dev",
+                "--loglevel=error",
+            ])
+            .current_dir(&oc_dir)
+            .env("PATH", &path_env)
+            .env("npm_config_registry", reg)
+            .env("npm_config_fetch_timeout", "30000")
+            .env("npm_config_fetch_retries", "1")
+            .stdout(std::process::Stdio::from(log_out))
+            .stderr(std::process::Stdio::from(log_err))
+            .hide_window();
+        let mut child = cmd.spawn().map_err(|e| format!("启动 npm 失败：{e}"))?;
+        let started = std::time::Instant::now();
+        loop {
+            match child.try_wait() {
+                Ok(Some(status)) if status.success() => {
+                    ok = true;
+                    break;
+                }
+                Ok(Some(status)) => {
+                    last_err = format!("npm 安装失败（退出码 {:?}）", status.code());
+                    break;
+                }
+                Ok(None) => {
+                    if started.elapsed() > std::time::Duration::from_secs(300) {
+                        let _ = child.kill();
+                        last_err = "npm 安装超时".to_string();
+                        break;
+                    }
+                    std::thread::sleep(std::time::Duration::from_millis(500));
+                }
+                Err(e) => {
+                    last_err = format!("npm 安装异常：{e}");
+                    break;
+                }
+            }
+        }
+        if ok {
+            break;
+        }
+        report(78, "当前镜像安装失败，正在切换备用源重试…");
+    }
+    if !ok {
+        return Err(format!(
+            "{last_err}，详见 {}",
+            log_path.display()
+        ));
+    }
+    report(92, "正在校验运行组件…");
+    if openclaw_entry_mjs(state).is_none() {
+        return Err("OpenClaw 程序包安装后未找到 openclaw.mjs。".to_string());
+    }
+    let _ = std::fs::remove_file(&archive);
+    report(96, "运行组件安装完成。");
+    Ok(())
+}
+
+#[cfg(target_os = "macos")]
+fn download_first(
+    urls: &[String],
+    dest: &std::path::Path,
+    progress: &dyn Fn(u64, u64),
+) -> Result<(), String> {
+    let mut last_err = String::new();
+    for url in urls {
+        match download_to_file(url, dest, progress) {
+            Ok(()) => return Ok(()),
+            Err(e) => last_err = format!("{url}：{e}"),
+        }
+    }
+    Err(format!("下载失败（{last_err}）"))
+}
+
+#[cfg(target_os = "macos")]
+fn download_to_file(
+    url: &str,
+    dest: &std::path::Path,
+    progress: &dyn Fn(u64, u64),
+) -> Result<(), String> {
+    use std::io::{Read as _, Write as _};
+    let agent = ureq::AgentBuilder::new()
+        .timeout_connect(std::time::Duration::from_secs(20))
+        .timeout_read(std::time::Duration::from_secs(120))
+        .build();
+    let resp = agent.get(url).call().map_err(|e| match e {
+        ureq::Error::Status(code, _) => format!("HTTP {code}"),
+        other => other.to_string(),
+    })?;
+    let total: u64 = resp
+        .header("content-length")
+        .and_then(|v| v.trim().parse::<u64>().ok())
+        .unwrap_or(0);
+    let mut reader = resp.into_reader();
+    let mut file = std::fs::File::create(dest).map_err(|e| format!("无法写入下载文件：{e}"))?;
+    let mut buf = [0u8; 64 * 1024];
+    let mut got: u64 = 0;
+    let mut last_step: i64 = -1;
+    loop {
+        let n = reader.read(&mut buf).map_err(|e| format!("下载中断：{e}"))?;
+        if n == 0 {
+            break;
+        }
+        file.write_all(&buf[..n])
+            .map_err(|e| format!("写入下载文件失败：{e}"))?;
+        got += n as u64;
+        if total > 0 {
+            let pct = (got * 100 / total) as i64;
+            if pct / 5 != last_step {
+                last_step = pct / 5;
+                progress(got, total);
+            }
+        }
+    }
+    Ok(())
+}
+
+#[cfg(not(target_os = "macos"))]
+fn install_openclaw_online(
+    _state: &AppState,
+    _report: &dyn Fn(i64, &str),
+) -> Result<(), String> {
+    Err("当前平台需依赖安装包内置的 OpenClaw 运行组件。".to_string())
+}
+
 fn find_file_in(dir: &std::path::Path, name: &str) -> Option<std::path::PathBuf> {
     if dir.join(name).exists() {
         return Some(dir.join(name));
@@ -4577,7 +4845,17 @@ fn openclaw_message(oc: &RuntimeState) -> String {
 
 pub fn environment_json(state: &AppState) -> Value {
     let ai = ai_config_value(state);
-    let oc = read_runtime(state, "openclaw");
+    let mut oc = read_runtime(state, "openclaw");
+    // 以真实运行组件是否存在为准，避免旧版本/异常退出留下的 installed 假状态
+    if !openclaw_runtime_ready(state) {
+        oc.installed = false;
+        oc.running = false;
+        oc.healthy = false;
+        oc.gateway_port = None;
+    } else if !cfg!(windows) {
+        // Windows 仍以点击「安装」后的状态为准，保持原有首次引导流程
+        oc.installed = true;
+    }
     let obsidian_ok = obsidian_installed();
     let companion = state.companion.status_json();
     let companion_on = companion["running"].as_bool().unwrap_or(false);
@@ -4587,8 +4865,8 @@ pub fn environment_json(state: &AppState) -> Value {
         "managed": oc.installed,
         "version": oc.version,
         "availableVersion": OPENCLAW_VERSION,
-        "nodeTargetVersion": "24.19.0",
-        "nodeVersion": OPENCLAW_NODE_NOTE,
+        "nodeTargetVersion": OPENCLAW_NODE_VERSION,
+        "nodeVersion": openclaw_node_note(),
         "healthy": oc.healthy,
         "running": oc.running,
         "modelConfigured": oc.model_configured,
@@ -7045,30 +7323,43 @@ pub fn environment_action(
 
     let mut st = read_runtime(&state, "openclaw");
     match act {
-        "install" | "update" => match ensure_openclaw_dirs(&state)
-            .and_then(|_| write_openclaw_config(&state))
-        {
-            Ok(_) => {
-                st.installed = true;
-                st.version = Some(OPENCLAW_VERSION.to_string());
-                st.workspace_ready = true;
-                st.model_configured = ai_config_value(&state)
-                    .get("configured")
-                    .and_then(|v| v.as_bool())
-                    .unwrap_or(false);
-                st.knowledge_base_connected = state.vault.index().is_some();
-                write_runtime(&state, "openclaw", &st);
-                let msg = if act == "update" {
-                    format!("OpenClaw 运行组件已更新到 {OPENCLAW_VERSION}。")
-                } else {
-                    format!("OpenClaw 运行组件 {OPENCLAW_VERSION} 安装完成，工作区已就绪。")
-                };
-                env_with_result(&state, true, &msg)
+        "install" | "update" => {
+            if let Err(e) = ensure_openclaw_dirs(&state) {
+                return env_with_result(&state, false, &format!("安装失败：{e}"));
             }
-            Err(e) => env_with_result(&state, false, &format!("安装失败：{e}")),
-        },
+            if !openclaw_runtime_ready(&state) {
+                if let Err(e) = install_openclaw_online(&state, &|pct, msg| notify(pct, msg)) {
+                    return env_with_result(&state, false, &format!("安装失败：{e}"));
+                }
+            }
+            if let Err(e) = write_openclaw_config(&state) {
+                return env_with_result(&state, false, &format!("安装失败：{e}"));
+            }
+            if !openclaw_runtime_ready(&state) {
+                return env_with_result(
+                    &state,
+                    false,
+                    "安装失败：未检测到 OpenClaw 运行组件，请重试。",
+                );
+            }
+            st.installed = true;
+            st.version = Some(OPENCLAW_VERSION.to_string());
+            st.workspace_ready = true;
+            st.model_configured = ai_config_value(&state)
+                .get("configured")
+                .and_then(|v| v.as_bool())
+                .unwrap_or(false);
+            st.knowledge_base_connected = state.vault.index().is_some();
+            write_runtime(&state, "openclaw", &st);
+            let msg = if act == "update" {
+                format!("OpenClaw 运行组件已更新到 {OPENCLAW_VERSION}。")
+            } else {
+                format!("OpenClaw 运行组件 {OPENCLAW_VERSION} 安装完成，工作区已就绪。")
+            };
+            env_with_result(&state, true, &msg)
+        }
         "sync-model" => {
-            if !st.installed {
+            if !openclaw_runtime_ready(&state) {
                 return env_with_result(&state, false, "请先安装 OpenClaw 运行组件，再同步大模型。");
             }
             let ai = ai_config_value(&state);
@@ -7093,7 +7384,7 @@ pub fn environment_action(
             }
         }
         "launch" | "restart" => {
-            if !st.installed {
+            if !openclaw_runtime_ready(&state) {
                 return env_with_result(&state, false, "请先安装 OpenClaw 运行组件。");
             }
             if !st.model_configured {
@@ -7148,7 +7439,7 @@ pub fn environment_action(
             env_with_result(&state, true, "OpenClaw 网关已停止。")
         }
         "doctor" => {
-            if !st.installed {
+            if !openclaw_runtime_ready(&state) {
                 return env_with_result(&state, false, "尚未安装 OpenClaw，无法体检。");
             }
             let created = ensure_openclaw_dirs(&state).unwrap_or_default();
@@ -7166,7 +7457,7 @@ pub fn environment_action(
             }
         }
         "open-drafts" => {
-            if !st.installed {
+            if !openclaw_runtime_ready(&state) {
                 return env_with_result(&state, false, "请先安装 OpenClaw，再打开 AI 草稿工作区。");
             }
             let dir = openclaw_home(&state).join("drafts");
@@ -7176,7 +7467,7 @@ pub fn environment_action(
             }
         }
         "open-logs" => {
-            if !st.installed {
+            if !openclaw_runtime_ready(&state) {
                 return env_with_result(&state, false, "请先安装 OpenClaw，再查看运行日志。");
             }
             let dir = openclaw_home(&state).join("logs");
