@@ -2410,7 +2410,7 @@ fn start_gateway(state: &AppState) -> Result<i64, String> {
     //    （OpenClaw 会按锁里的 pid 判断占用，僵尸锁会让新进程启动即退出）
     if let Some(pid) = adopt_existing_gateway(state) {
         if let Some(p) = find_listening_port(pid) {
-            if tcp_port_open(p) {
+            if tcp_port_open(p) && matches!(check_openclaw_health(p), Ok(true)) {
                 let _ = std::fs::write(home.join("gateway.pid"), pid.to_string());
                 return Ok(p);
             }
@@ -2471,11 +2471,11 @@ fn start_gateway(state: &AppState) -> Result<i64, String> {
         });
     }
 
-    // 4) 等 OpenClaw ready：端口已被该 PID 监听且能建立 TCP 连接即可
+    // 4) 等 OpenClaw ready：端口由该 PID 监听，且 /health 返回 ok 才算就绪
     let deadline = std::time::Instant::now() + std::time::Duration::from_secs(90);
     while std::time::Instant::now() < deadline {
         if let Some(p) = find_listening_port(pid) {
-            if tcp_port_open(p) {
+            if tcp_port_open(p) && matches!(check_openclaw_health(p), Ok(true)) {
                 return Ok(p);
             }
         }
@@ -2536,6 +2536,7 @@ fn find_listening_port(pid: u32) -> Option<i64> {
 fn check_openclaw_health(port: i64) -> Result<bool, String> {
     let url = format!("http://127.0.0.1:{port}/health");
     let resp = ureq::get(&url)
+        .timeout(std::time::Duration::from_secs(2))
         .set("accept", "application/json")
         .call()
         .map_err(|e| e.to_string())?;

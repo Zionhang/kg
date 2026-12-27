@@ -218,14 +218,26 @@ pub fn listening_port_of_pid(pid: u32) -> Option<u16> {
     #[cfg(not(windows))]
     {
         let mut cmd = Command::new("lsof");
-        cmd.args(["-nP", "-p", &pid.to_string(), "-iTCP", "-sTCP:LISTEN"]);
+        // 必须带 -a 才让 -p 与 -i 取交集；否则会把其他进程的 LISTEN 端口或该进程的外连端口也列出来
+        cmd.args(["-nP", "-a", "-p", &pid.to_string(), "-iTCP", "-sTCP:LISTEN"]);
         let out = hide_window(&mut cmd).output().ok()?;
         for line in String::from_utf8_lossy(&out.stdout).lines().skip(1) {
-            // 形如：node 1234 user 20u IPv4 0x... TCP *:18789 (LISTEN)
-            let Some(addr) = line.split_whitespace().find(|f| f.contains(':')) else {
+            // 形如：node 1234 user 20u IPv4 0x... 0t0 TCP 127.0.0.1:18789 (LISTEN)
+            if !line.contains("(LISTEN)") {
+                continue;
+            }
+            let fields: Vec<&str> = line.split_whitespace().collect();
+            let Some(pos) = fields.iter().position(|f| *f == "(LISTEN)") else {
                 continue;
             };
-            if let Some(port) = addr.rsplit(':').next().and_then(|p| p.parse::<u16>().ok()) {
+            if pos == 0 {
+                continue;
+            }
+            if let Some(port) = fields[pos - 1]
+                .rsplit(':')
+                .next()
+                .and_then(|p| p.parse::<u16>().ok())
+            {
                 return Some(port);
             }
         }
@@ -285,10 +297,11 @@ pub fn pids_listening_on(port: u16) -> Vec<u32> {
     #[cfg(not(windows))]
     {
         let mut cmd = Command::new("lsof");
-        cmd.args(["-nP", "-iTCP", "-sTCP:LISTEN", &format!("-i:{port}")]);
+        // -t 只输出 PID；-iTCP:<port> 精确定位到指定端口，避免多个 -i 条件并集把全部监听进程列出来
+        cmd.args(["-nP", "-t", &format!("-iTCP:{port}"), "-sTCP:LISTEN"]);
         if let Ok(o) = hide_window(&mut cmd).output() {
-            for line in String::from_utf8_lossy(&o.stdout).lines().skip(1) {
-                if let Some(pid) = line.split_whitespace().nth(1).and_then(|p| p.parse::<u32>().ok()) {
+            for line in String::from_utf8_lossy(&o.stdout).lines() {
+                if let Ok(pid) = line.trim().parse::<u32>() {
                     if !out.contains(&pid) {
                         out.push(pid);
                     }
