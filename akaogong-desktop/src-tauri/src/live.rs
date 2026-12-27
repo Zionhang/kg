@@ -2041,8 +2041,11 @@ fn reset_openclaw_main_session(state: &AppState, port: i64) {
         return;
     };
     let token = openclaw_gateway_token(state);
-    let out = std::process::Command::new(&node_exe)
-        .arg(&mjs)
+    let home = openclaw_home(state);
+    let mut cmd = std::process::Command::new(&node_exe);
+    // 必须补齐与网关相同的 OPENCLAW_* 环境变量：否则 CLI 会去读默认的 ~/.openclaw，
+    // 在干净机器上可能卡住不返回，导致「追问 AI」进入流程停在检查阶段。
+    cmd.arg(&mjs)
         .args([
             "gateway",
             "call",
@@ -2056,17 +2059,36 @@ fn reset_openclaw_main_session(state: &AppState, port: i64) {
             "--json",
         ])
         .current_dir(openclaw_pkg_dir(state))
-        .output();
-    match out {
-        Ok(o) if o.status.success() => {}
-        Ok(o) => {
-            eprintln!(
-                "openclaw sessions.reset 未成功: {} {}",
-                String::from_utf8_lossy(&o.stdout),
-                String::from_utf8_lossy(&o.stderr)
-            );
+        .env("OPENCLAW_HOME", &home)
+        .env("OPENCLAW_STATE_DIR", home.join("state"))
+        .env("OPENCLAW_WORKSPACE_DIR", home.join("workspace"))
+        .env("OPENCLAW_LOAD_SHELL_ENV", "0")
+        .env("OPENCLAW_GATEWAY_TOKEN", &token)
+        .env("NODE_PATH", openclaw_pkg_dir(state).join("node_modules"))
+        .env("PATH", openclaw_path_env(state))
+        .stdin(std::process::Stdio::null())
+        .stdout(std::process::Stdio::null())
+        .stderr(std::process::Stdio::null())
+        .hide_window();
+    let Ok(mut child) = cmd.spawn() else {
+        return;
+    };
+    // 这里失败/超时都不能阻塞进入名师答疑：最多等 8 秒，到点直接结束子进程继续打开界面。
+    let started = std::time::Instant::now();
+    loop {
+        match child.try_wait() {
+            Ok(Some(_)) => break,
+            Ok(None) => {
+                if started.elapsed() > std::time::Duration::from_secs(8) {
+                    let _ = child.kill();
+                    let _ = child.wait();
+                    eprintln!("openclaw sessions.reset 超时（8s），已跳过会话重置");
+                    break;
+                }
+                std::thread::sleep(std::time::Duration::from_millis(150));
+            }
+            Err(_) => break,
         }
-        Err(e) => eprintln!("openclaw sessions.reset 调用失败: {e}"),
     }
 }
 
@@ -7392,6 +7414,7 @@ pub fn environment_action(
                 return env_with_result(&state, false, "请先同步当前大模型，再启动 OpenClaw。");
             }
             // 进入名师答疑前先补齐工作区身份、答题规则与可检索语料。
+            notify(35, "正在准备名师答疑工作区与只读知识库…");
             let ws_changed = ensure_teacher_workspace(&state);
             // 把「追问 AI」跳转来源题写进工作区，OpenClaw 才知道「这题」是哪道。
             let cq_changed = set_teacher_current_question(&state, context.as_ref());
@@ -7402,10 +7425,12 @@ pub fn environment_action(
             if let Err(e) = ensure_gateway_config(&state) {
                 return env_with_result(&state, false, &e);
             }
+            notify(55, "正在启动 OpenClaw 网关…");
             match start_gateway(&state) {
                 Ok(port) => {
                     // 新题进入时重置 main 会话：旧对话历史不再压过当前题注入。
                     if cq_changed {
+                        notify(80, "正在切换名师答疑会话…");
                         reset_openclaw_main_session(&state, port);
                     }
                     st.running = true;
