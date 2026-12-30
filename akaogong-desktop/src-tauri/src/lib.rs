@@ -15,6 +15,7 @@ pub mod licensecloud;
 mod license_runtime;
 mod live;
 mod patterns;
+pub mod pdf_stamp;
 mod platform;
 mod vault_index;
 
@@ -279,6 +280,10 @@ pub fn run() {
             live::user_list_question_organizations,
             live::user_organized_questions,
             live::user_export_question_organizations,
+            // 训练卷 PDF 导出
+            live::practice_export_default_dir,
+            live::practice_export_pdf,
+            live::practice_reveal_path,
         ])
         .run(tauri::generate_context!())
         .expect("error while running application");

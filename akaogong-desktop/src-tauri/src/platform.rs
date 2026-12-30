@@ -274,9 +274,9 @@ pub fn pid_alive(pid: u32) -> bool {
 /// 监听指定端口的进程 pid 列表。
 pub fn pids_listening_on(port: u16) -> Vec<u32> {
     let mut out = Vec::new();
-    let needle = format!(":{port}");
     #[cfg(windows)]
     {
+        let needle = format!(":{port}");
         let mut cmd = Command::new("netstat");
         cmd.args(["-ano"]);
         if let Ok(o) = hide_window(&mut cmd).output() {

@@ -1,0 +1,528 @@
+/* ==========================================================================
+   有望考公工作台 · 安卓手机端 Apple(iOS) 风格布局
+   仅作用于 ≤900px 视口；Windows 桌面宽屏完全不受影响。
+   目标：去掉桌面式的大边距与多层内边距，让题目/解析占满可用宽度。
+   ========================================================================== */
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (max-width: 900px) {
+  html,
+  body,
+  #root {
+    width: 100%;
+    max-width: none;
+    overflow-x: hidden;
+  }
+
+  html body {
+    background: var(--bg);
+  }
+
+  html body .app-shell {
+    display: block;
+  }
+
+  html body .app-main {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+  }
+
+  /* ---------- 顶部导航：iOS 风格横向胶囊胶囊栏 ---------- */
+  html body .app-sidebar {
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: auto;
+    z-index: 60;
+    width: 100%;
+    height: auto;
+    padding: calc(8px + max(env(safe-area-inset-top, 0px), 26px)) 0 8px;
+    color: var(--ink);
+    background: color-mix(in srgb, var(--bg), transparent 8%);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  html body .brand-lockup,
+  html body .vault-pill,
+  html body .sidebar-help,
+  html body .app-nav__section,
+  html body .app-nav__chevron {
+    display: none;
+  }
+
+  html body .app-nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    padding: 0 12px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  html body .app-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  html body .app-nav__item {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    height: 38px;
+    min-height: 38px;
+    margin: 0;
+    padding: 0 14px;
+    color: var(--ink-soft);
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    box-shadow: none;
+  }
+
+  html body .app-nav__item svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  html body .app-nav__item:hover {
+    color: var(--ink);
+    background: var(--surface-muted);
+  }
+
+  html body .app-nav__item.active {
+    color: #ffffff;
+    background: var(--accent);
+    border-color: var(--accent);
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--accent), transparent 72%);
+  }
+
+  /* 做题/模考/错题复习会话：全屏专注模式，隐藏导航栏 */
+  html.kg-session-mode body .app-sidebar {
+    display: none;
+  }
+
+  /* ---------- 页面容器：收窄外边距 ---------- */
+  html body .page {
+    width: 100%;
+    max-width: none;
+    min-height: auto;
+    margin: 0;
+    padding: 14px 12px calc(28px + max(env(safe-area-inset-bottom, 0px), 12px));
+  }
+
+  html body .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  html body .page-header h1 {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  html body .page-header p {
+    margin-top: 6px;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  html body .page-header__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+  }
+
+  html body .page-header__actions > * {
+    flex: 1 1 0;
+    justify-content: center;
+    min-width: 0;
+  }
+
+  /* ---------- 通用移动端触控尺寸 ---------- */
+  html body .button--sm {
+    min-height: 38px;
+  }
+  html body .button--md {
+    min-height: 44px;
+    font-size: 14px;
+  }
+  html body .button--lg {
+    min-height: 48px;
+    font-size: 15px;
+  }
+  html body input:not([type="checkbox"]):not([type="radio"]),
+  html body select,
+  html body textarea {
+    font-size: 16px;
+  }
+
+  /* ---------- 首页与通用卡片 ---------- */
+  html body .home-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 0;
+    margin: 0 0 18px;
+    padding: 20px 18px;
+    border-radius: 20px;
+  }
+
+  html body .home-hero:after {
+    display: none;
+  }
+
+  html body .home-hero h1 {
+    margin: 6px 0 6px;
+    font-size: 26px;
+    line-height: 1.28;
+  }
+
+  html body .home-hero p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  html body .home-hero__seal {
+    flex: 0 0 auto;
+    width: 72px;
+    height: 72px;
+    border-radius: 20px;
+  }
+
+  html body .home-hero__seal span {
+    font-size: 30px;
+  }
+
+  html body .home-hero__date {
+    font-size: 12px;
+  }
+
+  html body .stat-card {
+    min-height: 112px;
+  }
+
+  html body .card {
+    border-radius: 16px;
+  }
+
+  html body .markdown-content {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  html body .markdown-content table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  html body .markdown-content img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* ---------- 做题/考试/错题复习会话 ---------- */
+  html body .practice-session-page {
+    padding: 0 12px calc(24px + max(env(safe-area-inset-bottom, 0px), 12px));
+    background: var(--bg);
+  }
+
+  html body .practice-session-page .session-topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    max-width: none;
+    min-height: 0;
+    margin: 0 -12px 12px;
+    padding: calc(10px + max(env(safe-area-inset-top, 0px), 26px)) 14px 10px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px 10px;
+    background: color-mix(in srgb, var(--bg), transparent 8%);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: 12px;
+  }
+
+  html body .practice-session-page .session-topbar .text-button {
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 600;
+    gap: 4px;
+  }
+
+  html body .practice-session-page .session-topbar__status {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 11px;
+  }
+
+  html body .practice-session-page .session-question-navigation {
+    position: static;
+    max-width: none;
+    min-height: 0;
+    margin: 0 0 10px;
+    padding: 0;
+    transform: none;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    gap: 8px;
+  }
+
+  html body .practice-session-page .session-question-navigation .button {
+    min-height: 40px;
+    box-shadow: none;
+  }
+
+  /* 题目卡片：占满宽度、压缩层级内边距 */
+  html body .question-card {
+    width: 100%;
+    max-width: none;
+    margin: 0 0 12px;
+    overflow: clip;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05);
+  }
+
+  html body .question-card__meta {
+    min-height: 0;
+    padding: 11px 14px;
+    gap: 8px 10px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  html body .question-card__number {
+    font-size: 20px;
+  }
+
+  html body .question-card__total {
+    font-size: 11px;
+  }
+
+  html body .question-card__source {
+    width: 100%;
+    margin-left: 0;
+    font-size: 11px;
+  }
+
+  html body .question-card__body {
+    padding: 16px 14px 14px;
+  }
+
+  html body .question-card__body > h1 {
+    margin: 0 0 12px;
+    padding-right: 0;
+    font-size: 20px;
+    line-height: 1.42;
+  }
+
+  html body .question-card__stem {
+    max-width: none;
+    margin: 0 0 18px;
+    font-size: 16px;
+    line-height: 1.85;
+  }
+
+  html body .question-card__material {
+    padding: 14px;
+  }
+
+  html body .question-card__material p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  html body .question-options {
+    gap: 9px;
+  }
+
+  html body .question-option {
+    min-height: 54px;
+    padding: 12px 12px;
+    gap: 10px;
+    grid-template-columns: 28px minmax(0, 1fr) auto;
+    border-radius: 12px;
+    font-size: 15px;
+  }
+
+  html body .question-option__key {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    font-size: 13px;
+  }
+
+  html body .question-option__text {
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  /* 解析区域：去掉桌面端叠加在卡片上的多层左右边距 */
+  html body .answer-panel {
+    margin: 14px 0 2px;
+    border-radius: 14px;
+  }
+
+  html body .answer-panel__result {
+    padding: 14px;
+    gap: 8px 10px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  html body .answer-panel__result > div:first-of-type {
+    flex: 1 1 150px;
+    min-width: 0;
+  }
+
+  html body .answer-panel__result strong {
+    font-size: 18px;
+    line-height: 1.3;
+  }
+
+  html body .answer-panel__result span {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  html body .answer-panel__result .question-pdf-export__action {
+    width: 100%;
+    margin-left: 0;
+    gap: 8px;
+  }
+
+  html body .answer-panel__result .question-pdf-export__action .button {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 38px;
+    padding-left: 8px;
+    padding-right: 8px;
+    white-space: nowrap;
+  }
+
+  html body .answer-panel__explanation {
+    padding: 16px 14px;
+  }
+
+  html body .answer-panel__explanation > h2 {
+    margin: 0 0 10px;
+    font-size: 20px;
+  }
+
+  html body .answer-panel > .question-analysis-panel {
+    margin: 0;
+    padding: 14px;
+    border-radius: 14px;
+  }
+
+  html body .answer-panel__learning {
+    margin: 14px 0 0;
+    padding: 0;
+  }
+
+  html body .answer-panel > .question-learning-map--mistake {
+    margin: 14px 0 0;
+    padding: 14px;
+  }
+
+  html body .answer-panel .question-review-panel,
+  html body .answer-panel .pattern-answer-analysis {
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  /* 底部操作栏：固定在视口底部，拇指可达 */
+  html body .question-card__footer {
+    position: sticky;
+    bottom: 0;
+    z-index: 40;
+    min-height: 0;
+    margin: 0;
+    padding: 10px 14px calc(10px + max(env(safe-area-inset-bottom, 0px), 10px));
+    background: color-mix(in srgb, var(--surface), transparent 6%);
+    -webkit-backdrop-filter: saturate(180%) blur(18px);
+    backdrop-filter: saturate(180%) blur(18px);
+    border-top: 1px solid var(--line);
+    flex-wrap: nowrap;
+    gap: 10px;
+  }
+
+  html body .question-card__footer .keyboard-hint {
+    display: none;
+  }
+
+  html body .question-card__actions {
+    width: 100%;
+    gap: 10px;
+  }
+
+  html body .question-card__actions .button {
+    flex: 1 1 0;
+    min-height: 46px;
+    border-radius: 12px;
+    font-size: 15px;
+  }
+}
+
+/* 超窄屏（小屏手机）进一步压缩横向边距 */
+@media (max-width: 380px) {
+  html body .page {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  html body .practice-session-page {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  html body .practice-session-page .session-topbar {
+    margin-left: -10px;
+    margin-right: -10px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  html body .question-card__body {
+    padding: 14px 12px 12px;
+  }
+
+  html body .question-card__meta {
+    padding: 10px 12px;
+  }
+
+  html body .question-card__footer {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}

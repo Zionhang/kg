@@ -6262,6 +6262,334 @@ pub fn learning_session_abandon_unavailable(
     json!(Value::Null)
 }
 
+// ─── practice PDF export ────────────────────────────────────────────
+
+/// 训练卷导出的默认保存目录：优先下载目录，其次桌面，最后用户主目录。
+#[tauri::command]
+pub fn practice_export_default_dir() -> Value {
+    let home = std::env::var_os("USERPROFILE")
+        .or_else(|| std::env::var_os("HOME"))
+        .map(PathBuf::from);
+    if let Some(home) = home {
+        let downloads = home.join("Downloads");
+        if downloads.is_dir() {
+            return Value::String(downloads.display().to_string());
+        }
+        let desktop = home.join("Desktop");
+        if desktop.is_dir() {
+            return Value::String(desktop.display().to_string());
+        }
+        return Value::String(home.display().to_string());
+    }
+    Value::String(
+        std::env::current_dir()
+            .map(|p| p.display().to_string())
+            .unwrap_or_default(),
+    )
+}
+
+/// 在系统文件管理器中定位刚导出的 PDF。
+#[tauri::command]
+pub fn practice_reveal_path(path: String) -> Value {
+    let target = PathBuf::from(path.trim());
+    if !target.exists() {
+        return json!({"ok": false, "error": "文件不存在，可能已被移动或删除"});
+    }
+    #[cfg(not(target_os = "macos"))]
+    let folder = if target.is_dir() {
+        target.clone()
+    } else {
+        target
+            .parent()
+            .map(|p| p.to_path_buf())
+            .unwrap_or_else(|| target.clone())
+    };
+    #[cfg(target_os = "windows")]
+    let spawned = std::process::Command::new("explorer.exe")
+        .arg(&folder)
+        .spawn()
+        .map(|_| ())
+        .map_err(|e| format!("无法打开文件夹：{e}"));
+    #[cfg(target_os = "macos")]
+    let spawned = std::process::Command::new("open")
+        .arg("-R")
+        .arg(&target)
+        .spawn()
+        .map(|_| ())
+        .map_err(|e| format!("无法打开文件夹：{e}"));
+    #[cfg(all(unix, not(target_os = "macos")))]
+    let spawned = std::process::Command::new("xdg-open")
+        .arg(&folder)
+        .spawn()
+        .map(|_| ())
+        .map_err(|e| format!("无法打开文件夹：{e}"));
+    match spawned {
+        Ok(()) => json!({"ok": true}),
+        Err(e) => json!({"ok": false, "error": e}),
+    }
+}
+
+/// 把当前主窗口的打印视图直接写成 PDF（WebView2 PrintToPdf）。
+/// 前端先把打印版 DOM 挂到页面上，再调用本命令；失败时由前端降级到系统打印对话框。
+#[cfg(target_os = "windows")]
+fn print_main_webview_to_pdf(
+    app: &tauri::AppHandle,
+    target: &std::path::Path,
+) -> Result<(), String> {
+    use webview2_com::Microsoft::Web::WebView2::Win32::{
+        ICoreWebView2Environment6, ICoreWebView2PrintSettings, ICoreWebView2_7,
+    };
+    use windows_core::{Interface, PCWSTR};
+
+    let window = app
+        .get_webview_window("main")
+        .ok_or_else(|| "未找到主窗口".to_string())?;
+    let path_string = target.to_string_lossy().to_string();
+    let (tx, rx) = std::sync::mpsc::sync_channel::<Result<(), String>>(1);
+    let path_for_closure = path_string.clone();
+    window
+        .with_webview(move |webview| {
+            let outcome = (|| -> Result<(), String> {
+                let controller = webview.controller();
+                unsafe {
+                    let core = controller
+                        .CoreWebView2()
+                        .map_err(|e| format!("无法获取 WebView2：{e}"))?;
+                    let webview7: ICoreWebView2_7 = core
+                        .cast()
+                        .map_err(|e| format!("当前 WebView2 运行时不支持直接导出 PDF：{e}"))?;
+                    let environment: ICoreWebView2Environment6 = webview
+                        .environment()
+                        .cast()
+                        .map_err(|e| format!("当前 WebView2 运行时不支持打印设置：{e}"))?;
+                    let settings: ICoreWebView2PrintSettings = environment
+                        .CreatePrintSettings()
+                        .map_err(|e| format!("无法创建打印设置：{e}"))?;
+                    let mm = 1.0 / 25.4;
+                    let _ = settings.SetPageWidth(210.0 * mm);
+                    let _ = settings.SetPageHeight(297.0 * mm);
+                    let _ = settings.SetMarginTop(16.0 * mm);
+                    let _ = settings.SetMarginBottom(16.0 * mm);
+                    let _ = settings.SetMarginLeft(15.0 * mm);
+                    let _ = settings.SetMarginRight(15.0 * mm);
+                    let _ = settings.SetScaleFactor(1.0);
+                    let _ = settings.SetShouldPrintBackgrounds(true);
+                    let _ = settings.SetShouldPrintHeaderAndFooter(false);
+                    let wide: Vec<u16> = path_for_closure
+                        .encode_utf16()
+                        .chain(std::iter::once(0))
+                        .collect();
+                    webview7
+                        .PrintToPdf(PCWSTR(wide.as_ptr()), &settings, None)
+                        .map_err(|e| format!("启动 PDF 导出失败：{e}"))?;
+                }
+                Ok(())
+            })();
+            let _ = tx.send(outcome);
+        })
+        .map_err(|e| format!("调用 WebView2 失败：{e}"))?;
+    rx.recv_timeout(std::time::Duration::from_secs(10))
+        .map_err(|_| "WebView2 打印指令响应超时".to_string())??;
+
+    // 等待 Chromium 把 PDF 写完整：文件长度稳定且末尾带 %%EOF 才算成功。
+    let deadline = std::time::Instant::now() + std::time::Duration::from_secs(40);
+    let mut last_len = 0u64;
+    let mut stable_ticks = 0u32;
+    while std::time::Instant::now() < deadline {
+        std::thread::sleep(std::time::Duration::from_millis(120));
+        let Ok(meta) = std::fs::metadata(target) else {
+            continue;
+        };
+        let len = meta.len();
+        if len == 0 {
+            continue;
+        }
+        if len != last_len {
+            last_len = len;
+            stable_ticks = 0;
+            continue;
+        }
+        stable_ticks += 1;
+        if stable_ticks < 2 {
+            continue;
+        }
+        let tail_ok = std::fs::File::open(target)
+            .ok()
+            .and_then(|mut f| {
+                use std::io::{Read, Seek, SeekFrom};
+                f.seek(SeekFrom::Start(len.saturating_sub(2048))).ok()?;
+                let mut buf = Vec::new();
+                f.read_to_end(&mut buf).ok()?;
+                Some(buf.windows(5).any(|w| w == b"%%EOF"))
+            })
+            .unwrap_or(false);
+        if tail_ok {
+            return Ok(());
+        }
+        stable_ticks = 0;
+    }
+    Err("PDF 导出超时，未生成文件".to_string())
+}
+
+/// 把当前主窗口的打印视图直接写成 PDF（WKWebView + NSPrintOperation save job）。
+/// 与 Windows 分支共用同一份前端打印模板与 `@media print` 样式；失败时由前端降级到系统打印对话框。
+#[cfg(target_os = "macos")]
+fn print_main_webview_to_pdf(
+    app: &tauri::AppHandle,
+    target: &std::path::Path,
+) -> Result<(), String> {
+    use objc2::runtime::NSObjectProtocol;
+    use objc2::{sel, AnyThread};
+    use objc2_app_kit::{
+        NSPrintHeaderAndFooter, NSPrintInfo, NSPrintJobSavingURL, NSPrintSaveJob,
+        NSPrintingPaginationMode,
+    };
+    use objc2_foundation::{NSNumber, NSString, NSURL, NSSize};
+    use objc2_web_kit::WKWebView;
+
+    let window = app
+        .get_webview_window("main")
+        .ok_or_else(|| "未找到主窗口".to_string())?;
+    let path_string = target.to_string_lossy().to_string();
+    let (tx, rx) = std::sync::mpsc::sync_channel::<Result<(), String>>(1);
+    window
+        .with_webview(move |webview| {
+            let outcome = (|| -> Result<(), String> {
+                let ptr = webview.inner();
+                if ptr.is_null() {
+                    return Err("无法获取 WKWebView".to_string());
+                }
+                // Tauri 在 macOS 上把 WKWebView 的裸指针放在 PlatformWebview::inner()
+                let wk: &WKWebView = unsafe { &*(ptr as *mut WKWebView) };
+                if !wk.respondsToSelector(sel!(printOperationWithPrintInfo:)) {
+                    return Err("当前系统不支持 WebKit 原生打印导出".to_string());
+                }
+
+                // 新建独立的打印信息，不修改全局 sharedPrintInfo，避免影响后续系统打印
+                let print_info = NSPrintInfo::init(NSPrintInfo::alloc());
+                print_info.setPaperSize(NSSize {
+                    width: 595.2756,
+                    height: 841.8898,
+                });
+                let mm = 72.0 / 25.4;
+                print_info.setTopMargin(16.0 * mm);
+                print_info.setBottomMargin(16.0 * mm);
+                print_info.setLeftMargin(15.0 * mm);
+                print_info.setRightMargin(15.0 * mm);
+                print_info.setScalingFactor(1.0);
+                print_info.setHorizontalPagination(NSPrintingPaginationMode::Automatic);
+                print_info.setVerticalPagination(NSPrintingPaginationMode::Automatic);
+                let save_job = unsafe { &*NSPrintSaveJob };
+                print_info.setJobDisposition(save_job);
+
+                let path_ns = NSString::from_str(&path_string);
+                let url = NSURL::fileURLWithPath_isDirectory(&path_ns, false);
+                let header_and_footer = NSNumber::numberWithBool(false);
+                let attributes = unsafe { print_info.dictionary() };
+                unsafe {
+                    let _: () = objc2::msg_send![
+                        &*attributes,
+                        setObject: &*url,
+                        forKey: &*NSPrintJobSavingURL
+                    ];
+                    let _: () = objc2::msg_send![
+                        &*attributes,
+                        setObject: &*header_and_footer,
+                        forKey: &*NSPrintHeaderAndFooter
+                    ];
+                }
+
+                let operation = unsafe { wk.printOperationWithPrintInfo(&print_info) };
+                operation.setShowsPrintPanel(false);
+                operation.setShowsProgressPanel(false);
+                operation.setCanSpawnSeparateThread(false);
+                if !operation.runOperation() {
+                    return Err("系统打印任务执行失败".to_string());
+                }
+                Ok(())
+            })();
+            let _ = tx.send(outcome);
+        })
+        .map_err(|e| format!("调用 WKWebView 失败：{e}"))?;
+
+    rx.recv_timeout(std::time::Duration::from_secs(120))
+        .map_err(|_| "WKWebView 打印导出超时".to_string())??;
+
+    let meta = std::fs::metadata(target).map_err(|e| format!("PDF 未生成：{e}"))?;
+    if meta.len() == 0 {
+        return Err("PDF 导出结果为空".to_string());
+    }
+    let tail_ok = std::fs::File::open(target)
+        .ok()
+        .and_then(|mut f| {
+            use std::io::{Read, Seek, SeekFrom};
+            let len = f.metadata().ok()?.len();
+            f.seek(SeekFrom::Start(len.saturating_sub(2048))).ok()?;
+            let mut buf = Vec::new();
+            f.read_to_end(&mut buf).ok()?;
+            Some(buf.windows(5).any(|w| w == b"%%EOF"))
+        })
+        .unwrap_or(false);
+    if !tail_ok {
+        return Err("PDF 文件写入不完整".to_string());
+    }
+    Ok(())
+}
+
+/// 导出成功后的收尾：尽力叠加页脚页码（失败不影响已导出的 PDF 文件），返回成功结果。
+#[cfg(any(target_os = "windows", target_os = "macos"))]
+fn finalize_practice_pdf(target: &std::path::Path) -> Value {
+    if let Err(e) = crate::pdf_stamp::add_page_numbers(target) {
+        log::warn!("训练卷页码叠加失败：{e}");
+    }
+    json!({"ok": true, "path": target.display().to_string()})
+}
+
+#[tauri::command(async)]
+pub fn practice_export_pdf(path: String, app: tauri::AppHandle) -> Value {
+    let target = PathBuf::from(path.trim());
+    if target.as_os_str().is_empty() {
+        return json!({"ok": false, "error": "保存路径为空"});
+    }
+    let is_pdf = target
+        .extension()
+        .map(|e| e.to_string_lossy().eq_ignore_ascii_case("pdf"))
+        .unwrap_or(false);
+    if !is_pdf {
+        return json!({"ok": false, "error": "请选择 .pdf 格式的保存路径"});
+    }
+    if let Some(parent) = target.parent() {
+        if !parent.as_os_str().is_empty() && !parent.exists() {
+            if let Err(e) = std::fs::create_dir_all(parent) {
+                return json!({"ok": false, "error": format!("无法创建保存目录：{e}")});
+            }
+        }
+    }
+    // 避免旧文件被误判为本次导出结果
+    if target.exists() {
+        let _ = std::fs::remove_file(&target);
+    }
+    #[cfg(target_os = "windows")]
+    {
+        match print_main_webview_to_pdf(&app, &target) {
+            Ok(()) => finalize_practice_pdf(&target),
+            Err(e) => json!({"ok": false, "error": e}),
+        }
+    }
+    #[cfg(target_os = "macos")]
+    {
+        match print_main_webview_to_pdf(&app, &target) {
+            Ok(()) => finalize_practice_pdf(&target),
+            Err(e) => json!({"ok": false, "error": e}),
+        }
+    }
+    #[cfg(not(any(target_os = "windows", target_os = "macos")))]
+    {
+        let _ = &app;
+        json!({"ok": false, "error": "当前平台暂不支持直接写出 PDF"})
+    }
+}
+
 // ─── constructed response ───────────────────────────────────────────
 
 fn constructed_row(state: &AppState, session_id: &str, question_id: &str) -> Value {

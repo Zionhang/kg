@@ -471,17 +471,39 @@ pub fn parse_key_hex(hex: &str) -> Option<[u8; 32]> {
     Some(k)
 }
 
-/// 内部版密钥：构建或运行期通过 `AKAOGONG_INTERNAL_KEY` 注入。
+/// 内部版可选密钥：支持新旧题库包并存（构建或运行期注入，源码不保存密钥）。
+/// 移动端无法在运行期设置环境变量，因此构建时读取编译期注入值。
+/// 注入顺序：`AKAOGONG_INTERNAL_KEYS`（逗号分隔多个）→ 新密钥 → 旧密钥。
 #[cfg(feature = "internal")]
-fn internal_key_from_env() -> Option<[u8; 32]> {
-    std::env::var("AKAOGONG_INTERNAL_KEY")
-        .ok()
-        .and_then(|v| parse_key_hex(&v))
+fn internal_keys() -> Vec<[u8; 32]> {
+    fn push_key(keys: &mut Vec<[u8; 32]>, raw: Option<&str>) {
+        if let Some(k) = raw.and_then(parse_key_hex) {
+            if !keys.contains(&k) {
+                keys.push(k);
+            }
+        }
+    }
+    fn push_many(keys: &mut Vec<[u8; 32]>, raw: Option<&str>) {
+        if let Some(list) = raw {
+            for part in list.split(',') {
+                push_key(keys, Some(part));
+            }
+        }
+    }
+
+    let mut keys = Vec::new();
+    push_many(&mut keys, std::env::var("AKAOGONG_INTERNAL_KEYS").ok().as_deref());
+    push_key(&mut keys, std::env::var("AKAOGONG_INTERNAL_KEY").ok().as_deref());
+    push_key(&mut keys, std::env::var("AKAOGONG_INTERNAL_KEY_OLD").ok().as_deref());
+    push_many(&mut keys, option_env!("AKAOGONG_INTERNAL_KEYS"));
+    push_key(&mut keys, option_env!("AKAOGONG_INTERNAL_KEY"));
+    push_key(&mut keys, option_env!("AKAOGONG_INTERNAL_KEY_OLD"));
+    keys
 }
 
 #[cfg(not(feature = "internal"))]
-fn internal_key_from_env() -> Option<[u8; 32]> {
-    None
+fn internal_keys() -> Vec<[u8; 32]> {
+    Vec::new()
 }
 
 fn package_key_id(header: &[u8; HEADER_LEN]) -> String {
@@ -519,9 +541,17 @@ fn resolve_key(header: &[u8; HEADER_LEN], _path: &Path) -> Result<[u8; 32], Stri
             }
         }
     }
-    // 内部版：密钥由构建环境注入，源码不保存。
-    if let Some(k) = internal_key_from_env() {
-        return Ok(k);
+    // 内部版：尝试注入的全部密钥，并用数据块 0 校验哪一把属于当前题库包。
+    let internal = internal_keys();
+    for k in &internal {
+        if key_matches_package(_path, k).unwrap_or(false) {
+            return Ok(*k);
+        }
+    }
+    if !internal.is_empty() {
+        return Err(format!(
+            "题库密钥与当前题库包不匹配（key_id={key_id}），请确认使用的内测题库包"
+        ));
     }
     Err(format!(
         "NEED_ONLINE_KEY: 题库密钥未下发（key_id={key_id}），请先联网登录卡密"

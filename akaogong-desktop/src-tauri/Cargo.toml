@@ -1,6 +1,6 @@
 [package]
 name = "akaogong-desktop"
-version = "0.1.222"
+version = "0.1.224"
 description = "有望考公工作台"
 edition = "2021"
 rust-version = "1.77"
@@ -34,6 +34,37 @@ sha2 = "0.10"
 ureq = { version = "2", features = ["json", "tls"] }
 p256 = { version = "0.13", features = ["ecdsa"] }
 rand_core = { version = "0.6", features = ["getrandom"] }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+# WebView2 原生 PrintToPdf：把训练卷直接落盘为 PDF，不弹打印对话框
+webview2-com = "0.39"
+windows-core = "0.62"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+# WKWebView 原生打印（NSPrintOperation save job）：把训练卷直接落盘为 PDF，不弹打印对话框
+objc2 = "0.6.5"
+objc2-foundation = { version = "0.3.2", default-features = false, features = [
+    "std",
+    "NSDictionary",
+    "NSGeometry",
+    "NSObject",
+    "NSString",
+    "NSURL",
+    "NSValue",
+    "objc2-core-foundation",
+] }
+objc2-app-kit = { version = "0.3.2", default-features = false, features = [
+    "std",
+    "NSPrintInfo",
+    "NSPrintOperation",
+    "objc2-core-foundation",
+] }
+objc2-web-kit = { version = "0.3.2", default-features = false, features = [
+    "std",
+    "WKWebView",
+    "objc2-app-kit",
+    "objc2-core-foundation",
+] }
 
 [target.'cfg(target_os = "android")'.dependencies]
 # 读取系统文件选择器返回的 content:// URI（SAF），需要直接调 Android API
