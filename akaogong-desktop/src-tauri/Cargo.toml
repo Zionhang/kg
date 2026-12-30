@@ -1,6 +1,6 @@
 [package]
 name = "akaogong-desktop"
-version = "0.1.224"
+version = "0.1.225"
 description = "有望考公工作台"
 edition = "2021"
 rust-version = "1.77"
@@ -57,6 +57,9 @@ objc2-app-kit = { version = "0.3.2", default-features = false, features = [
     "std",
     "NSPrintInfo",
     "NSPrintOperation",
+    "NSResponder",
+    "NSView",
+    "NSWindow",
     "objc2-core-foundation",
 ] }
 objc2-web-kit = { version = "0.3.2", default-features = false, features = [

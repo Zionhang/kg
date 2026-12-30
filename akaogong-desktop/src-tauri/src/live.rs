@@ -6431,6 +6431,47 @@ fn print_main_webview_to_pdf(
     Err("PDF 导出超时，未生成文件".to_string())
 }
 
+// macOS WKWebView 打印完成回调的 delegate（AppKit 不持有 delegate，调用方负责保活）
+#[cfg(target_os = "macos")]
+struct PracticePrintDelegateIvars {
+    tx: std::sync::mpsc::SyncSender<Result<(), String>>,
+}
+
+#[cfg(target_os = "macos")]
+objc2::define_class!(
+    #[unsafe(super(objc2_foundation::NSObject))]
+    #[name = "AkgPracticePrintDelegate"]
+    #[ivars = PracticePrintDelegateIvars]
+    struct PracticePrintDelegate;
+
+    impl PracticePrintDelegate {
+        #[unsafe(method(printOperationDidRun:success:contextInfo:))]
+        fn print_operation_did_run(
+            &self,
+            _operation: *mut objc2::runtime::AnyObject,
+            success: bool,
+            _context_info: *mut std::ffi::c_void,
+        ) {
+            use objc2::DefinedClass;
+            let result = if success {
+                Ok(())
+            } else {
+                Err("系统打印任务执行失败".to_string())
+            };
+            let _ = self.ivars().tx.send(result);
+        }
+    }
+);
+
+#[cfg(target_os = "macos")]
+impl PracticePrintDelegate {
+    fn new(tx: std::sync::mpsc::SyncSender<Result<(), String>>) -> objc2::rc::Retained<Self> {
+        use objc2::AnyThread;
+        let this = Self::alloc().set_ivars(PracticePrintDelegateIvars { tx });
+        unsafe { objc2::msg_send![super(this), init] }
+    }
+}
+
 /// 把当前主窗口的打印视图直接写成 PDF（WKWebView + NSPrintOperation save job）。
 /// 与 Windows 分支共用同一份前端打印模板与 `@media print` 样式；失败时由前端降级到系统打印对话框。
 #[cfg(target_os = "macos")]
@@ -6444,7 +6485,7 @@ fn print_main_webview_to_pdf(
         NSPrintHeaderAndFooter, NSPrintInfo, NSPrintJobSavingURL, NSPrintSaveJob,
         NSPrintingPaginationMode,
     };
-    use objc2_foundation::{NSNumber, NSString, NSURL, NSSize};
+    use objc2_foundation::{NSPoint, NSNumber, NSRect, NSString, NSURL, NSSize};
     use objc2_web_kit::WKWebView;
 
     let window = app
@@ -6467,15 +6508,21 @@ fn print_main_webview_to_pdf(
 
                 // 新建独立的打印信息，不修改全局 sharedPrintInfo，避免影响后续系统打印
                 let print_info = NSPrintInfo::init(NSPrintInfo::alloc());
-                print_info.setPaperSize(NSSize {
-                    width: 595.2756,
-                    height: 841.8898,
-                });
                 let mm = 72.0 / 25.4;
-                print_info.setTopMargin(16.0 * mm);
-                print_info.setBottomMargin(16.0 * mm);
-                print_info.setLeftMargin(15.0 * mm);
-                print_info.setRightMargin(15.0 * mm);
+                let page_w = 210.0 * mm;
+                let page_h = 297.0 * mm;
+                let margin_top = 16.0 * mm;
+                let margin_bottom = 16.0 * mm;
+                let margin_left = 15.0 * mm;
+                let margin_right = 15.0 * mm;
+                print_info.setPaperSize(NSSize {
+                    width: page_w,
+                    height: page_h,
+                });
+                print_info.setTopMargin(margin_top);
+                print_info.setBottomMargin(margin_bottom);
+                print_info.setLeftMargin(margin_left);
+                print_info.setRightMargin(margin_right);
                 print_info.setScalingFactor(1.0);
                 print_info.setHorizontalPagination(NSPrintingPaginationMode::Automatic);
                 print_info.setVerticalPagination(NSPrintingPaginationMode::Automatic);
@@ -6502,17 +6549,44 @@ fn print_main_webview_to_pdf(
                 let operation = unsafe { wk.printOperationWithPrintInfo(&print_info) };
                 operation.setShowsPrintPanel(false);
                 operation.setShowsProgressPanel(false);
-                operation.setCanSpawnSeparateThread(false);
-                if !operation.runOperation() {
-                    return Err("系统打印任务执行失败".to_string());
+                // WKWebView 的打印视图必须显式指定单页内容区尺寸，否则分页异常/不渲染
+                if let Some(print_view) = operation.view() {
+                    print_view.setFrame(NSRect {
+                        origin: NSPoint { x: 0.0, y: 0.0 },
+                        size: NSSize {
+                            width: page_w - margin_left - margin_right,
+                            height: page_h - margin_top - margin_bottom,
+                        },
+                    });
+                }
+                let host_window = wk
+                    .window()
+                    .ok_or_else(|| "主窗口尚未完成初始化，请稍后重试".to_string())?;
+
+                // runOperation() 在 WKWebView 上不会正常返回；必须交给窗口模态循环执行，
+                // 完成时由 delegate 回调通知后台线程。
+                let delegate = PracticePrintDelegate::new(tx.clone());
+                let delegate_ptr =
+                    objc2::rc::Retained::as_ptr(&delegate) as *mut objc2::runtime::AnyObject;
+                // 回调结束前 delegate 必须存活；单个对象仅几十字节，按导出次数泄漏可接受
+                std::mem::forget(delegate);
+                unsafe {
+                    operation.runOperationModalForWindow_delegate_didRunSelector_contextInfo(
+                        &host_window,
+                        Some(&*delegate_ptr),
+                        Some(sel!(printOperationDidRun:success:contextInfo:)),
+                        std::ptr::null_mut(),
+                    );
                 }
                 Ok(())
             })();
-            let _ = tx.send(outcome);
+            if let Err(e) = outcome {
+                let _ = tx.send(Err(e));
+            }
         })
         .map_err(|e| format!("调用 WKWebView 失败：{e}"))?;
 
-    rx.recv_timeout(std::time::Duration::from_secs(120))
+    rx.recv_timeout(std::time::Duration::from_secs(180))
         .map_err(|_| "WKWebView 打印导出超时".to_string())??;
 
     let meta = std::fs::metadata(target).map_err(|e| format!("PDF 未生成：{e}"))?;
